@@ -1,0 +1,1683 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenRouter Model Census - Quick Dashboard</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f8f9fa;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .header h1 {
+            color: #2c3e50;
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #3498db;
+        }
+        
+        .chart-container {
+            background: white;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+        
+        .chart-container svg {
+            display: block;
+            width: 100%;
+        }
+        
+        .serve-note {
+            background: #e8f5e8;
+            border-left: 4px solid #4CAF50;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🤖 OpenRouter Model Census</h1>
+        <p>Analysis of 316 models from 54 providers</p>
+        <div class="serve-note">
+            <strong>🚀 Quick Start:</strong> Run <code>npm run full-pipeline</code> for complete analysis
+        </div>
+    </div>
+
+    <div class="stats">
+        <div class="stat-card">
+            <div class="stat-number">316</div>
+            <div>Total Models</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">54</div>
+            <div>Providers</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">171K</div>
+            <div>Avg Context Length</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">$2.01</div>
+            <div>Avg Price per 1M tokens</div>
+        </div>
+    </div>
+
+    <div class="chart-container">
+        <figure class="plot-d6a7b5-figure" style="max-width: initial;"><h2>Model Pricing Distribution (Fixed)</h2><h3>260 models with valid pricing data</h3><svg class="plot-d6a7b5" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="800" height="400" viewBox="0 0 800 400"><style>:where(.plot-d6a7b5) {
+  --plot-background: white;
+  display: block;
+  height: auto;
+  height: intrinsic;
+  max-width: 100%;
+}
+:where(.plot-d6a7b5 text),
+:where(.plot-d6a7b5 tspan) {
+  white-space: pre;
+}</style><g aria-label="y-axis tick" aria-hidden="true" fill="none" stroke="currentColor"><path transform="translate(40,370)" d="M0,0L-6,0"></path><path transform="translate(40,341.8875502008032)" d="M0,0L-6,0"></path><path transform="translate(40,313.77510040160644)" d="M0,0L-6,0"></path><path transform="translate(40,285.6626506024096)" d="M0,0L-6,0"></path><path transform="translate(40,257.5502008032129)" d="M0,0L-6,0"></path><path transform="translate(40,229.4377510040161)" d="M0,0L-6,0"></path><path transform="translate(40,201.32530120481928)" d="M0,0L-6,0"></path><path transform="translate(40,173.2128514056225)" d="M0,0L-6,0"></path><path transform="translate(40,145.1004016064257)" d="M0,0L-6,0"></path><path transform="translate(40,116.98795180722891)" d="M0,0L-6,0"></path><path transform="translate(40,88.87550200803213)" d="M0,0L-6,0"></path><path transform="translate(40,60.76305220883534)" d="M0,0L-6,0"></path><path transform="translate(40,32.65060240963855)" d="M0,0L-6,0"></path></g><g aria-label="y-axis tick label" text-anchor="end" font-variant="tabular-nums" transform="translate(-9,0)"><text y="0.32em" transform="translate(40,370)">0</text><text y="0.32em" transform="translate(40,341.8875502008032)">20</text><text y="0.32em" transform="translate(40,313.77510040160644)">40</text><text y="0.32em" transform="translate(40,285.6626506024096)">60</text><text y="0.32em" transform="translate(40,257.5502008032129)">80</text><text y="0.32em" transform="translate(40,229.4377510040161)">100</text><text y="0.32em" transform="translate(40,201.32530120481928)">120</text><text y="0.32em" transform="translate(40,173.2128514056225)">140</text><text y="0.32em" transform="translate(40,145.1004016064257)">160</text><text y="0.32em" transform="translate(40,116.98795180722891)">180</text><text y="0.32em" transform="translate(40,88.87550200803213)">200</text><text y="0.32em" transform="translate(40,60.76305220883534)">220</text><text y="0.32em" transform="translate(40,32.65060240963855)">240</text></g><g aria-label="y-axis label" text-anchor="start" transform="translate(-37,-17)"><text y="0.71em" transform="translate(40,20)">↑ Number of models</text></g><g aria-label="x-grid" aria-hidden="true" stroke="currentColor" stroke-opacity="0.1"><line x1="40" x2="40" y1="20" y2="370"></line><line x1="95.69054919783649" x2="95.69054919783649" y1="20" y2="370"></line><line x1="128.2674321231375" x2="128.2674321231375" y1="20" y2="370"></line><line x1="151.381098395673" x2="151.381098395673" y1="20" y2="370"></line><line x1="169.30945080216344" x2="169.30945080216344" y1="20" y2="370"></line><line x1="183.957981320974" x2="183.957981320974" y1="20" y2="370"></line><line x1="196.34313740263747" x2="196.34313740263747" y1="20" y2="370"></line><line x1="207.07164759350948" x2="207.07164759350948" y1="20" y2="370"></line><line x1="216.53486424627505" x2="216.53486424627505" y1="20" y2="370"></line><line x1="224.99999999999994" x2="224.99999999999994" y1="20" y2="370"></line><line x1="280.69054919783645" x2="280.69054919783645" y1="20" y2="370"></line><line x1="313.2674321231375" x2="313.2674321231375" y1="20" y2="370"></line><line x1="336.38109839567295" x2="336.38109839567295" y1="20" y2="370"></line><line x1="354.3094508021634" x2="354.3094508021634" y1="20" y2="370"></line><line x1="368.957981320974" x2="368.957981320974" y1="20" y2="370"></line><line x1="381.34313740263747" x2="381.34313740263747" y1="20" y2="370"></line><line x1="392.0716475935095" x2="392.0716475935095" y1="20" y2="370"></line><line x1="401.53486424627505" x2="401.53486424627505" y1="20" y2="370"></line><line x1="409.9999999999999" x2="409.9999999999999" y1="20" y2="370"></line><line x1="465.69054919783645" x2="465.69054919783645" y1="20" y2="370"></line><line x1="498.2674321231375" x2="498.2674321231375" y1="20" y2="370"></line><line x1="521.381098395673" x2="521.381098395673" y1="20" y2="370"></line><line x1="539.3094508021634" x2="539.3094508021634" y1="20" y2="370"></line><line x1="553.957981320974" x2="553.957981320974" y1="20" y2="370"></line><line x1="566.3431374026374" x2="566.3431374026374" y1="20" y2="370"></line><line x1="577.0716475935095" x2="577.0716475935095" y1="20" y2="370"></line><line x1="586.534864246275" x2="586.534864246275" y1="20" y2="370"></line><line x1="594.9999999999999" x2="594.9999999999999" y1="20" y2="370"></line><line x1="650.6905491978365" x2="650.6905491978365" y1="20" y2="370"></line><line x1="683.2674321231375" x2="683.2674321231375" y1="20" y2="370"></line><line x1="706.381098395673" x2="706.381098395673" y1="20" y2="370"></line><line x1="724.3094508021634" x2="724.3094508021634" y1="20" y2="370"></line><line x1="738.9579813209739" x2="738.9579813209739" y1="20" y2="370"></line><line x1="751.3431374026374" x2="751.3431374026374" y1="20" y2="370"></line><line x1="762.0716475935094" x2="762.0716475935094" y1="20" y2="370"></line><line x1="771.5348642462749" x2="771.5348642462749" y1="20" y2="370"></line><line x1="780" x2="780" y1="20" y2="370"></line></g><g aria-label="x-axis tick" aria-hidden="true" fill="none" stroke="currentColor"><path transform="translate(40,370)" d="M0,0L0,6"></path><path transform="translate(95.69054919783649,370)" d="M0,0L0,6"></path><path transform="translate(128.2674321231375,370)" d="M0,0L0,6"></path><path transform="translate(151.381098395673,370)" d="M0,0L0,6"></path><path transform="translate(169.30945080216344,370)" d="M0,0L0,6"></path><path transform="translate(183.957981320974,370)" d="M0,0L0,6"></path><path transform="translate(196.34313740263747,370)" d="M0,0L0,6"></path><path transform="translate(207.07164759350948,370)" d="M0,0L0,6"></path><path transform="translate(216.53486424627505,370)" d="M0,0L0,6"></path><path transform="translate(224.99999999999994,370)" d="M0,0L0,6"></path><path transform="translate(280.69054919783645,370)" d="M0,0L0,6"></path><path transform="translate(313.2674321231375,370)" d="M0,0L0,6"></path><path transform="translate(336.38109839567295,370)" d="M0,0L0,6"></path><path transform="translate(354.3094508021634,370)" d="M0,0L0,6"></path><path transform="translate(368.957981320974,370)" d="M0,0L0,6"></path><path transform="translate(381.34313740263747,370)" d="M0,0L0,6"></path><path transform="translate(392.0716475935095,370)" d="M0,0L0,6"></path><path transform="translate(401.53486424627505,370)" d="M0,0L0,6"></path><path transform="translate(409.9999999999999,370)" d="M0,0L0,6"></path><path transform="translate(465.69054919783645,370)" d="M0,0L0,6"></path><path transform="translate(498.2674321231375,370)" d="M0,0L0,6"></path><path transform="translate(521.381098395673,370)" d="M0,0L0,6"></path><path transform="translate(539.3094508021634,370)" d="M0,0L0,6"></path><path transform="translate(553.957981320974,370)" d="M0,0L0,6"></path><path transform="translate(566.3431374026374,370)" d="M0,0L0,6"></path><path transform="translate(577.0716475935095,370)" d="M0,0L0,6"></path><path transform="translate(586.534864246275,370)" d="M0,0L0,6"></path><path transform="translate(594.9999999999999,370)" d="M0,0L0,6"></path><path transform="translate(650.6905491978365,370)" d="M0,0L0,6"></path><path transform="translate(683.2674321231375,370)" d="M0,0L0,6"></path><path transform="translate(706.381098395673,370)" d="M0,0L0,6"></path><path transform="translate(724.3094508021634,370)" d="M0,0L0,6"></path><path transform="translate(738.9579813209739,370)" d="M0,0L0,6"></path><path transform="translate(751.3431374026374,370)" d="M0,0L0,6"></path><path transform="translate(762.0716475935094,370)" d="M0,0L0,6"></path><path transform="translate(771.5348642462749,370)" d="M0,0L0,6"></path><path transform="translate(780,370)" d="M0,0L0,6"></path></g><g aria-label="x-axis tick label" font-variant="tabular-nums" transform="translate(0,9)"><text y="0.71em" transform="translate(40,370)">10m</text><text y="0.71em" transform="translate(95.69054919783649,370)">20m</text><text y="0.71em" transform="translate(128.2674321231375,370)"></text><text y="0.71em" transform="translate(151.381098395673,370)"></text><text y="0.71em" transform="translate(169.30945080216344,370)"></text><text y="0.71em" transform="translate(183.957981320974,370)"></text><text y="0.71em" transform="translate(196.34313740263747,370)"></text><text y="0.71em" transform="translate(207.07164759350948,370)"></text><text y="0.71em" transform="translate(216.53486424627505,370)"></text><text y="0.71em" transform="translate(224.99999999999994,370)">100m</text><text y="0.71em" transform="translate(280.69054919783645,370)">200m</text><text y="0.71em" transform="translate(313.2674321231375,370)"></text><text y="0.71em" transform="translate(336.38109839567295,370)"></text><text y="0.71em" transform="translate(354.3094508021634,370)"></text><text y="0.71em" transform="translate(368.957981320974,370)"></text><text y="0.71em" transform="translate(381.34313740263747,370)"></text><text y="0.71em" transform="translate(392.0716475935095,370)"></text><text y="0.71em" transform="translate(401.53486424627505,370)"></text><text y="0.71em" transform="translate(409.9999999999999,370)">1</text><text y="0.71em" transform="translate(465.69054919783645,370)">2</text><text y="0.71em" transform="translate(498.2674321231375,370)"></text><text y="0.71em" transform="translate(521.381098395673,370)"></text><text y="0.71em" transform="translate(539.3094508021634,370)"></text><text y="0.71em" transform="translate(553.957981320974,370)"></text><text y="0.71em" transform="translate(566.3431374026374,370)"></text><text y="0.71em" transform="translate(577.0716475935095,370)"></text><text y="0.71em" transform="translate(586.534864246275,370)"></text><text y="0.71em" transform="translate(594.9999999999999,370)">10</text><text y="0.71em" transform="translate(650.6905491978365,370)">20</text><text y="0.71em" transform="translate(683.2674321231375,370)"></text><text y="0.71em" transform="translate(706.381098395673,370)"></text><text y="0.71em" transform="translate(724.3094508021634,370)"></text><text y="0.71em" transform="translate(738.9579813209739,370)"></text><text y="0.71em" transform="translate(751.3431374026374,370)"></text><text y="0.71em" transform="translate(762.0716475935094,370)"></text><text y="0.71em" transform="translate(771.5348642462749,370)"></text><text y="0.71em" transform="translate(780,370)">100</text></g><g aria-label="x-axis label" text-anchor="end" transform="translate(17,27)"><text transform="translate(780,370)">Price per 1M tokens ($) →</text></g><g aria-label="rect" fill="#4285f4"><rect x="595.4999999999999" y="360.16064257028114" width="54.69054919783662" height="9.83935742971886"></rect><rect x="651.1905491978365" y="368.59437751004015" width="31.576882925300993" height="1.4056224899598533"></rect><rect x="683.7674321231375" y="367.18875502008035" width="22.11366627253551" height="2.8112449799196497"></rect><rect x="813.076882925301" y="368.59437751004015" width="4.185313866044908" height="1.4056224899598533"></rect></g><g aria-label="rule" stroke="currentColor"><line x1="40" x2="780" y1="370" y2="370"></line></g></svg></figure>
+    </div>
+
+    <div class="chart-container">
+        <figure class="plot-d6a7b5-figure" style="max-width: initial;"><h2>💰 Most Affordable AI Models</h2><h3>Chinese models dominate the budget category</h3><svg class="plot-d6a7b5" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="1000" height="700" viewBox="0 0 1000 700"><style>:where(.plot-d6a7b5) {
+  --plot-background: white;
+  display: block;
+  height: auto;
+  height: intrinsic;
+  max-width: 100%;
+}
+:where(.plot-d6a7b5 text),
+:where(.plot-d6a7b5 tspan) {
+  white-space: pre;
+}</style><g aria-label="y-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0,19.5)"><path transform="translate(200,25)" d="M0,0L-6,0"></path><path transform="translate(200,68)" d="M0,0L-6,0"></path><path transform="translate(200,111)" d="M0,0L-6,0"></path><path transform="translate(200,154)" d="M0,0L-6,0"></path><path transform="translate(200,197)" d="M0,0L-6,0"></path><path transform="translate(200,240)" d="M0,0L-6,0"></path><path transform="translate(200,283)" d="M0,0L-6,0"></path><path transform="translate(200,326)" d="M0,0L-6,0"></path><path transform="translate(200,369)" d="M0,0L-6,0"></path><path transform="translate(200,412)" d="M0,0L-6,0"></path><path transform="translate(200,455)" d="M0,0L-6,0"></path><path transform="translate(200,498)" d="M0,0L-6,0"></path><path transform="translate(200,541)" d="M0,0L-6,0"></path><path transform="translate(200,584)" d="M0,0L-6,0"></path><path transform="translate(200,627)" d="M0,0L-6,0"></path></g><g aria-label="y-axis tick label" text-anchor="end" transform="translate(-9,19.5)"><text y="0.32em" transform="translate(200,25)">Meta: Llama 3.2 3B Instruct</text><text y="0.32em" transform="translate(200,68)">Meta: Llama 3.2 1B Instruct</text><text y="0.32em" transform="translate(200,111)">Mistral: Mistral Nemo</text><text y="0.32em" transform="translate(200,154)">DeepSeek: Deepseek R1 0528 Qwe...</text><text y="0.32em" transform="translate(200,197)">ArliAI: QwQ 32B RpR v1</text><text y="0.32em" transform="translate(200,240)">Dolphin3.0 R1 Mistral 24B</text><text y="0.32em" transform="translate(200,283)">Liquid: LFM 7B</text><text y="0.32em" transform="translate(200,326)">Google: Gemma 2 9B</text><text y="0.32em" transform="translate(200,369)">Agentica: Deepcoder 14B Previe...</text><text y="0.32em" transform="translate(200,412)">Meta: Llama 3.1 8B Instruct</text><text y="0.32em" transform="translate(200,455)">Qwen: Qwen3 32B</text><text y="0.32em" transform="translate(200,498)">Mistral: Mistral Small 3.1 24B</text><text y="0.32em" transform="translate(200,541)">Mistral: Devstral Small 2505</text><text y="0.32em" transform="translate(200,584)">Qwen: Qwen3 30B A3B</text><text y="0.32em" transform="translate(200,627)">THUDM: GLM Z1 32B</text></g><g aria-label="y-axis label" transform="translate(-197,0)"><text y="0.71em" transform="translate(200,345) rotate(-90)">Model</text></g><g aria-label="x-axis tick" aria-hidden="true" fill="none" stroke="currentColor"><path transform="translate(200,670)" d="M0,0L0,6"></path><path transform="translate(278.03168086243016,670)" d="M0,0L0,6"></path><path transform="translate(356.06336172486033,670)" d="M0,0L0,6"></path><path transform="translate(434.09504258729044,670)" d="M0,0L0,6"></path><path transform="translate(512.1267234497207,670)" d="M0,0L0,6"></path><path transform="translate(590.1584043121508,670)" d="M0,0L0,6"></path><path transform="translate(668.1900851745809,670)" d="M0,0L0,6"></path><path transform="translate(746.2217660370111,670)" d="M0,0L0,6"></path><path transform="translate(824.2534468994412,670)" d="M0,0L0,6"></path><path transform="translate(902.2851277618712,670)" d="M0,0L0,6"></path></g><g aria-label="x-axis tick label" font-variant="tabular-nums" transform="translate(0,9)"><text y="0.71em" transform="translate(200,670)">0.000</text><text y="0.71em" transform="translate(278.03168086243016,670)">0.002</text><text y="0.71em" transform="translate(356.06336172486033,670)">0.004</text><text y="0.71em" transform="translate(434.09504258729044,670)">0.006</text><text y="0.71em" transform="translate(512.1267234497207,670)">0.008</text><text y="0.71em" transform="translate(590.1584043121508,670)">0.010</text><text y="0.71em" transform="translate(668.1900851745809,670)">0.012</text><text y="0.71em" transform="translate(746.2217660370111,670)">0.014</text><text y="0.71em" transform="translate(824.2534468994412,670)">0.016</text><text y="0.71em" transform="translate(902.2851277618712,670)">0.018</text></g><g aria-label="x-axis label" text-anchor="end" transform="translate(17,27)"><text transform="translate(980,670)">Price per 1M tokens ($) →</text></g><g aria-label="bar"><rect x="200" width="117.04752129364522" y="25" height="39" fill="#a463f2"><title>💰 Meta: Llama 3.2 3B Instruct
+🏢 Provider: meta-llama
+💵 Prompt: $0.003/1M tokens
+💸 Completion: $0.006/1M tokens
+📏 Context: 20,000 tokens
+⚡ Efficiency Score: 6667 (context/price)</title></rect><rect x="200" width="195.07920215607533" y="68" height="39" fill="#a463f2"><title>💰 Meta: Llama 3.2 1B Instruct
+🏢 Provider: meta-llama
+💵 Prompt: $0.005/1M tokens
+💸 Completion: $0.010/1M tokens
+📏 Context: 131,072 tokens
+⚡ Efficiency Score: 26214 (context/price)</title></rect><rect x="200" width="292.6188032341131" y="111" height="39" fill="#97bbf5"><title>💰 Mistral: Mistral Nemo
+🏢 Provider: mistralai
+💵 Prompt: $0.007/1M tokens
+💸 Completion: $0.050/1M tokens
+📏 Context: 32,000 tokens
+⚡ Efficiency Score: 4267 (context/price)</title></rect><rect x="200" width="390.15840431215076" y="154" height="39" fill="#6cc5b0"><title>💰 DeepSeek: Deepseek R1 0528 Qwen3 8B
+🏢 Provider: deepseek
+💵 Prompt: $0.010/1M tokens
+💸 Completion: $0.020/1M tokens
+📏 Context: 32,000 tokens
+⚡ Efficiency Score: 3200 (context/price)</title></rect><rect x="200" width="390.15840431215076" y="197" height="39" fill="#efb118"><title>💰 ArliAI: QwQ 32B RpR v1
+🏢 Provider: arliai
+💵 Prompt: $0.010/1M tokens
+💸 Completion: $0.040/1M tokens
+📏 Context: 32,768 tokens
+⚡ Efficiency Score: 3277 (context/price)</title></rect><rect x="200" width="390.15840431215076" y="240" height="39" fill="#ff725c"><title>💰 Dolphin3.0 R1 Mistral 24B
+🏢 Provider: cognitivecomputations
+💵 Prompt: $0.010/1M tokens
+💸 Completion: $0.034/1M tokens
+📏 Context: 32,768 tokens
+⚡ Efficiency Score: 3277 (context/price)</title></rect><rect x="200" width="390.15840431215076" y="283" height="39" fill="#ff8ab7"><title>💰 Liquid: LFM 7B
+🏢 Provider: liquid
+💵 Prompt: $0.010/1M tokens
+💸 Completion: $0.010/1M tokens
+📏 Context: 32,768 tokens
+⚡ Efficiency Score: 3277 (context/price)</title></rect><rect x="200" width="390.15840431215076" y="326" height="39" fill="#3ca951"><title>💰 Google: Gemma 2 9B
+🏢 Provider: google
+💵 Prompt: $0.010/1M tokens
+💸 Completion: $0.010/1M tokens
+📏 Context: 8,192 tokens
+⚡ Efficiency Score: 819 (context/price)</title></rect><rect x="200" width="585.2376064682262" y="369" height="39" fill="#4269d0"><title>💰 Agentica: Deepcoder 14B Preview
+🏢 Provider: agentica-org
+💵 Prompt: $0.015/1M tokens
+💸 Completion: $0.015/1M tokens
+📏 Context: 96,000 tokens
+⚡ Efficiency Score: 6400 (context/price)</title></rect><rect x="200" width="585.2376064682262" y="412" height="39" fill="#a463f2"><title>💰 Meta: Llama 3.1 8B Instruct
+🏢 Provider: meta-llama
+💵 Prompt: $0.015/1M tokens
+💸 Completion: $0.020/1M tokens
+📏 Context: 131,072 tokens
+⚡ Efficiency Score: 8738 (context/price)</title></rect><rect x="200" width="701.9999999999999" y="455" height="39" fill="#9c6b4e"><title>💰 Qwen: Qwen3 32B
+🏢 Provider: qwen
+💵 Prompt: $0.018/1M tokens
+💸 Completion: $0.072/1M tokens
+📏 Context: 40,960 tokens
+⚡ Efficiency Score: 2276 (context/price)</title></rect><rect x="200" width="701.9999999999999" y="498" height="39" fill="#97bbf5"><title>💰 Mistral: Mistral Small 3.1 24B
+🏢 Provider: mistralai
+💵 Prompt: $0.018/1M tokens
+💸 Completion: $0.072/1M tokens
+📏 Context: 131,072 tokens
+⚡ Efficiency Score: 7285 (context/price)</title></rect><rect x="200" width="780" y="541" height="39" fill="#97bbf5"><title>💰 Mistral: Devstral Small 2505
+🏢 Provider: mistralai
+💵 Prompt: $0.020/1M tokens
+💸 Completion: $0.080/1M tokens
+📏 Context: 131,072 tokens
+⚡ Efficiency Score: 6556 (context/price)</title></rect><rect x="200" width="780" y="584" height="39" fill="#9c6b4e"><title>💰 Qwen: Qwen3 30B A3B
+🏢 Provider: qwen
+💵 Prompt: $0.020/1M tokens
+💸 Completion: $0.080/1M tokens
+📏 Context: 40,960 tokens
+⚡ Efficiency Score: 2049 (context/price)</title></rect><rect x="200" width="780" y="627" height="39" fill="#9498a0"><title>💰 THUDM: GLM Z1 32B
+🏢 Provider: thudm
+💵 Prompt: $0.020/1M tokens
+💸 Completion: $0.080/1M tokens
+📏 Context: 32,768 tokens
+⚡ Efficiency Score: 1639 (context/price)</title></rect></g><g aria-label="text" text-anchor="start" font-size="12" font-weight="bold" transform="translate(8,19.5)"><text y="0.32em" transform="translate(317.0475212936452,25)">$0.003</text><text y="0.32em" transform="translate(395.0792021560753,68)">$0.005</text><text y="0.32em" transform="translate(492.6188032341131,111)">$0.007</text><text y="0.32em" transform="translate(590.1584043121508,154)">$0.010</text><text y="0.32em" transform="translate(590.1584043121508,197)">$0.010</text><text y="0.32em" transform="translate(590.1584043121508,240)">$0.010</text><text y="0.32em" transform="translate(590.1584043121508,283)">$0.010</text><text y="0.32em" transform="translate(590.1584043121508,326)">$0.010</text><text y="0.32em" transform="translate(785.2376064682262,369)">$0.015</text><text y="0.32em" transform="translate(785.2376064682262,412)">$0.015</text><text y="0.32em" transform="translate(901.9999999999999,455)">$0.018</text><text y="0.32em" transform="translate(901.9999999999999,498)">$0.018</text><text y="0.32em" transform="translate(980,541)">$0.020</text><text y="0.32em" transform="translate(980,584)">$0.020</text><text y="0.32em" transform="translate(980,627)">$0.020</text></g><g aria-label="rule" stroke="currentColor"><line x1="200" x2="200" y1="20" y2="670"></line></g></svg></figure>
+    </div>
+
+    <div class="chart-container">
+        <figure class="plot-d6a7b5-figure" style="max-width: initial;"><h2>🏢 AI Model Market Leaders</h2><h3>OpenAI dominates, but competition is fierce</h3><svg class="plot-d6a7b5" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="900" height="600" viewBox="0 0 900 600"><style>:where(.plot-d6a7b5) {
+  --plot-background: white;
+  display: block;
+  height: auto;
+  height: intrinsic;
+  max-width: 100%;
+}
+:where(.plot-d6a7b5 text),
+:where(.plot-d6a7b5 tspan) {
+  white-space: pre;
+}</style><g aria-label="y-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0,20.5)"><path transform="translate(120,27)" d="M0,0L-6,0"></path><path transform="translate(120,72)" d="M0,0L-6,0"></path><path transform="translate(120,117)" d="M0,0L-6,0"></path><path transform="translate(120,162)" d="M0,0L-6,0"></path><path transform="translate(120,207)" d="M0,0L-6,0"></path><path transform="translate(120,252)" d="M0,0L-6,0"></path><path transform="translate(120,297)" d="M0,0L-6,0"></path><path transform="translate(120,342)" d="M0,0L-6,0"></path><path transform="translate(120,387)" d="M0,0L-6,0"></path><path transform="translate(120,432)" d="M0,0L-6,0"></path><path transform="translate(120,477)" d="M0,0L-6,0"></path><path transform="translate(120,522)" d="M0,0L-6,0"></path></g><g aria-label="y-axis tick label" text-anchor="end" transform="translate(-9,20.5)"><text y="0.32em" transform="translate(120,27)">openai</text><text y="0.32em" transform="translate(120,72)">mistralai</text><text y="0.32em" transform="translate(120,117)">qwen</text><text y="0.32em" transform="translate(120,162)">google</text><text y="0.32em" transform="translate(120,207)">deepseek</text><text y="0.32em" transform="translate(120,252)">meta-llama</text><text y="0.32em" transform="translate(120,297)">anthropic</text><text y="0.32em" transform="translate(120,342)">microsoft</text><text y="0.32em" transform="translate(120,387)">cohere</text><text y="0.32em" transform="translate(120,432)">x-ai</text><text y="0.32em" transform="translate(120,477)">cognitivecomputations</text><text y="0.32em" transform="translate(120,522)">nousresearch</text></g><g aria-label="y-axis label" transform="translate(-117,0)"><text y="0.71em" transform="translate(120,295) rotate(-90)">Provider</text></g><g aria-label="x-axis tick" aria-hidden="true" fill="none" stroke="currentColor"><path transform="translate(120,570)" d="M0,0L0,6"></path><path transform="translate(212.6829268292683,570)" d="M0,0L0,6"></path><path transform="translate(305.3658536585366,570)" d="M0,0L0,6"></path><path transform="translate(398.04878048780483,570)" d="M0,0L0,6"></path><path transform="translate(490.7317073170732,570)" d="M0,0L0,6"></path><path transform="translate(583.4146341463415,570)" d="M0,0L0,6"></path><path transform="translate(676.0975609756098,570)" d="M0,0L0,6"></path><path transform="translate(768.780487804878,570)" d="M0,0L0,6"></path><path transform="translate(861.4634146341463,570)" d="M0,0L0,6"></path></g><g aria-label="x-axis tick label" font-variant="tabular-nums" transform="translate(0,9)"><text y="0.71em" transform="translate(120,570)">0</text><text y="0.71em" transform="translate(212.6829268292683,570)">5</text><text y="0.71em" transform="translate(305.3658536585366,570)">10</text><text y="0.71em" transform="translate(398.04878048780483,570)">15</text><text y="0.71em" transform="translate(490.7317073170732,570)">20</text><text y="0.71em" transform="translate(583.4146341463415,570)">25</text><text y="0.71em" transform="translate(676.0975609756098,570)">30</text><text y="0.71em" transform="translate(768.780487804878,570)">35</text><text y="0.71em" transform="translate(861.4634146341463,570)">40</text></g><g aria-label="x-axis label" text-anchor="end" transform="translate(17,27)"><text transform="translate(880,570)">Number of models →</text></g><g aria-label="bar"><rect x="120" width="760" y="27" height="41" fill="#9498a0"><title>🏢 openai
+📊 41 models offered
+💰 Avg Price: $7.94/1M
+📏 Max Context: 1048K tokens
+🎨 Modalities: 2 types
+🔥 Multimodal: Yes</title></rect><rect x="120" width="648.780487804878" y="72" height="41" fill="#97bbf5"><title>🏢 mistralai
+📊 35 models offered
+💰 Avg Price: $0.47/1M
+📏 Max Context: 262K tokens
+🎨 Modalities: 2 types
+🔥 Multimodal: Yes</title></rect><rect x="120" width="630.2439024390244" y="117" height="41" fill="#4269d0"><title>🏢 qwen
+📊 34 models offered
+💰 Avg Price: $0.16/1M
+📏 Max Context: 1000K tokens
+🎨 Modalities: 2 types
+🔥 Multimodal: Yes</title></rect><rect x="120" width="463.41463414634154" y="162" height="41" fill="#3ca951"><title>🏢 google
+📊 25 models offered
+💰 Avg Price: $0.26/1M
+📏 Max Context: 2000K tokens
+🎨 Modalities: 2 types
+🔥 Multimodal: Yes</title></rect><rect x="120" width="370.7317073170732" y="207" height="41" fill="#6cc5b0"><title>🏢 deepseek
+📊 20 models offered
+💰 Avg Price: $0.13/1M
+📏 Max Context: 164K tokens
+🎨 Modalities: 1 types
+🔥 Multimodal: No</title></rect><rect x="120" width="370.7317073170732" y="252" height="41" fill="#ff8ab7"><title>🏢 meta-llama
+📊 20 models offered
+💰 Avg Price: $0.26/1M
+📏 Max Context: 1049K tokens
+🎨 Modalities: 2 types
+🔥 Multimodal: Yes</title></rect><rect x="120" width="203.90243902439028" y="297" height="41" fill="#4269d0"><title>🏢 anthropic
+📊 11 models offered
+💰 Avg Price: $5.62/1M
+📏 Max Context: 200K tokens
+🎨 Modalities: 1 types
+🔥 Multimodal: Yes</title></rect><rect x="120" width="166.8292682926829" y="342" height="41" fill="#a463f2"><title>🏢 microsoft
+📊 9 models offered
+💰 Avg Price: $0.23/1M
+📏 Max Context: 164K tokens
+🎨 Modalities: 2 types
+🔥 Multimodal: Yes</title></rect><rect x="120" width="166.8292682926829" y="387" height="41" fill="#ff725c"><title>🏢 cohere
+📊 9 models offered
+💰 Avg Price: $1.41/1M
+📏 Max Context: 128K tokens
+🎨 Modalities: 1 types
+🔥 Multimodal: No</title></rect><rect x="120" width="148.2926829268293" y="432" height="41" fill="#efb118"><title>🏢 x-ai
+📊 8 models offered
+💰 Avg Price: $2.32/1M
+📏 Max Context: 256K tokens
+🎨 Modalities: 2 types
+🔥 Multimodal: Yes</title></rect><rect x="120" width="111.21951219512195" y="477" height="41" fill="#efb118"><title>🏢 cognitivecomputations
+📊 6 models offered
+💰 Avg Price: $0.16/1M
+📏 Max Context: 33K tokens
+🎨 Modalities: 1 types
+🔥 Multimodal: No</title></rect><rect x="120" width="111.21951219512195" y="522" height="41" fill="#9c6b4e"><title>🏢 nousresearch
+📊 6 models offered
+💰 Avg Price: $0.25/1M
+📏 Max Context: 131K tokens
+🎨 Modalities: 1 types
+🔥 Multimodal: No</title></rect></g><g aria-label="text" text-anchor="start" font-size="12" font-weight="bold" transform="translate(8,20.5)"><text y="0.32em" transform="translate(880,27)">41 models</text><text y="0.32em" transform="translate(768.780487804878,72)">35 models</text><text y="0.32em" transform="translate(750.2439024390244,117)">34 models</text><text y="0.32em" transform="translate(583.4146341463415,162)">25 models</text><text y="0.32em" transform="translate(490.7317073170732,207)">20 models</text><text y="0.32em" transform="translate(490.7317073170732,252)">20 models</text><text y="0.32em" transform="translate(323.9024390243903,297)">11 models</text><text y="0.32em" transform="translate(286.8292682926829,342)">9 models</text><text y="0.32em" transform="translate(286.8292682926829,387)">9 models</text><text y="0.32em" transform="translate(268.2926829268293,432)">8 models</text><text y="0.32em" transform="translate(231.21951219512195,477)">6 models</text><text y="0.32em" transform="translate(231.21951219512195,522)">6 models</text></g><g aria-label="rule" stroke="currentColor"><line x1="120" x2="120" y1="20" y2="570"></line></g></svg></figure>
+    </div>
+
+    <div class="chart-container">
+        <figure class="plot-d6a7b5-figure" style="max-width: initial;"><h2>🔍 The Context-Price Paradox</h2><h3>Surprising: Longer context doesn't always mean higher prices</h3><svg class="plot-d6a7b5" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="900" height="600" viewBox="0 0 900 600"><style>:where(.plot-d6a7b5) {
+  --plot-background: white;
+  display: block;
+  height: auto;
+  height: intrinsic;
+  max-width: 100%;
+}
+:where(.plot-d6a7b5 text),
+:where(.plot-d6a7b5 tspan) {
+  white-space: pre;
+}</style><g aria-label="y-grid" aria-hidden="true" stroke="currentColor" stroke-opacity="0.1"><line x1="80" x2="880" y1="540" y2="540"></line><line x1="80" x2="880" y1="526.1739608943309" y2="526.1739608943309"></line><line x1="80" x2="880" y1="515.4496517972972" y2="515.4496517972972"></line><line x1="80" x2="880" y1="506.68725324894064" y2="506.68725324894064"></line><line x1="80" x2="880" y1="499.27875083760455" y2="499.27875083760455"></line><line x1="80" x2="880" y1="492.86121414327147" y2="492.86121414327147"></line><line x1="80" x2="880" y1="487.2005456035503" y2="487.2005456035503"></line><line x1="80" x2="880" y1="482.13690504623776" y2="482.13690504623776"></line><line x1="80" x2="880" y1="448.8241582951784" y2="448.8241582951784"></line><line x1="80" x2="880" y1="429.3374506497881" y2="429.3374506497881"></line><line x1="80" x2="880" y1="415.51141154411897" y2="415.51141154411897"></line><line x1="80" x2="880" y1="404.7871024470852" y2="404.7871024470852"></line><line x1="80" x2="880" y1="396.0247038987288" y2="396.0247038987288"></line><line x1="80" x2="880" y1="388.6162014873927" y2="388.6162014873927"></line><line x1="80" x2="880" y1="382.1986647930596" y2="382.1986647930596"></line><line x1="80" x2="880" y1="376.5379962533384" y2="376.5379962533384"></line><line x1="80" x2="880" y1="371.4743556960259" y2="371.4743556960259"></line><line x1="80" x2="880" y1="338.16160894496653" y2="338.16160894496653"></line><line x1="80" x2="880" y1="318.6749012995762" y2="318.6749012995762"></line><line x1="80" x2="880" y1="304.8488621939071" y2="304.8488621939071"></line><line x1="80" x2="880" y1="294.1245530968734" y2="294.1245530968734"></line><line x1="80" x2="880" y1="285.36215454851686" y2="285.36215454851686"></line><line x1="80" x2="880" y1="277.9536521371808" y2="277.9536521371808"></line><line x1="80" x2="880" y1="271.53611544284774" y2="271.53611544284774"></line><line x1="80" x2="880" y1="265.87544690312654" y2="265.87544690312654"></line><line x1="80" x2="880" y1="260.811806345814" y2="260.811806345814"></line><line x1="80" x2="880" y1="227.4990595947546" y2="227.4990595947546"></line><line x1="80" x2="880" y1="208.0123519493644" y2="208.0123519493644"></line><line x1="80" x2="880" y1="194.18631284369522" y2="194.18631284369522"></line><line x1="80" x2="880" y1="183.4620037466615" y2="183.4620037466615"></line><line x1="80" x2="880" y1="174.69960519830497" y2="174.69960519830497"></line><line x1="80" x2="880" y1="167.29110278696893" y2="167.29110278696893"></line><line x1="80" x2="880" y1="160.87356609263585" y2="160.87356609263585"></line><line x1="80" x2="880" y1="155.21289755291463" y2="155.21289755291463"></line><line x1="80" x2="880" y1="150.14925699560217" y2="150.14925699560217"></line><line x1="80" x2="880" y1="116.83651024454278" y2="116.83651024454278"></line><line x1="80" x2="880" y1="97.34980259915243" y2="97.34980259915243"></line><line x1="80" x2="880" y1="83.52376349348337" y2="83.52376349348337"></line><line x1="80" x2="880" y1="72.79945439644962" y2="72.79945439644962"></line><line x1="80" x2="880" y1="64.03705584809315" y2="64.03705584809315"></line><line x1="80" x2="880" y1="56.62855343675706" y2="56.62855343675706"></line><line x1="80" x2="880" y1="50.21101674242397" y2="50.21101674242397"></line><line x1="80" x2="880" y1="44.55034820270281" y2="44.55034820270281"></line><line x1="80" x2="880" y1="39.48670764539022" y2="39.48670764539022"></line></g><g aria-label="y-axis tick" aria-hidden="true" fill="none" stroke="currentColor"><path transform="translate(80,540)" d="M0,0L-6,0"></path><path transform="translate(80,526.1739608943309)" d="M0,0L-6,0"></path><path transform="translate(80,515.4496517972972)" d="M0,0L-6,0"></path><path transform="translate(80,506.68725324894064)" d="M0,0L-6,0"></path><path transform="translate(80,499.27875083760455)" d="M0,0L-6,0"></path><path transform="translate(80,492.86121414327147)" d="M0,0L-6,0"></path><path transform="translate(80,487.2005456035503)" d="M0,0L-6,0"></path><path transform="translate(80,482.13690504623776)" d="M0,0L-6,0"></path><path transform="translate(80,448.8241582951784)" d="M0,0L-6,0"></path><path transform="translate(80,429.3374506497881)" d="M0,0L-6,0"></path><path transform="translate(80,415.51141154411897)" d="M0,0L-6,0"></path><path transform="translate(80,404.7871024470852)" d="M0,0L-6,0"></path><path transform="translate(80,396.0247038987288)" d="M0,0L-6,0"></path><path transform="translate(80,388.6162014873927)" d="M0,0L-6,0"></path><path transform="translate(80,382.1986647930596)" d="M0,0L-6,0"></path><path transform="translate(80,376.5379962533384)" d="M0,0L-6,0"></path><path transform="translate(80,371.4743556960259)" d="M0,0L-6,0"></path><path transform="translate(80,338.16160894496653)" d="M0,0L-6,0"></path><path transform="translate(80,318.6749012995762)" d="M0,0L-6,0"></path><path transform="translate(80,304.8488621939071)" d="M0,0L-6,0"></path><path transform="translate(80,294.1245530968734)" d="M0,0L-6,0"></path><path transform="translate(80,285.36215454851686)" d="M0,0L-6,0"></path><path transform="translate(80,277.9536521371808)" d="M0,0L-6,0"></path><path transform="translate(80,271.53611544284774)" d="M0,0L-6,0"></path><path transform="translate(80,265.87544690312654)" d="M0,0L-6,0"></path><path transform="translate(80,260.811806345814)" d="M0,0L-6,0"></path><path transform="translate(80,227.4990595947546)" d="M0,0L-6,0"></path><path transform="translate(80,208.0123519493644)" d="M0,0L-6,0"></path><path transform="translate(80,194.18631284369522)" d="M0,0L-6,0"></path><path transform="translate(80,183.4620037466615)" d="M0,0L-6,0"></path><path transform="translate(80,174.69960519830497)" d="M0,0L-6,0"></path><path transform="translate(80,167.29110278696893)" d="M0,0L-6,0"></path><path transform="translate(80,160.87356609263585)" d="M0,0L-6,0"></path><path transform="translate(80,155.21289755291463)" d="M0,0L-6,0"></path><path transform="translate(80,150.14925699560217)" d="M0,0L-6,0"></path><path transform="translate(80,116.83651024454278)" d="M0,0L-6,0"></path><path transform="translate(80,97.34980259915243)" d="M0,0L-6,0"></path><path transform="translate(80,83.52376349348337)" d="M0,0L-6,0"></path><path transform="translate(80,72.79945439644962)" d="M0,0L-6,0"></path><path transform="translate(80,64.03705584809315)" d="M0,0L-6,0"></path><path transform="translate(80,56.62855343675706)" d="M0,0L-6,0"></path><path transform="translate(80,50.21101674242397)" d="M0,0L-6,0"></path><path transform="translate(80,44.55034820270281)" d="M0,0L-6,0"></path><path transform="translate(80,39.48670764539022)" d="M0,0L-6,0"></path></g><g aria-label="y-axis tick label" text-anchor="end" font-variant="tabular-nums" transform="translate(-9,0)"><text y="0.32em" transform="translate(80,540)">3m</text><text y="0.32em" transform="translate(80,526.1739608943309)"></text><text y="0.32em" transform="translate(80,515.4496517972972)"></text><text y="0.32em" transform="translate(80,506.68725324894064)"></text><text y="0.32em" transform="translate(80,499.27875083760455)"></text><text y="0.32em" transform="translate(80,492.86121414327147)"></text><text y="0.32em" transform="translate(80,487.2005456035503)"></text><text y="0.32em" transform="translate(80,482.13690504623776)">10m</text><text y="0.32em" transform="translate(80,448.8241582951784)">20m</text><text y="0.32em" transform="translate(80,429.3374506497881)">30m</text><text y="0.32em" transform="translate(80,415.51141154411897)"></text><text y="0.32em" transform="translate(80,404.7871024470852)"></text><text y="0.32em" transform="translate(80,396.0247038987288)"></text><text y="0.32em" transform="translate(80,388.6162014873927)"></text><text y="0.32em" transform="translate(80,382.1986647930596)"></text><text y="0.32em" transform="translate(80,376.5379962533384)"></text><text y="0.32em" transform="translate(80,371.4743556960259)">100m</text><text y="0.32em" transform="translate(80,338.16160894496653)">200m</text><text y="0.32em" transform="translate(80,318.6749012995762)">300m</text><text y="0.32em" transform="translate(80,304.8488621939071)"></text><text y="0.32em" transform="translate(80,294.1245530968734)"></text><text y="0.32em" transform="translate(80,285.36215454851686)"></text><text y="0.32em" transform="translate(80,277.9536521371808)"></text><text y="0.32em" transform="translate(80,271.53611544284774)"></text><text y="0.32em" transform="translate(80,265.87544690312654)"></text><text y="0.32em" transform="translate(80,260.811806345814)">1</text><text y="0.32em" transform="translate(80,227.4990595947546)">2</text><text y="0.32em" transform="translate(80,208.0123519493644)">3</text><text y="0.32em" transform="translate(80,194.18631284369522)"></text><text y="0.32em" transform="translate(80,183.4620037466615)"></text><text y="0.32em" transform="translate(80,174.69960519830497)"></text><text y="0.32em" transform="translate(80,167.29110278696893)"></text><text y="0.32em" transform="translate(80,160.87356609263585)"></text><text y="0.32em" transform="translate(80,155.21289755291463)"></text><text y="0.32em" transform="translate(80,150.14925699560217)">10</text><text y="0.32em" transform="translate(80,116.83651024454278)">20</text><text y="0.32em" transform="translate(80,97.34980259915243)">30</text><text y="0.32em" transform="translate(80,83.52376349348337)"></text><text y="0.32em" transform="translate(80,72.79945439644962)"></text><text y="0.32em" transform="translate(80,64.03705584809315)"></text><text y="0.32em" transform="translate(80,56.62855343675706)"></text><text y="0.32em" transform="translate(80,50.21101674242397)"></text><text y="0.32em" transform="translate(80,44.55034820270281)"></text><text y="0.32em" transform="translate(80,39.48670764539022)">100</text></g><g aria-label="y-axis label" text-anchor="start" transform="translate(-77,-17)"><text y="0.71em" transform="translate(80,20)">↑ Price per 1M tokens ($)</text></g><g aria-label="x-grid" aria-hidden="true" stroke="currentColor" stroke-opacity="0.1"><line x1="87.36983565399262" x2="87.36983565399262" y1="20" y2="540"></line><line x1="122.43832419796158" x2="122.43832419796158" y1="20" y2="540"></line><line x1="149.63955716403225" x2="149.63955716403225" y1="20" y2="540"></line><line x1="171.864582766971" x2="171.864582766971" y1="20" y2="540"></line><line x1="190.65557416763716" x2="190.65557416763716" y1="20" y2="540"></line><line x1="206.9330713109399" x2="206.9330713109399" y1="20" y2="540"></line><line x1="221.29084133598062" x2="221.29084133598062" y1="20" y2="540"></line><line x1="234.1343042770106" x2="234.1343042770106" y1="20" y2="540"></line><line x1="318.6290513899887" x2="318.6290513899887" y1="20" y2="540"></line><line x1="368.05530995899835" x2="368.05530995899835" y1="20" y2="540"></line><line x1="403.12379850296713" x2="403.12379850296713" y1="20" y2="540"></line><line x1="430.3250314690378" x2="430.3250314690378" y1="20" y2="540"></line><line x1="452.55005707197677" x2="452.55005707197677" y1="20" y2="540"></line><line x1="471.3410484726427" x2="471.3410484726427" y1="20" y2="540"></line><line x1="487.6185456159455" x2="487.6185456159455" y1="20" y2="540"></line><line x1="501.9763156409861" x2="501.9763156409861" y1="20" y2="540"></line><line x1="514.819778582016" x2="514.819778582016" y1="20" y2="540"></line><line x1="599.3145256949944" x2="599.3145256949944" y1="20" y2="540"></line><line x1="648.7407842640039" x2="648.7407842640039" y1="20" y2="540"></line><line x1="683.8092728079728" x2="683.8092728079728" y1="20" y2="540"></line><line x1="711.0105057740433" x2="711.0105057740433" y1="20" y2="540"></line><line x1="733.2355313769822" x2="733.2355313769822" y1="20" y2="540"></line><line x1="752.0265227776484" x2="752.0265227776484" y1="20" y2="540"></line><line x1="768.3040199209512" x2="768.3040199209512" y1="20" y2="540"></line><line x1="782.6617899459919" x2="782.6617899459919" y1="20" y2="540"></line><line x1="795.5052528870217" x2="795.5052528870217" y1="20" y2="540"></line><line x1="880" x2="880" y1="20" y2="540"></line></g><g aria-label="x-axis tick" aria-hidden="true" fill="none" stroke="currentColor"><path transform="translate(87.36983565399262,540)" d="M0,0L0,6"></path><path transform="translate(122.43832419796158,540)" d="M0,0L0,6"></path><path transform="translate(149.63955716403225,540)" d="M0,0L0,6"></path><path transform="translate(171.864582766971,540)" d="M0,0L0,6"></path><path transform="translate(190.65557416763716,540)" d="M0,0L0,6"></path><path transform="translate(206.9330713109399,540)" d="M0,0L0,6"></path><path transform="translate(221.29084133598062,540)" d="M0,0L0,6"></path><path transform="translate(234.1343042770106,540)" d="M0,0L0,6"></path><path transform="translate(318.6290513899887,540)" d="M0,0L0,6"></path><path transform="translate(368.05530995899835,540)" d="M0,0L0,6"></path><path transform="translate(403.12379850296713,540)" d="M0,0L0,6"></path><path transform="translate(430.3250314690378,540)" d="M0,0L0,6"></path><path transform="translate(452.55005707197677,540)" d="M0,0L0,6"></path><path transform="translate(471.3410484726427,540)" d="M0,0L0,6"></path><path transform="translate(487.6185456159455,540)" d="M0,0L0,6"></path><path transform="translate(501.9763156409861,540)" d="M0,0L0,6"></path><path transform="translate(514.819778582016,540)" d="M0,0L0,6"></path><path transform="translate(599.3145256949944,540)" d="M0,0L0,6"></path><path transform="translate(648.7407842640039,540)" d="M0,0L0,6"></path><path transform="translate(683.8092728079728,540)" d="M0,0L0,6"></path><path transform="translate(711.0105057740433,540)" d="M0,0L0,6"></path><path transform="translate(733.2355313769822,540)" d="M0,0L0,6"></path><path transform="translate(752.0265227776484,540)" d="M0,0L0,6"></path><path transform="translate(768.3040199209512,540)" d="M0,0L0,6"></path><path transform="translate(782.6617899459919,540)" d="M0,0L0,6"></path><path transform="translate(795.5052528870217,540)" d="M0,0L0,6"></path><path transform="translate(880,540)" d="M0,0L0,6"></path></g><g aria-label="x-axis tick label" font-variant="tabular-nums" transform="translate(0,9)"><text y="0.71em" transform="translate(87.36983565399262,540)">3K</text><text y="0.71em" transform="translate(122.43832419796158,540)"></text><text y="0.71em" transform="translate(149.63955716403225,540)"></text><text y="0.71em" transform="translate(171.864582766971,540)"></text><text y="0.71em" transform="translate(190.65557416763716,540)"></text><text y="0.71em" transform="translate(206.9330713109399,540)"></text><text y="0.71em" transform="translate(221.29084133598062,540)"></text><text y="0.71em" transform="translate(234.1343042770106,540)">10K</text><text y="0.71em" transform="translate(318.6290513899887,540)">20K</text><text y="0.71em" transform="translate(368.05530995899835,540)">30K</text><text y="0.71em" transform="translate(403.12379850296713,540)"></text><text y="0.71em" transform="translate(430.3250314690378,540)"></text><text y="0.71em" transform="translate(452.55005707197677,540)"></text><text y="0.71em" transform="translate(471.3410484726427,540)"></text><text y="0.71em" transform="translate(487.6185456159455,540)"></text><text y="0.71em" transform="translate(501.9763156409861,540)"></text><text y="0.71em" transform="translate(514.819778582016,540)">100K</text><text y="0.71em" transform="translate(599.3145256949944,540)">200K</text><text y="0.71em" transform="translate(648.7407842640039,540)">300K</text><text y="0.71em" transform="translate(683.8092728079728,540)"></text><text y="0.71em" transform="translate(711.0105057740433,540)"></text><text y="0.71em" transform="translate(733.2355313769822,540)"></text><text y="0.71em" transform="translate(752.0265227776484,540)"></text><text y="0.71em" transform="translate(768.3040199209512,540)"></text><text y="0.71em" transform="translate(782.6617899459919,540)"></text><text y="0.71em" transform="translate(795.5052528870217,540)">1000K</text><text y="0.71em" transform="translate(880,540)">2000K</text></g><g aria-label="x-axis label" text-anchor="end" transform="translate(17,57)"><text transform="translate(880,540)">Context Length (tokens) →</text></g><g aria-label="dot" fill-opacity="0.8" stroke="white"><circle cx="318.6290513899887" cy="540" r="6" fill="#6cc5b0"><title>Meta: Llama 3.2 3B Instruct
+Provider: meta-llama
+Price: $0.003/1M tokens
+Context: 20,000 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="547.8031079776199" cy="515.4496517972972" r="6" fill="#6cc5b0"><title>Meta: Llama 3.2 1B Instruct
+Provider: meta-llama
+Price: $0.005/1M tokens
+Context: 131,072 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="375.9225655368966" cy="495.9629441519069" r="6" fill="#a463f2"><title>Mistral: Mistral Nemo
+Provider: mistralai
+Price: $0.007/1M tokens
+Context: 32,000 tokens
+Ratio: 6.7x completion cost</title></circle><circle cx="375.9225655368966" cy="482.13690504623776" r="6" fill="#3ca951"><title>DeepSeek: Deepseek R1 0528 Qwen3 8B
+Provider: deepseek
+Price: $0.010/1M tokens
+Context: 32,000 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="378.8136137516632" cy="482.13690504623776" r="6" fill="#9498a0"><title>ArliAI: QwQ 32B RpR v1
+Provider: arliai
+Price: $0.010/1M tokens
+Context: 32,768 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="378.8136137516632" cy="482.13690504623776" r="6" fill="#ff725c"><title>Dolphin3.0 R1 Mistral 24B
+Provider: cognitivecomputations
+Price: $0.010/1M tokens
+Context: 32,768 tokens
+Ratio: 3.4x completion cost</title></circle><circle cx="378.8136137516632" cy="482.13690504623776" r="6" fill="#efb118"><title>Liquid: LFM 7B
+Provider: liquid
+Price: $0.010/1M tokens
+Context: 32,768 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="209.82411952570646" cy="482.13690504623776" r="6" fill="#a463f2"><title>Google: Gemma 2 9B
+Provider: google
+Price: $0.010/1M tokens
+Context: 8,192 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="509.84357121888445" cy="462.6501974008475" r="6" fill="#4269d0"><title>Agentica: Deepcoder 14B Preview
+Provider: agentica-org
+Price: $0.015/1M tokens
+Context: 96,000 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="547.8031079776199" cy="462.6501974008475" r="6" fill="#6cc5b0"><title>Meta: Llama 3.1 8B Instruct
+Provider: meta-llama
+Price: $0.015/1M tokens
+Context: 131,072 tokens
+Ratio: 1.3x completion cost</title></circle><circle cx="406.0148467177338" cy="453.9073152292052" r="6" fill="#a463f2"><title>Qwen: Qwen3 32B
+Provider: qwen
+Price: $0.018/1M tokens
+Context: 40,960 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="547.8031079776199" cy="453.9073152292052" r="6" fill="#a463f2"><title>Mistral: Mistral Small 3.1 24B
+Provider: mistralai
+Price: $0.018/1M tokens
+Context: 131,072 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="547.8031079776199" cy="448.84367467189264" r="6" fill="#a463f2"><title>Mistral: Devstral Small 2505
+Provider: mistralai
+Price: $0.020/1M tokens
+Context: 131,072 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="406.0148467177338" cy="448.84367467189264" r="6" fill="#a463f2"><title>Qwen: Qwen3 30B A3B
+Provider: qwen
+Price: $0.020/1M tokens
+Context: 40,960 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="378.8136137516632" cy="448.84367467189264" r="6" fill="#ff8ab7"><title>THUDM: GLM Z1 32B
+Provider: thudm
+Price: $0.020/1M tokens
+Context: 32,768 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="378.8136137516632" cy="448.84367467189264" r="6" fill="#4269d0"><title>Shisa AI: Shisa V2 Llama 3.3 70B 
+Provider: shisa-ai
+Price: $0.020/1M tokens
+Context: 32,768 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="294.31886663868477" cy="448.84367467189264" r="6" fill="#a463f2"><title>Qwen: Qwen2.5 VL 32B Instruct
+Provider: qwen
+Price: $0.020/1M tokens
+Context: 16,384 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="378.8136137516632" cy="448.84367467189264" r="6" fill="#a463f2"><title>Mistral: Mistral Small 3
+Provider: mistralai
+Price: $0.020/1M tokens
+Context: 32,768 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="378.8136137516632" cy="448.8241582951784" r="6" fill="#a463f2"><title>Google: Gemma 3n 4B
+Provider: google
+Price: $0.020/1M tokens
+Context: 32,768 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="547.8031079776199" cy="448.8241582951784" r="6" fill="#a463f2"><title>Google: Gemma 3 4B
+Provider: google
+Price: $0.020/1M tokens
+Context: 131,072 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="547.8031079776199" cy="448.8241582951784" r="6" fill="#6cc5b0"><title>Llama Guard 3 8B
+Provider: meta-llama
+Price: $0.020/1M tokens
+Context: 131,072 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="378.8136137516632" cy="448.8241582951784" r="6" fill="#efb118"><title>Liquid: LFM 3B
+Provider: liquid
+Price: $0.020/1M tokens
+Context: 32,768 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="209.82411952570646" cy="448.8241582951784" r="6" fill="#9c6b4e"><title>Sao10K: Llama 3 8B Lunaris
+Provider: sao10k
+Price: $0.020/1M tokens
+Context: 8,192 tokens
+Ratio: 2.5x completion cost</title></circle><circle cx="547.8031079776199" cy="438.11936557485893" r="6" fill="#97bbf5"><title>MoonshotAI: Kimi VL A3B Thinking
+Provider: moonshotai
+Price: $0.025/1M tokens
+Context: 131,072 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="547.8031079776199" cy="438.0998491981447" r="6" fill="#4269d0"><title>NousResearch: Hermes 2 Pro - Llama-3 8B
+Provider: nousresearch
+Price: $0.025/1M tokens
+Context: 131,072 tokens
+Ratio: 1.6x completion cost</title></circle><circle cx="378.8136137516632" cy="432.6532573354858" r="6" fill="#a463f2"><title>Mistral: Mistral 7B Instruct
+Provider: mistralai
+Price: $0.028/1M tokens
+Context: 32,768 tokens
+Ratio: 1.9x completion cost</title></circle><circle cx="378.8136137516632" cy="432.6532573354858" r="6" fill="#a463f2"><title>Mistral: Mistral 7B Instruct v0.3
+Provider: mistralai
+Price: $0.028/1M tokens
+Context: 32,768 tokens
+Ratio: 1.9x completion cost</title></circle><circle cx="378.8136137516632" cy="429.3374506497881" r="6" fill="#6cc5b0"><title>Tencent: Hunyuan A13B Instruct
+Provider: tencent
+Price: $0.030/1M tokens
+Context: 32,768 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="209.82411952570646" cy="429.3374506497881" r="6" fill="#6cc5b0"><title>Meta: Llama 3 8B Instruct
+Provider: meta-llama
+Price: $0.030/1M tokens
+Context: 8,192 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="547.8031079776199" cy="424.2933264691898" r="6" fill="#3ca951"><title>DeepSeek: R1 Distill Llama 70B
+Provider: deepseek
+Price: $0.033/1M tokens
+Context: 131,072 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="463.30836086464154" cy="421.92894823845216" r="6" fill="#ff8ab7"><title>THUDM: GLM 4.1V 9B Thinking
+Provider: thudm
+Price: $0.035/1M tokens
+Context: 65,536 tokens
+Ratio: 3.9x completion cost</title></circle><circle cx="544.9120597628533" cy="421.92894823845216" r="6" fill="#a463f2"><title>Qwen: Qwen3 8B
+Provider: qwen
+Price: $0.035/1M tokens
+Context: 128,000 tokens
+Ratio: 3.9x completion cost</title></circle><circle cx="544.9120597628533" cy="421.92894823845216" r="6" fill="#ff8ab7"><title>Amazon: Nova Micro 1.0
+Provider: amazon
+Price: $0.035/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="378.8136137516632" cy="419.22968591187725" r="6" fill="#ff725c"><title>Dolphin3.0 Mistral 24B
+Provider: cognitivecomputations
+Price: $0.037/1M tokens
+Context: 32,768 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="418.61314155275437" r="6" fill="#6cc5b0"><title>Cohere: Command R7B (12-2024)
+Provider: cohere
+Price: $0.037/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="795.5052528870217" cy="418.61314155275437" r="6" fill="#a463f2"><title>Google: Gemini 1.5 Flash 8B
+Provider: google
+Price: $0.037/1M tokens
+Context: 1,000,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="547.8031079776199" cy="417.9765741731867" r="6" fill="#6cc5b0"><title>Meta: Llama 3.3 70B Instruct
+Provider: meta-llama
+Price: $0.038/1M tokens
+Context: 131,072 tokens
+Ratio: 3.2x completion cost</title></circle><circle cx="547.7361278255167" cy="415.51141154411897" r="6" fill="#ff725c"><title>OpenAI: gpt-oss-20b
+Provider: openai
+Price: $0.040/1M tokens
+Context: 131,000 tokens
+Ratio: 3.7x completion cost</title></circle><circle cx="375.9225655368966" cy="415.51141154411897" r="6" fill="#3ca951"><title>DeepSeek: R1 Distill Llama 8B
+Provider: deepseek
+Price: $0.040/1M tokens
+Context: 32,000 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="378.8136137516632" cy="415.51141154411897" r="6" fill="#a463f2"><title>Mistral: Ministral 3B
+Provider: mistralai
+Price: $0.040/1M tokens
+Context: 32,768 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="463.30836086464154" cy="415.51141154411897" r="6" fill="#a463f2"><title>Qwen2.5 7B Instruct
+Provider: qwen
+Price: $0.040/1M tokens
+Context: 65,536 tokens
+Ratio: 2.5x completion cost</title></circle><circle cx="509.84357121888445" cy="406.62042406409336" r="6" fill="#a463f2"><title>Google: Gemma 3 12B
+Provider: google
+Price: $0.048/1M tokens
+Context: 96,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="378.8136137516632" cy="406.62042406409336" r="6" fill="#3ca951"><title>TheDrummer: Skyfall 36B V2
+Provider: thedrummer
+Price: $0.048/1M tokens
+Context: 32,768 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="547.8031079776199" cy="405.75804727875953" r="6" fill="#6cc5b0"><title>Meta: Llama 3.2 11B Vision Instruct
+Provider: meta-llama
+Price: $0.049/1M tokens
+Context: 131,072 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="378.8136137516632" cy="404.80661882379957" r="6" fill="#a463f2"><title>Qwen2.5 Coder 32B Instruct
+Provider: qwen
+Price: $0.050/1M tokens
+Context: 32,768 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="683.8092728079728" cy="404.78710244708526" r="6" fill="#ff725c"><title>OpenAI: GPT-5 Nano
+Provider: openai
+Price: $0.050/1M tokens
+Context: 400,000 tokens
+Ratio: 8.0x completion cost</title></circle><circle cx="544.9120597628533" cy="404.78710244708526" r="6" fill="#a463f2"><title>Mistral: Mistral Small 3.2 24B
+Provider: mistralai
+Price: $0.050/1M tokens
+Context: 128,000 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="547.8031079776199" cy="404.78710244708526" r="6" fill="#3ca951"><title>Microsoft: Phi 4 Multimodal Instruct
+Provider: microsoft
+Price: $0.050/1M tokens
+Context: 131,072 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="795.5052528870217" cy="404.78710244708526" r="6" fill="#a463f2"><title>Qwen: Qwen-Turbo
+Provider: qwen
+Price: $0.050/1M tokens
+Context: 1,000,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="406.0148467177338" cy="396.0247038987288" r="6" fill="#a463f2"><title>Qwen: Qwen3 14B
+Provider: qwen
+Price: $0.060/1M tokens
+Context: 40,960 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="294.31886663868477" cy="396.0247038987288" r="6" fill="#3ca951"><title>Microsoft: Phi 4
+Provider: microsoft
+Price: $0.060/1M tokens
+Context: 16,384 tokens
+Ratio: 2.3x completion cost</title></circle><circle cx="648.7407842640039" cy="396.0247038987288" r="6" fill="#ff8ab7"><title>Amazon: Nova Lite 1.0
+Provider: amazon
+Price: $0.060/1M tokens
+Context: 300,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="125.3293724127281" cy="396.0247038987288" r="6" fill="#97bbf5"><title>MythoMax 13B
+Provider: gryphe
+Price: $0.060/1M tokens
+Context: 4,096 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="509.84357121888445" cy="390.9805797181304" r="6" fill="#a463f2"><title>Google: Gemma 3 27B
+Provider: google
+Price: $0.067/1M tokens
+Context: 96,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="378.8136137516632" cy="390.9805797181304" r="6" fill="#a463f2"><title>Qwen2.5 72B Instruct
+Provider: qwen
+Price: $0.067/1M tokens
+Context: 32,768 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="537.0448041849551" cy="388.6162014873927" r="6" fill="#4269d0"><title>Baidu: ERNIE 4.5 21B A3B
+Provider: baidu
+Price: $0.070/1M tokens
+Context: 120,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="388.6162014873927" r="6" fill="#a463f2"><title>Mistral: Devstral Small 1.1
+Provider: mistralai
+Price: $0.070/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="378.8136137516632" cy="388.6162014873927" r="6" fill="#3ca951"><title>Microsoft: Phi 4 Reasoning Plus
+Provider: microsoft
+Price: $0.070/1M tokens
+Context: 32,768 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="547.7361278255167" cy="387.26230535037223" r="6" fill="#ff725c"><title>OpenAI: gpt-oss-120b
+Provider: openai
+Price: $0.072/1M tokens
+Context: 131,000 tokens
+Ratio: 3.9x completion cost</title></circle><circle cx="547.8031079776199" cy="385.300394801695" r="6" fill="#a463f2"><title>Qwen: QwQ 32B
+Provider: qwen
+Price: $0.075/1M tokens
+Context: 131,072 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="801.2873493165549" cy="385.300394801695" r="6" fill="#a463f2"><title>Google: Gemini 2.0 Flash Lite
+Provider: google
+Price: $0.075/1M tokens
+Context: 1,048,576 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="547.8031079776199" cy="385.300394801695" r="6" fill="#3ca951"><title>DeepSeek: R1 Distill Qwen 32B
+Provider: deepseek
+Price: $0.075/1M tokens
+Context: 131,072 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="795.5052528870217" cy="385.300394801695" r="6" fill="#a463f2"><title>Google: Gemini 1.5 Flash 
+Provider: google
+Price: $0.075/1M tokens
+Context: 1,000,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="632.2978550905982" cy="383.4349584276591" r="6" fill="#a463f2"><title>Qwen: Qwen3 235B A22B Thinking 2507
+Provider: qwen
+Price: $0.078/1M tokens
+Context: 262,144 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="632.2978550905982" cy="383.4349584276591" r="6" fill="#a463f2"><title>Qwen: Qwen3 235B A22B Instruct 2507
+Provider: qwen
+Price: $0.078/1M tokens
+Context: 262,144 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="801.2873493165549" cy="382.1986647930596" r="6" fill="#6cc5b0"><title>Meta: Llama 4 Scout
+Provider: meta-llama
+Price: $0.080/1M tokens
+Context: 1,048,576 tokens
+Ratio: 3.7x completion cost</title></circle><circle cx="378.8136137516632" cy="382.1986647930596" r="6" fill="#a463f2"><title>Mistral: Mixtral 8x7B Instruct
+Provider: mistralai
+Price: $0.080/1M tokens
+Context: 32,768 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="378.8136137516632" cy="376.5379962533384" r="6" fill="#9498a0"><title>NeverSleep: Lumimaid v0.2 8B
+Provider: neversleep
+Price: $0.090/1M tokens
+Context: 32,768 tokens
+Ratio: 6.7x completion cost</title></circle><circle cx="378.8136137516632" cy="374.8096787584379" r="6" fill="#4269d0"><title>Nous: DeepHermes 3 Mistral 24B Preview
+Provider: nousresearch
+Price: $0.093/1M tokens
+Context: 32,768 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="378.8136137516632" cy="371.4938720727402" r="6" fill="#a463f2"><title>Qwen: Qwen2.5 VL 72B Instruct
+Provider: qwen
+Price: $0.100/1M tokens
+Context: 32,768 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="371.4743556960259" r="6" fill="#9498a0"><title>Z.AI: GLM 4 32B 
+Provider: z-ai
+Price: $0.100/1M tokens
+Context: 128,000 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="544.9120597628533" cy="371.4743556960259" r="6" fill="#efb118"><title>Bytedance: UI-TARS 7B 
+Provider: bytedance
+Price: $0.100/1M tokens
+Context: 128,000 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="801.2873493165549" cy="371.4743556960259" r="6" fill="#a463f2"><title>Google: Gemini 2.5 Flash Lite
+Provider: google
+Price: $0.100/1M tokens
+Context: 1,048,576 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="801.2873493165549" cy="371.4743556960259" r="6" fill="#a463f2"><title>Google: Gemini 2.5 Flash Lite Preview 06-17
+Provider: google
+Price: $0.100/1M tokens
+Context: 1,048,576 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="801.1710408027745" cy="371.4743556960259" r="6" fill="#ff725c"><title>OpenAI: GPT-4.1 Nano
+Provider: openai
+Price: $0.100/1M tokens
+Context: 1,047,576 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="801.2873493165549" cy="371.4743556960259" r="6" fill="#a463f2"><title>Google: Gemini 2.0 Flash
+Provider: google
+Price: $0.100/1M tokens
+Context: 1,048,576 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="371.4743556960259" r="6" fill="#a463f2"><title>Mistral: Ministral 8B
+Provider: mistralai
+Price: $0.100/1M tokens
+Context: 128,000 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="378.8136137516632" cy="371.4743556960259" r="6" fill="#a463f2"><title>Mistral: Pixtral 12B
+Provider: mistralai
+Price: $0.100/1M tokens
+Context: 32,768 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="544.9120597628533" cy="371.4743556960259" r="6" fill="#3ca951"><title>Microsoft: Phi-3.5 Mini 128K Instruct
+Provider: microsoft
+Price: $0.100/1M tokens
+Context: 128,000 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="547.8031079776199" cy="371.4743556960259" r="6" fill="#4269d0"><title>Nous: Hermes 3 70B Instruct
+Provider: nousresearch
+Price: $0.100/1M tokens
+Context: 131,072 tokens
+Ratio: 2.8x completion cost</title></circle><circle cx="547.8031079776199" cy="371.4743556960259" r="6" fill="#6cc5b0"><title>Meta: Llama 3.1 70B Instruct
+Provider: meta-llama
+Price: $0.100/1M tokens
+Context: 131,072 tokens
+Ratio: 2.8x completion cost</title></circle><circle cx="544.9120597628533" cy="371.4743556960259" r="6" fill="#3ca951"><title>Microsoft: Phi-3 Mini 128K Instruct
+Provider: microsoft
+Price: $0.100/1M tokens
+Context: 128,000 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="80" cy="366.89373563196597" r="6" fill="#a463f2"><title>Mistral: Mistral 7B Instruct v0.1
+Provider: mistralai
+Price: $0.110/1M tokens
+Context: 2,824 tokens
+Ratio: 1.7x completion cost</title></circle><circle cx="547.8031079776199" cy="362.71195714766935" r="6" fill="#efb118"><title>NVIDIA: Llama 3.1 Nemotron 70B Instruct
+Provider: nvidia
+Price: $0.120/1M tokens
+Context: 131,072 tokens
+Ratio: 2.5x completion cost</title></circle><circle cx="406.0148467177338" cy="358.86509384824194" r="6" fill="#a463f2"><title>Qwen: Qwen3 235B A22B
+Provider: qwen
+Price: $0.130/1M tokens
+Context: 40,960 tokens
+Ratio: 4.6x completion cost</title></circle><circle cx="547.8031079776199" cy="358.86509384824194" r="6" fill="#efb118"><title>NVIDIA: Llama 3.3 Nemotron Super 49B v1
+Provider: nvidia
+Price: $0.130/1M tokens
+Context: 131,072 tokens
+Ratio: 3.1x completion cost</title></circle><circle cx="368.05530995899835" cy="355.3034547363333" r="6" fill="#4269d0"><title>Baidu: ERNIE 4.5 VL 28B A3B
+Provider: baidu
+Price: $0.140/1M tokens
+Context: 30,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="458.4975855316129" cy="355.3034547363333" r="6" fill="#97bbf5"><title>MoonshotAI: Kimi K2
+Provider: moonshotai
+Price: $0.140/1M tokens
+Context: 63,000 tokens
+Ratio: 17.8x completion cost</title></circle><circle cx="801.2873493165549" cy="351.98764805063564" r="6" fill="#6cc5b0"><title>Meta: Llama 4 Maverick
+Provider: meta-llama
+Price: $0.150/1M tokens
+Context: 1,048,576 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="351.98764805063564" r="6" fill="#ff725c"><title>OpenAI: GPT-4o-mini Search Preview
+Provider: openai
+Price: $0.150/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="460.417312649875" cy="351.98764805063564" r="6" fill="#3ca951"><title>DeepSeek: R1 Distill Qwen 14B
+Provider: deepseek
+Price: $0.150/1M tokens
+Context: 64,000 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="544.9120597628533" cy="351.98764805063564" r="6" fill="#6cc5b0"><title>Cohere: Command R (08-2024)
+Provider: cohere
+Price: $0.150/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="351.98764805063564" r="6" fill="#ff725c"><title>OpenAI: GPT-4o-mini
+Provider: openai
+Price: $0.150/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="351.98764805063564" r="6" fill="#ff725c"><title>OpenAI: GPT-4o-mini (2024-07-18)
+Provider: openai
+Price: $0.150/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="378.8136137516632" cy="345.9722905612996" r="6" fill="#3ca951"><title>TheDrummer: Rocinante 12B
+Provider: thedrummer
+Price: $0.170/1M tokens
+Context: 32,768 tokens
+Ratio: 2.5x completion cost</title></circle><circle cx="575.0043409436905" cy="343.24476587899335" r="6" fill="#3ca951"><title>DeepSeek: R1 0528
+Provider: deepseek
+Price: $0.180/1M tokens
+Context: 163,840 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="575.0043409436905" cy="343.24476587899335" r="6" fill="#a463f2"><title>TNG: DeepSeek R1T Chimera
+Provider: tngtech
+Price: $0.180/1M tokens
+Context: 163,840 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="575.0043409436905" cy="343.24476587899335" r="6" fill="#3ca951"><title>DeepSeek: DeepSeek V3 0324
+Provider: deepseek
+Price: $0.180/1M tokens
+Context: 163,840 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="575.0043409436905" cy="343.24476587899335" r="6" fill="#3ca951"><title>DeepSeek: DeepSeek V3
+Provider: deepseek
+Price: $0.180/1M tokens
+Context: 163,840 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="547.8031079776199" cy="343.2252495022791" r="6" fill="#9c6b4e"><title>Arcee AI: Spotlight
+Provider: arcee-ai
+Price: $0.180/1M tokens
+Context: 131,072 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="575.0043409436905" cy="343.2252495022791" r="6" fill="#6cc5b0"><title>Meta: Llama Guard 4 12B
+Provider: meta-llama
+Price: $0.180/1M tokens
+Context: 163,840 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="547.8031079776199" cy="343.2252495022791" r="6" fill="#3ca951"><title>DeepSeek: R1 Distill Qwen 1.5B
+Provider: deepseek
+Price: $0.180/1M tokens
+Context: 131,072 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="547.8031079776199" cy="338.1811253216808" r="6" fill="#9498a0"><title>Z.AI: GLM 4.5
+Provider: z-ai
+Price: $0.200/1M tokens
+Context: 131,072 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="575.0043409436905" cy="338.1811253216808" r="6" fill="#3ca951"><title>Microsoft: MAI DS R1
+Provider: microsoft
+Price: $0.200/1M tokens
+Context: 163,840 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="575.0043409436905" cy="338.1811253216808" r="6" fill="#3ca951"><title>DeepSeek: DeepSeek V3 Base
+Provider: deepseek
+Price: $0.200/1M tokens
+Context: 163,840 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="575.0043409436905" cy="338.16160894496653" r="6" fill="#3ca951"><title>DeepSeek: DeepSeek V3.1
+Provider: deepseek
+Price: $0.200/1M tokens
+Context: 163,840 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="575.0043409436905" cy="338.16160894496653" r="6" fill="#3ca951"><title>DeepSeek: DeepSeek V3.1 Base
+Provider: deepseek
+Price: $0.200/1M tokens
+Context: 163,840 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="629.4068068758316" cy="338.16160894496653" r="6" fill="#efb118"><title>AI21: Jamba Mini 1.7
+Provider: ai21
+Price: $0.200/1M tokens
+Context: 256,000 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="547.8031079776199" cy="338.16160894496653" r="6" fill="#a463f2"><title>Qwen: Qwen3 30B A3B Instruct 2507
+Provider: qwen
+Price: $0.200/1M tokens
+Context: 131,072 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="547.8031079776199" cy="338.16160894496653" r="6" fill="#9498a0"><title>Z.AI: GLM 4.5 Air
+Provider: z-ai
+Price: $0.200/1M tokens
+Context: 131,072 tokens
+Ratio: 5.5x completion cost</title></circle><circle cx="632.2978550905982" cy="338.16160894496653" r="6" fill="#a463f2"><title>Qwen: Qwen3 Coder 
+Provider: qwen
+Price: $0.200/1M tokens
+Context: 262,144 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="259.2503780947161" cy="338.16160894496653" r="6" fill="#6cc5b0"><title>OpenGVLab: InternVL3 14B
+Provider: opengvlab
+Price: $0.200/1M tokens
+Context: 12,288 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="378.8136137516632" cy="338.16160894496653" r="6" fill="#a463f2"><title>Mistral: Saba
+Provider: mistralai
+Price: $0.200/1M tokens
+Context: 32,768 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="378.8136137516632" cy="338.16160894496653" r="6" fill="#ff725c"><title>AionLabs: Aion-RP 1.0 (8B)
+Provider: aion-labs
+Price: $0.200/1M tokens
+Context: 32,768 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="795.5286554697528" cy="338.16160894496653" r="6" fill="#ff8ab7"><title>MiniMax: MiniMax-01
+Provider: minimax
+Price: $0.200/1M tokens
+Context: 1,000,192 tokens
+Ratio: 5.5x completion cost</title></circle><circle cx="378.8136137516632" cy="338.16160894496653" r="6" fill="#a463f2"><title>Qwen: QwQ 32B Preview
+Provider: qwen
+Price: $0.200/1M tokens
+Context: 32,768 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="378.8136137516632" cy="338.16160894496653" r="6" fill="#a463f2"><title>Qwen: Qwen2.5-VL 7B Instruct
+Provider: qwen
+Price: $0.200/1M tokens
+Context: 32,768 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="209.82411952570646" cy="338.16160894496653" r="6" fill="#6cc5b0"><title>Meta: LlamaGuard 2 8B
+Provider: meta-llama
+Price: $0.200/1M tokens
+Context: 8,192 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="378.8136137516632" cy="338.16160894496653" r="6" fill="#a463f2"><title>Mistral Small
+Provider: mistralai
+Price: $0.200/1M tokens
+Context: 32,768 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="199.0658157330417" cy="335.8167470909431" r="6" fill="#a463f2"><title>Qwen: Qwen VL Plus
+Provider: qwen
+Price: $0.210/1M tokens
+Context: 7,500 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="375.9225655368966" cy="329.39921039660993" r="6" fill="#ff8ab7"><title>THUDM: GLM 4 32B
+Provider: thudm
+Price: $0.240/1M tokens
+Context: 32,000 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="683.8092728079728" cy="327.4372998479328" r="6" fill="#ff725c"><title>OpenAI: GPT-5 Mini
+Provider: openai
+Price: $0.250/1M tokens
+Context: 400,000 tokens
+Ratio: 8.0x completion cost</title></circle><circle cx="544.9120597628533" cy="327.4372998479328" r="6" fill="#9c6b4e"><title>Inception: Mercury
+Provider: inception
+Price: $0.250/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="327.4372998479328" r="6" fill="#9c6b4e"><title>Inception: Mercury Coder
+Provider: inception
+Price: $0.250/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="599.3145256949944" cy="327.4372998479328" r="6" fill="#97bbf5"><title>Anthropic: Claude 3 Haiku
+Provider: anthropic
+Price: $0.250/1M tokens
+Context: 200,000 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="378.8136137516632" cy="327.4372998479328" r="6" fill="#a463f2"><title>Mistral Tiny
+Provider: mistralai
+Price: $0.250/1M tokens
+Context: 32,768 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="540.0548374288279" cy="321.990707985274" r="6" fill="#4269d0"><title>Baidu: ERNIE 4.5 300B A47B 
+Provider: baidu
+Price: $0.280/1M tokens
+Context: 123,000 tokens
+Ratio: 3.9x completion cost</title></circle><circle cx="629.4068068758316" cy="318.6749012995762" r="6" fill="#a463f2"><title>Mistral: Codestral 2508
+Provider: mistralai
+Price: $0.300/1M tokens
+Context: 256,000 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="795.5052528870217" cy="318.6749012995762" r="6" fill="#ff8ab7"><title>MiniMax: MiniMax M1
+Provider: minimax
+Price: $0.300/1M tokens
+Context: 1,000,000 tokens
+Ratio: 5.5x completion cost</title></circle><circle cx="801.2873493165549" cy="318.6749012995762" r="6" fill="#a463f2"><title>Google: Gemini 2.5 Flash
+Provider: google
+Price: $0.300/1M tokens
+Context: 1,048,576 tokens
+Ratio: 8.3x completion cost</title></circle><circle cx="547.8031079776199" cy="318.6749012995762" r="6" fill="#9c6b4e"><title>xAI: Grok 3 Mini
+Provider: x-ai
+Price: $0.300/1M tokens
+Context: 131,072 tokens
+Ratio: 1.7x completion cost</title></circle><circle cx="547.8031079776199" cy="318.6749012995762" r="6" fill="#9c6b4e"><title>xAI: Grok 3 Mini Beta
+Provider: x-ai
+Price: $0.300/1M tokens
+Context: 131,072 tokens
+Ratio: 1.7x completion cost</title></circle><circle cx="632.2978550905982" cy="318.6749012995762" r="6" fill="#a463f2"><title>Mistral: Codestral 2501
+Provider: mistralai
+Price: $0.300/1M tokens
+Context: 262,144 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="209.82411952570646" cy="318.6749012995762" r="6" fill="#6cc5b0"><title>Meta: Llama 3 70B Instruct
+Provider: meta-llama
+Price: $0.300/1M tokens
+Context: 8,192 tokens
+Ratio: 1.3x completion cost</title></circle><circle cx="632.2978550905982" cy="304.8488621939071" r="6" fill="#a463f2"><title>Mistral: Mistral Medium 3.1
+Provider: mistralai
+Price: $0.400/1M tokens
+Context: 262,144 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="547.8031079776199" cy="304.8488621939071" r="6" fill="#a463f2"><title>Mistral: Devstral Medium
+Provider: mistralai
+Price: $0.400/1M tokens
+Context: 131,072 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="294.31886663868477" cy="304.8488621939071" r="6" fill="#3ca951"><title>TheDrummer: Anubis 70B V1.1
+Provider: thedrummer
+Price: $0.400/1M tokens
+Context: 16,384 tokens
+Ratio: 1.8x completion cost</title></circle><circle cx="547.8031079776199" cy="304.8488621939071" r="6" fill="#a463f2"><title>Mistral: Mistral Medium 3
+Provider: mistralai
+Price: $0.400/1M tokens
+Context: 131,072 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="801.1710408027745" cy="304.8488621939071" r="6" fill="#ff725c"><title>OpenAI: GPT-4.1 Mini
+Provider: openai
+Price: $0.400/1M tokens
+Context: 1,047,576 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="547.8031079776199" cy="304.8488621939071" r="6" fill="#a463f2"><title>Qwen: Qwen-Plus
+Provider: qwen
+Price: $0.400/1M tokens
+Context: 131,072 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="575.0043409436905" cy="304.8488621939071" r="6" fill="#3ca951"><title>DeepSeek: R1
+Provider: deepseek
+Price: $0.400/1M tokens
+Context: 163,840 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="378.8136137516632" cy="304.8488621939071" r="6" fill="#3ca951"><title>TheDrummer: UnslopNemo 12B
+Provider: thedrummer
+Price: $0.400/1M tokens
+Context: 32,768 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="540.0548374288279" cy="302.50400033988365" r="6" fill="#4269d0"><title>Baidu: ERNIE 4.5 VL 424B A47B 
+Provider: baidu
+Price: $0.420/1M tokens
+Context: 123,000 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="174.75563098173774" cy="299.188193654186" r="6" fill="#97bbf5"><title>ReMM SLERP 13B
+Provider: undi95
+Price: $0.450/1M tokens
+Context: 6,144 tokens
+Ratio: 1.4x completion cost</title></circle><circle cx="463.30836086464154" cy="296.08646364555057" r="6" fill="#3ca951"><title>WizardLM-2 8x22B
+Provider: microsoft
+Price: $0.480/1M tokens
+Context: 65,536 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="463.30836086464154" cy="294.1245530968734" r="6" fill="#9498a0"><title>Z.AI: GLM 4.5V
+Provider: z-ai
+Price: $0.500/1M tokens
+Context: 65,536 tokens
+Ratio: 3.4x completion cost</title></circle><circle cx="403.12379850296713" cy="294.1245530968734" r="6" fill="#a463f2"><title>Mistral: Magistral Small 2506
+Provider: mistralai
+Price: $0.500/1M tokens
+Context: 40,000 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="378.8136137516632" cy="294.1245530968734" r="6" fill="#9c6b4e"><title>Arcee AI: Coder Large
+Provider: arcee-ai
+Price: $0.500/1M tokens
+Context: 32,768 tokens
+Ratio: 1.6x completion cost</title></circle><circle cx="575.0043409436905" cy="294.1245530968734" r="6" fill="#3ca951"><title>DeepSeek: DeepSeek Prover V2
+Provider: deepseek
+Price: $0.500/1M tokens
+Context: 163,840 tokens
+Ratio: 4.4x completion cost</title></circle><circle cx="547.8031079776199" cy="294.1245530968734" r="6" fill="#3ca951"><title>TheDrummer: Anubis Pro 105B V1
+Provider: thedrummer
+Price: $0.500/1M tokens
+Context: 131,072 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="544.9120597628533" cy="294.1245530968734" r="6" fill="#6cc5b0"><title>Cohere: Command R
+Provider: cohere
+Price: $0.500/1M tokens
+Context: 128,000 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="544.9120597628533" cy="294.1245530968734" r="6" fill="#6cc5b0"><title>Cohere: Command R (03-2024)
+Provider: cohere
+Price: $0.500/1M tokens
+Context: 128,000 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="294.32630660650074" cy="294.1245530968734" r="6" fill="#ff725c"><title>OpenAI: GPT-3.5 Turbo
+Provider: openai
+Price: $0.500/1M tokens
+Context: 16,385 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="547.8031079776199" cy="285.36215454851686" r="6" fill="#efb118"><title>NVIDIA: Llama 3.1 Nemotron Ultra 253B v1
+Provider: nvidia
+Price: $0.600/1M tokens
+Context: 131,072 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="209.82411952570646" cy="285.36215454851686" r="6" fill="#9498a0"><title>Infermatic: Mistral Nemo Inferor 12B
+Provider: infermatic
+Price: $0.600/1M tokens
+Context: 8,192 tokens
+Ratio: 1.7x completion cost</title></circle><circle cx="378.8136137516632" cy="285.36215454851686" r="6" fill="#4269d0"><title>Nous: Hermes 2 Mixtral 8x7B DPO
+Provider: nousresearch
+Price: $0.600/1M tokens
+Context: 32,768 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="547.8031079776199" cy="281.51529124908956" r="6" fill="#9c6b4e"><title>Sao10K: Llama 3.3 Euryale 70B
+Provider: sao10k
+Price: $0.650/1M tokens
+Context: 131,072 tokens
+Ratio: 1.2x completion cost</title></circle><circle cx="378.8136137516632" cy="281.51529124908956" r="6" fill="#9c6b4e"><title>Sao10K: Llama 3.1 Euryale 70B v2.2
+Provider: sao10k
+Price: $0.650/1M tokens
+Context: 32,768 tokens
+Ratio: 1.2x completion cost</title></circle><circle cx="209.82411952570646" cy="281.51529124908956" r="6" fill="#a463f2"><title>Google: Gemma 2 27B
+Provider: google
+Price: $0.650/1M tokens
+Context: 8,192 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="209.82411952570646" cy="277.9536521371808" r="6" fill="#6cc5b0"><title>AlfredPros: CodeLLaMa 7B Instruct Solidity
+Provider: alfredpros
+Price: $0.700/1M tokens
+Context: 8,192 tokens
+Ratio: 1.6x completion cost</title></circle><circle cx="547.8031079776199" cy="277.9536521371808" r="6" fill="#ff725c"><title>AionLabs: Aion-1.0-Mini
+Provider: aion-labs
+Price: $0.700/1M tokens
+Context: 131,072 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="547.8031079776199" cy="277.9536521371808" r="6" fill="#4269d0"><title>Nous: Hermes 3 405B Instruct
+Provider: nousresearch
+Price: $0.700/1M tokens
+Context: 131,072 tokens
+Ratio: 1.1x completion cost</title></circle><circle cx="125.3293724127281" cy="277.9536521371808" r="6" fill="#ff8ab7"><title>Pygmalion: Mythalion 13B
+Provider: pygmalionai
+Price: $0.700/1M tokens
+Context: 4,096 tokens
+Ratio: 1.6x completion cost</title></circle><circle cx="547.8031079776199" cy="274.63784545148314" r="6" fill="#9c6b4e"><title>Arcee AI: Virtuoso Large
+Provider: arcee-ai
+Price: $0.750/1M tokens
+Context: 131,072 tokens
+Ratio: 1.6x completion cost</title></circle><circle cx="125.3293724127281" cy="271.53611544284774" r="6" fill="#ff8ab7"><title>EleutherAI: Llemma 7b
+Provider: eleutherai
+Price: $0.800/1M tokens
+Context: 4,096 tokens
+Ratio: 1.5x completion cost</title></circle><circle cx="199.0658157330417" cy="271.53611544284774" r="6" fill="#a463f2"><title>Qwen: Qwen VL Max
+Provider: qwen
+Price: $0.800/1M tokens
+Context: 7,500 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="648.7407842640039" cy="271.53611544284774" r="6" fill="#ff8ab7"><title>Amazon: Nova Pro 1.0
+Provider: amazon
+Price: $0.800/1M tokens
+Context: 300,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="599.3145256949944" cy="271.53611544284774" r="6" fill="#97bbf5"><title>Anthropic: Claude 3.5 Haiku
+Provider: anthropic
+Price: $0.800/1M tokens
+Context: 200,000 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="599.3145256949944" cy="271.53611544284774" r="6" fill="#97bbf5"><title>Anthropic: Claude 3.5 Haiku (2024-10-22)
+Provider: anthropic
+Price: $0.800/1M tokens
+Context: 200,000 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="378.8136137516632" cy="271.53611544284774" r="6" fill="#6cc5b0"><title>Meta: Llama 3.1 405B Instruct
+Provider: meta-llama
+Price: $0.800/1M tokens
+Context: 32,768 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="125.3293724127281" cy="271.53611544284774" r="6" fill="#efb118"><title>Midnight Rose 70B
+Provider: sophosympatheia
+Price: $0.800/1M tokens
+Context: 4,096 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="547.8031079776199" cy="268.6224879621471" r="6" fill="#ff725c"><title>Switchpoint Router
+Provider: switchpoint
+Price: $0.850/1M tokens
+Context: 131,072 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="209.82411952570646" cy="266.9554953787879" r="6" fill="#9498a0"><title>Typhoon2 70B Instruct
+Provider: scb10x
+Price: $0.880/1M tokens
+Context: 8,192 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="490.5095938307122" cy="265.8754469031266" r="6" fill="#9c6b4e"><title>Morph: Morph V3 Large
+Provider: morph
+Price: $0.900/1M tokens
+Context: 81,920 tokens
+Ratio: 2.1x completion cost</title></circle><circle cx="490.5095938307122" cy="265.8754469031266" r="6" fill="#9c6b4e"><title>Morph: Morph V3 Fast
+Provider: morph
+Price: $0.900/1M tokens
+Context: 81,920 tokens
+Ratio: 2.1x completion cost</title></circle><circle cx="547.8031079776199" cy="265.8754469031266" r="6" fill="#9c6b4e"><title>Arcee AI: Maestro Reasoning
+Provider: arcee-ai
+Price: $0.900/1M tokens
+Context: 131,072 tokens
+Ratio: 3.7x completion cost</title></circle><circle cx="291.42781842391827" cy="265.8754469031266" r="6" fill="#ff725c"><title>Dolphin 2.9.2 Mixtral 8x22B 🐬
+Provider: cognitivecomputations
+Price: $0.900/1M tokens
+Context: 16,000 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="378.8136137516632" cy="265.8754469031266" r="6" fill="#a463f2"><title>Qwen 2 72B Instruct
+Provider: qwen
+Price: $0.900/1M tokens
+Context: 32,768 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="463.30836086464154" cy="265.8754469031266" r="6" fill="#a463f2"><title>Mistral: Mixtral 8x22B Instruct
+Provider: mistralai
+Price: $0.900/1M tokens
+Context: 65,536 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="543.9559752331633" cy="260.811806345814" r="6" fill="#3ca951"><title>Perplexity: Sonar Reasoning
+Provider: perplexity
+Price: $1.000/1M tokens
+Context: 127,000 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="544.0250643986369" cy="260.811806345814" r="6" fill="#3ca951"><title>Perplexity: Sonar
+Provider: perplexity
+Price: $1.000/1M tokens
+Context: 127,072 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="544.9120597628533" cy="260.811806345814" r="6" fill="#3ca951"><title>Microsoft: Phi-3 Medium 128K Instruct
+Provider: microsoft
+Price: $1.000/1M tokens
+Context: 128,000 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="125.3293724127281" cy="260.811806345814" r="6" fill="#6cc5b0"><title>Cohere: Command
+Provider: cohere
+Price: $1.000/1M tokens
+Context: 4,096 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="125.2996079997757" cy="260.811806345814" r="6" fill="#ff725c"><title>OpenAI: GPT-3.5 Turbo (older v0613)
+Provider: openai
+Price: $1.000/1M tokens
+Context: 4,095 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="125.3293724127281" cy="260.811806345814" r="6" fill="#9498a0"><title>Noromaid 20B
+Provider: neversleep
+Price: $1.000/1M tokens
+Context: 4,096 tokens
+Ratio: 1.8x completion cost</title></circle><circle cx="599.3145256949944" cy="256.2311862817541" r="6" fill="#ff725c"><title>OpenAI: o4 Mini High
+Provider: openai
+Price: $1.100/1M tokens
+Context: 200,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="599.3145256949944" cy="256.2311862817541" r="6" fill="#ff725c"><title>OpenAI: o4 Mini
+Provider: openai
+Price: $1.100/1M tokens
+Context: 200,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="599.3145256949944" cy="256.2311862817541" r="6" fill="#ff725c"><title>OpenAI: o3 Mini High
+Provider: openai
+Price: $1.100/1M tokens
+Context: 200,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="599.3145256949944" cy="256.2311862817541" r="6" fill="#ff725c"><title>OpenAI: o3 Mini
+Provider: openai
+Price: $1.100/1M tokens
+Context: 200,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="256.2311862817541" r="6" fill="#ff725c"><title>OpenAI: o1-mini
+Provider: openai
+Price: $1.100/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="256.2311862817541" r="6" fill="#ff725c"><title>OpenAI: o1-mini (2024-09-12)
+Provider: openai
+Price: $1.100/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="206.9330713109399" cy="255.15113780609286" r="6" fill="#ff725c"><title>Mancer: Weaver (alpha)
+Provider: mancer
+Price: $1.125/1M tokens
+Context: 8,000 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="547.8031079776199" cy="252.0494077974575" r="6" fill="#6cc5b0"><title>Meta: Llama 3.2 90B Vision Instruct
+Provider: meta-llama
+Price: $1.200/1M tokens
+Context: 131,072 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="683.8092728079728" cy="250.08749724878032" r="6" fill="#ff725c"><title>OpenAI: GPT-5 Chat
+Provider: openai
+Price: $1.250/1M tokens
+Context: 400,000 tokens
+Ratio: 8.0x completion cost</title></circle><circle cx="683.8092728079728" cy="250.08749724878032" r="6" fill="#ff725c"><title>OpenAI: GPT-5
+Provider: openai
+Price: $1.250/1M tokens
+Context: 400,000 tokens
+Ratio: 8.0x completion cost</title></circle><circle cx="801.2873493165549" cy="250.08749724878032" r="6" fill="#a463f2"><title>Google: Gemini 2.5 Pro
+Provider: google
+Price: $1.250/1M tokens
+Context: 1,048,576 tokens
+Ratio: 8.0x completion cost</title></circle><circle cx="801.2873493165549" cy="250.08749724878032" r="6" fill="#a463f2"><title>Google: Gemini 2.5 Pro Preview 06-05
+Provider: google
+Price: $1.250/1M tokens
+Context: 1,048,576 tokens
+Ratio: 8.0x completion cost</title></circle><circle cx="801.2873493165549" cy="250.08749724878032" r="6" fill="#a463f2"><title>Google: Gemini 2.5 Pro Preview 05-06
+Provider: google
+Price: $1.250/1M tokens
+Context: 1,048,576 tokens
+Ratio: 8.0x completion cost</title></circle><circle cx="880" cy="250.08749724878032" r="6" fill="#a463f2"><title>Google: Gemini 1.5 Pro
+Provider: google
+Price: $1.250/1M tokens
+Context: 2,000,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="209.82411952570646" cy="241.97021086346783" r="6" fill="#9c6b4e"><title>Sao10k: Llama 3 Euryale 70B v2.1
+Provider: sao10k
+Price: $1.480/1M tokens
+Context: 8,192 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="599.3145256949944" cy="241.32509870042372" r="6" fill="#ff725c"><title>OpenAI: Codex Mini
+Provider: openai
+Price: $1.500/1M tokens
+Context: 200,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="125.2996079997757" cy="241.32509870042372" r="6" fill="#ff725c"><title>OpenAI: GPT-3.5 Turbo Instruct
+Provider: openai
+Price: $1.500/1M tokens
+Context: 4,095 tokens
+Ratio: 1.3x completion cost</title></circle><circle cx="378.8136137516632" cy="238.22336869178835" r="6" fill="#a463f2"><title>Qwen: Qwen-Max 
+Provider: qwen
+Price: $1.600/1M tokens
+Context: 32,768 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="629.4068068758316" cy="227.4990595947546" r="6" fill="#efb118"><title>AI21: Jamba Large 1.7
+Provider: ai21
+Price: $2.000/1M tokens
+Context: 256,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="406.0148467177338" cy="227.4990595947546" r="6" fill="#a463f2"><title>Mistral: Magistral Medium 2506
+Provider: mistralai
+Price: $2.000/1M tokens
+Context: 40,960 tokens
+Ratio: 2.5x completion cost</title></circle><circle cx="406.0148467177338" cy="227.4990595947546" r="6" fill="#a463f2"><title>Mistral: Magistral Medium 2506 (thinking)
+Provider: mistralai
+Price: $2.000/1M tokens
+Context: 40,960 tokens
+Ratio: 2.5x completion cost</title></circle><circle cx="599.3145256949944" cy="227.4990595947546" r="6" fill="#ff725c"><title>OpenAI: o3
+Provider: openai
+Price: $2.000/1M tokens
+Context: 200,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="801.1710408027745" cy="227.4990595947546" r="6" fill="#ff725c"><title>OpenAI: GPT-4.1
+Provider: openai
+Price: $2.000/1M tokens
+Context: 1,047,576 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="378.8136137516632" cy="227.4990595947546" r="6" fill="#6cc5b0"><title>Cohere: Command A
+Provider: cohere
+Price: $2.000/1M tokens
+Context: 32,768 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="227.4990595947546" r="6" fill="#3ca951"><title>Perplexity: Sonar Reasoning Pro
+Provider: perplexity
+Price: $2.000/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="227.4990595947546" r="6" fill="#3ca951"><title>Perplexity: Sonar Deep Research
+Provider: perplexity
+Price: $2.000/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="227.4990595947546" r="6" fill="#3ca951"><title>Perplexity: R1 1776
+Provider: perplexity
+Price: $2.000/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="378.8136137516632" cy="227.4990595947546" r="6" fill="#9c6b4e"><title>xAI: Grok 2 Vision 1212
+Provider: x-ai
+Price: $2.000/1M tokens
+Context: 32,768 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="547.8031079776199" cy="227.4990595947546" r="6" fill="#9c6b4e"><title>xAI: Grok 2 1212
+Provider: x-ai
+Price: $2.000/1M tokens
+Context: 131,072 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="547.8031079776199" cy="227.4990595947546" r="6" fill="#a463f2"><title>Mistral Large 2411
+Provider: mistralai
+Price: $2.000/1M tokens
+Context: 131,072 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="547.8031079776199" cy="227.4990595947546" r="6" fill="#a463f2"><title>Mistral Large 2407
+Provider: mistralai
+Price: $2.000/1M tokens
+Context: 131,072 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="547.8031079776199" cy="227.4990595947546" r="6" fill="#a463f2"><title>Mistral: Pixtral Large 2411
+Provider: mistralai
+Price: $2.000/1M tokens
+Context: 131,072 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="294.31886663868477" cy="227.4990595947546" r="6" fill="#a463f2"><title>Magnum v4 72B
+Provider: anthracite-org
+Price: $2.000/1M tokens
+Context: 16,384 tokens
+Ratio: 2.5x completion cost</title></circle><circle cx="378.8136137516632" cy="227.4990595947546" r="6" fill="#6cc5b0"><title>Meta: Llama 3.1 405B (base)
+Provider: meta-llama
+Price: $2.000/1M tokens
+Context: 32,768 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="544.9120597628533" cy="227.4990595947546" r="6" fill="#a463f2"><title>Mistral Large
+Provider: mistralai
+Price: $2.000/1M tokens
+Context: 128,000 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="544.9120597628533" cy="216.77475049772093" r="6" fill="#ff725c"><title>OpenAI: GPT-4o Audio
+Provider: openai
+Price: $2.500/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="216.77475049772093" r="6" fill="#ff725c"><title>OpenAI: GPT-4o Search Preview
+Provider: openai
+Price: $2.500/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="216.77475049772093" r="6" fill="#ff725c"><title>OpenAI: GPT-4o (2024-11-20)
+Provider: openai
+Price: $2.500/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="206.9330713109399" cy="216.77475049772093" r="6" fill="#4269d0"><title>Inflection: Inflection 3 Productivity
+Provider: inflection
+Price: $2.500/1M tokens
+Context: 8,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="206.9330713109399" cy="216.77475049772093" r="6" fill="#4269d0"><title>Inflection: Inflection 3 Pi
+Provider: inflection
+Price: $2.500/1M tokens
+Context: 8,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="216.77475049772093" r="6" fill="#6cc5b0"><title>Cohere: Command R+ (08-2024)
+Provider: cohere
+Price: $2.500/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="216.77475049772093" r="6" fill="#ff725c"><title>OpenAI: GPT-4o (2024-08-06)
+Provider: openai
+Price: $2.500/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="544.9120597628533" cy="216.77475049772093" r="6" fill="#ff725c"><title>OpenAI: GPT-4o
+Provider: openai
+Price: $2.500/1M tokens
+Context: 128,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="629.4068068758316" cy="208.0123519493644" r="6" fill="#9c6b4e"><title>xAI: Grok 4
+Provider: x-ai
+Price: $3.000/1M tokens
+Context: 256,000 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="547.8031079776199" cy="208.0123519493644" r="6" fill="#9c6b4e"><title>xAI: Grok 3
+Provider: x-ai
+Price: $3.000/1M tokens
+Context: 131,072 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="599.3145256949944" cy="208.0123519493644" r="6" fill="#97bbf5"><title>Anthropic: Claude Sonnet 4
+Provider: anthropic
+Price: $3.000/1M tokens
+Context: 200,000 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="547.8031079776199" cy="208.0123519493644" r="6" fill="#9c6b4e"><title>xAI: Grok 3 Beta
+Provider: x-ai
+Price: $3.000/1M tokens
+Context: 131,072 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="599.3145256949944" cy="208.0123519493644" r="6" fill="#3ca951"><title>Perplexity: Sonar Pro
+Provider: perplexity
+Price: $3.000/1M tokens
+Context: 200,000 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="599.3145256949944" cy="208.0123519493644" r="6" fill="#97bbf5"><title>Anthropic: Claude 3.7 Sonnet
+Provider: anthropic
+Price: $3.000/1M tokens
+Context: 200,000 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="599.3145256949944" cy="208.0123519493644" r="6" fill="#97bbf5"><title>Anthropic: Claude 3.7 Sonnet (thinking)
+Provider: anthropic
+Price: $3.000/1M tokens
+Context: 200,000 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="599.3145256949944" cy="208.0123519493644" r="6" fill="#97bbf5"><title>Anthropic: Claude 3.5 Sonnet
+Provider: anthropic
+Price: $3.000/1M tokens
+Context: 200,000 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="378.8136137516632" cy="208.0123519493644" r="6" fill="#a463f2"><title>Magnum v2 72B
+Provider: anthracite-org
+Price: $3.000/1M tokens
+Context: 32,768 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="599.3145256949944" cy="208.0123519493644" r="6" fill="#97bbf5"><title>Anthropic: Claude 3.5 Sonnet (2024-06-20)
+Provider: anthropic
+Price: $3.000/1M tokens
+Context: 200,000 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="544.9120597628533" cy="208.0123519493644" r="6" fill="#6cc5b0"><title>Cohere: Command R+
+Provider: cohere
+Price: $3.000/1M tokens
+Context: 128,000 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="544.9120597628533" cy="208.0123519493644" r="6" fill="#6cc5b0"><title>Cohere: Command R+ (04-2024)
+Provider: cohere
+Price: $3.000/1M tokens
+Context: 128,000 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="294.32630660650074" cy="208.0123519493644" r="6" fill="#ff725c"><title>OpenAI: GPT-3.5 Turbo 16k
+Provider: openai
+Price: $3.000/1M tokens
+Context: 16,385 tokens
+Ratio: 1.3x completion cost</title></circle><circle cx="547.8031079776199" cy="194.18631284369522" r="6" fill="#ff725c"><title>AionLabs: Aion-1.0
+Provider: aion-labs
+Price: $4.000/1M tokens
+Context: 131,072 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="209.82411952570646" cy="194.18631284369522" r="6" fill="#9498a0"><title>NeverSleep: Llama 3 Lumimaid 70B
+Provider: neversleep
+Price: $4.000/1M tokens
+Context: 8,192 tokens
+Ratio: 1.5x completion cost</title></circle><circle cx="174.75563098173774" cy="194.18631284369522" r="6" fill="#3ca951"><title>Goliath 120B
+Provider: alpindale
+Price: $4.000/1M tokens
+Context: 6,144 tokens
+Ratio: 1.4x completion cost</title></circle><circle cx="291.42781842391827" cy="188.52564430397405" r="6" fill="#97bbf5"><title>SorcererLM 8x22B
+Provider: raifle
+Price: $4.500/1M tokens
+Context: 16,000 tokens
+Ratio: 1.0x completion cost</title></circle><circle cx="209.82411952570646" cy="183.4620037466615" r="6" fill="#9c6b4e"><title>xAI: Grok Vision Beta
+Provider: x-ai
+Price: $5.000/1M tokens
+Context: 8,192 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="544.9120597628533" cy="183.4620037466615" r="6" fill="#ff725c"><title>OpenAI: ChatGPT-4o
+Provider: openai
+Price: $5.000/1M tokens
+Context: 128,000 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="544.9120597628533" cy="183.4620037466615" r="6" fill="#ff725c"><title>OpenAI: GPT-4o (2024-05-13)
+Provider: openai
+Price: $5.000/1M tokens
+Context: 128,000 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="544.9120597628533" cy="174.69960519830497" r="6" fill="#ff725c"><title>OpenAI: GPT-4o (extended)
+Provider: openai
+Price: $6.000/1M tokens
+Context: 128,000 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="544.9120597628533" cy="150.14925699560217" r="6" fill="#ff725c"><title>OpenAI: GPT-4 Turbo
+Provider: openai
+Price: $10.000/1M tokens
+Context: 128,000 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="544.9120597628533" cy="150.14925699560217" r="6" fill="#ff725c"><title>OpenAI: GPT-4 Turbo Preview
+Provider: openai
+Price: $10.000/1M tokens
+Context: 128,000 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="544.9120597628533" cy="150.14925699560217" r="6" fill="#ff725c"><title>OpenAI: GPT-4 Turbo (older v1106)
+Provider: openai
+Price: $10.000/1M tokens
+Context: 128,000 tokens
+Ratio: 3.0x completion cost</title></circle><circle cx="599.3145256949944" cy="130.66254935021183" r="6" fill="#97bbf5"><title>Anthropic: Claude Opus 4.1
+Provider: anthropic
+Price: $15.000/1M tokens
+Context: 200,000 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="599.3145256949944" cy="130.66254935021183" r="6" fill="#97bbf5"><title>Anthropic: Claude Opus 4
+Provider: anthropic
+Price: $15.000/1M tokens
+Context: 200,000 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="599.3145256949944" cy="130.66254935021183" r="6" fill="#ff725c"><title>OpenAI: o1
+Provider: openai
+Price: $15.000/1M tokens
+Context: 200,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="599.3145256949944" cy="130.66254935021183" r="6" fill="#97bbf5"><title>Anthropic: Claude 3 Opus
+Provider: anthropic
+Price: $15.000/1M tokens
+Context: 200,000 tokens
+Ratio: 5.0x completion cost</title></circle><circle cx="599.3145256949944" cy="116.83651024454278" r="6" fill="#ff725c"><title>OpenAI: o3 Pro
+Provider: openai
+Price: $20.000/1M tokens
+Context: 200,000 tokens
+Ratio: 4.0x completion cost</title></circle><circle cx="209.80923822767897" cy="97.34980259915243" r="6" fill="#ff725c"><title>OpenAI: GPT-4
+Provider: openai
+Price: $30.000/1M tokens
+Context: 8,191 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="209.80923822767897" cy="97.34980259915243" r="6" fill="#ff725c"><title>OpenAI: GPT-4 (older v0314)
+Provider: openai
+Price: $30.000/1M tokens
+Context: 8,191 tokens
+Ratio: 2.0x completion cost</title></circle><circle cx="599.3145256949944" cy="20" r="6" fill="#ff725c"><title>OpenAI: o1-pro
+Provider: openai
+Price: $150.000/1M tokens
+Context: 200,000 tokens
+Ratio: 4.0x completion cost</title></circle></g><rect aria-label="frame" fill="none" stroke="currentColor" x="80" y="20" width="800" height="520"></rect></svg></figure>
+    </div>
+
+    <div class="chart-container">
+        <figure class="plot-d6a7b5-figure" style="max-width: initial;"><h2>🎯 Provider Strategy Map</h2><h3>Volume vs Premium positioning across providers</h3><svg class="plot-d6a7b5" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="900" height="600" viewBox="0 0 900 600"><style>:where(.plot-d6a7b5) {
+  --plot-background: white;
+  display: block;
+  height: auto;
+  height: intrinsic;
+  max-width: 100%;
+}
+:where(.plot-d6a7b5 text),
+:where(.plot-d6a7b5 tspan) {
+  white-space: pre;
+}</style><g aria-label="y-grid" aria-hidden="true" stroke="currentColor" stroke-opacity="0.1"><line x1="80" x2="880" y1="540" y2="540"></line><line x1="80" x2="880" y1="529.7064380138088" y2="529.7064380138088"></line><line x1="80" x2="880" y1="521.0033553618291" y2="521.0033553618291"></line><line x1="80" x2="880" y1="513.4644022547299" y2="513.4644022547299"></line><line x1="80" x2="880" y1="506.8145743365702" y2="506.8145743365702"></line><line x1="80" x2="880" y1="500.8661005636824" y2="500.8661005636824"></line><line x1="80" x2="880" y1="461.7322011273649" y2="461.7322011273649"></line><line x1="80" x2="880" y1="438.84033745012636" y2="438.84033745012636"></line><line x1="80" x2="880" y1="422.5983016910473" y2="422.5983016910473"></line><line x1="80" x2="880" y1="410" y2="410"></line><line x1="80" x2="880" y1="399.7064380138088" y2="399.7064380138088"></line><line x1="80" x2="880" y1="391.00335536182905" y2="391.00335536182905"></line><line x1="80" x2="880" y1="383.4644022547298" y2="383.4644022547298"></line><line x1="80" x2="880" y1="376.8145743365702" y2="376.8145743365702"></line><line x1="80" x2="880" y1="370.8661005636824" y2="370.8661005636824"></line><line x1="80" x2="880" y1="331.7322011273649" y2="331.7322011273649"></line><line x1="80" x2="880" y1="308.8403374501263" y2="308.8403374501263"></line><line x1="80" x2="880" y1="292.5983016910473" y2="292.5983016910473"></line><line x1="80" x2="880" y1="280" y2="280"></line><line x1="80" x2="880" y1="269.7064380138087" y2="269.7064380138087"></line><line x1="80" x2="880" y1="261.00335536182905" y2="261.00335536182905"></line><line x1="80" x2="880" y1="253.46440225472975" y2="253.46440225472975"></line><line x1="80" x2="880" y1="246.81457433657016" y2="246.81457433657016"></line><line x1="80" x2="880" y1="240.86610056368244" y2="240.86610056368244"></line><line x1="80" x2="880" y1="201.73220112736487" y2="201.73220112736487"></line><line x1="80" x2="880" y1="178.8403374501263" y2="178.8403374501263"></line><line x1="80" x2="880" y1="162.5983016910473" y2="162.5983016910473"></line><line x1="80" x2="880" y1="150" y2="150"></line><line x1="80" x2="880" y1="139.70643801380874" y2="139.70643801380874"></line><line x1="80" x2="880" y1="131.00335536182902" y2="131.00335536182902"></line><line x1="80" x2="880" y1="123.4644022547298" y2="123.4644022547298"></line><line x1="80" x2="880" y1="116.81457433657022" y2="116.81457433657022"></line><line x1="80" x2="880" y1="110.86610056368244" y2="110.86610056368244"></line><line x1="80" x2="880" y1="71.73220112736487" y2="71.73220112736487"></line><line x1="80" x2="880" y1="48.8403374501263" y2="48.8403374501263"></line><line x1="80" x2="880" y1="32.59830169104731" y2="32.59830169104731"></line><line x1="80" x2="880" y1="20" y2="20"></line></g><g aria-label="y-axis tick" aria-hidden="true" fill="none" stroke="currentColor"><path transform="translate(80,540)" d="M0,0L-6,0"></path><path transform="translate(80,529.7064380138088)" d="M0,0L-6,0"></path><path transform="translate(80,521.0033553618291)" d="M0,0L-6,0"></path><path transform="translate(80,513.4644022547299)" d="M0,0L-6,0"></path><path transform="translate(80,506.8145743365702)" d="M0,0L-6,0"></path><path transform="translate(80,500.8661005636824)" d="M0,0L-6,0"></path><path transform="translate(80,461.7322011273649)" d="M0,0L-6,0"></path><path transform="translate(80,438.84033745012636)" d="M0,0L-6,0"></path><path transform="translate(80,422.5983016910473)" d="M0,0L-6,0"></path><path transform="translate(80,410)" d="M0,0L-6,0"></path><path transform="translate(80,399.7064380138088)" d="M0,0L-6,0"></path><path transform="translate(80,391.00335536182905)" d="M0,0L-6,0"></path><path transform="translate(80,383.4644022547298)" d="M0,0L-6,0"></path><path transform="translate(80,376.8145743365702)" d="M0,0L-6,0"></path><path transform="translate(80,370.8661005636824)" d="M0,0L-6,0"></path><path transform="translate(80,331.7322011273649)" d="M0,0L-6,0"></path><path transform="translate(80,308.8403374501263)" d="M0,0L-6,0"></path><path transform="translate(80,292.5983016910473)" d="M0,0L-6,0"></path><path transform="translate(80,280)" d="M0,0L-6,0"></path><path transform="translate(80,269.7064380138087)" d="M0,0L-6,0"></path><path transform="translate(80,261.00335536182905)" d="M0,0L-6,0"></path><path transform="translate(80,253.46440225472975)" d="M0,0L-6,0"></path><path transform="translate(80,246.81457433657016)" d="M0,0L-6,0"></path><path transform="translate(80,240.86610056368244)" d="M0,0L-6,0"></path><path transform="translate(80,201.73220112736487)" d="M0,0L-6,0"></path><path transform="translate(80,178.8403374501263)" d="M0,0L-6,0"></path><path transform="translate(80,162.5983016910473)" d="M0,0L-6,0"></path><path transform="translate(80,150)" d="M0,0L-6,0"></path><path transform="translate(80,139.70643801380874)" d="M0,0L-6,0"></path><path transform="translate(80,131.00335536182902)" d="M0,0L-6,0"></path><path transform="translate(80,123.4644022547298)" d="M0,0L-6,0"></path><path transform="translate(80,116.81457433657022)" d="M0,0L-6,0"></path><path transform="translate(80,110.86610056368244)" d="M0,0L-6,0"></path><path transform="translate(80,71.73220112736487)" d="M0,0L-6,0"></path><path transform="translate(80,48.8403374501263)" d="M0,0L-6,0"></path><path transform="translate(80,32.59830169104731)" d="M0,0L-6,0"></path><path transform="translate(80,20)" d="M0,0L-6,0"></path></g><g aria-label="y-axis tick label" text-anchor="end" font-variant="tabular-nums" transform="translate(-9,0)"><text y="0.32em" transform="translate(80,540)"></text><text y="0.32em" transform="translate(80,529.7064380138088)"></text><text y="0.32em" transform="translate(80,521.0033553618291)"></text><text y="0.32em" transform="translate(80,513.4644022547299)"></text><text y="0.32em" transform="translate(80,506.8145743365702)"></text><text y="0.32em" transform="translate(80,500.8661005636824)">10m</text><text y="0.32em" transform="translate(80,461.7322011273649)">20m</text><text y="0.32em" transform="translate(80,438.84033745012636)">30m</text><text y="0.32em" transform="translate(80,422.5983016910473)">40m</text><text y="0.32em" transform="translate(80,410)"></text><text y="0.32em" transform="translate(80,399.7064380138088)"></text><text y="0.32em" transform="translate(80,391.00335536182905)"></text><text y="0.32em" transform="translate(80,383.4644022547298)"></text><text y="0.32em" transform="translate(80,376.8145743365702)"></text><text y="0.32em" transform="translate(80,370.8661005636824)">100m</text><text y="0.32em" transform="translate(80,331.7322011273649)">200m</text><text y="0.32em" transform="translate(80,308.8403374501263)">300m</text><text y="0.32em" transform="translate(80,292.5983016910473)">400m</text><text y="0.32em" transform="translate(80,280)"></text><text y="0.32em" transform="translate(80,269.7064380138087)"></text><text y="0.32em" transform="translate(80,261.00335536182905)"></text><text y="0.32em" transform="translate(80,253.46440225472975)"></text><text y="0.32em" transform="translate(80,246.81457433657016)"></text><text y="0.32em" transform="translate(80,240.86610056368244)">1</text><text y="0.32em" transform="translate(80,201.73220112736487)">2</text><text y="0.32em" transform="translate(80,178.8403374501263)">3</text><text y="0.32em" transform="translate(80,162.5983016910473)">4</text><text y="0.32em" transform="translate(80,150)"></text><text y="0.32em" transform="translate(80,139.70643801380874)"></text><text y="0.32em" transform="translate(80,131.00335536182902)"></text><text y="0.32em" transform="translate(80,123.4644022547298)"></text><text y="0.32em" transform="translate(80,116.81457433657022)"></text><text y="0.32em" transform="translate(80,110.86610056368244)">10</text><text y="0.32em" transform="translate(80,71.73220112736487)">20</text><text y="0.32em" transform="translate(80,48.8403374501263)">30</text><text y="0.32em" transform="translate(80,32.59830169104731)">40</text><text y="0.32em" transform="translate(80,20)"></text></g><g aria-label="y-axis label" text-anchor="start" transform="translate(-77,-17)"><text y="0.71em" transform="translate(80,20)">↑ Average price per 1M tokens ($)</text></g><g aria-label="x-grid" aria-hidden="true" stroke="currentColor" stroke-opacity="0.1"><line x1="160" x2="160" y1="20" y2="540"></line><line x1="260" x2="260" y1="20" y2="540"></line><line x1="360" x2="360" y1="20" y2="540"></line><line x1="460" x2="460" y1="20" y2="540"></line><line x1="560" x2="560" y1="20" y2="540"></line><line x1="660" x2="660" y1="20" y2="540"></line><line x1="760" x2="760" y1="20" y2="540"></line><line x1="860" x2="860" y1="20" y2="540"></line></g><g aria-label="x-axis tick" aria-hidden="true" fill="none" stroke="currentColor"><path transform="translate(160,540)" d="M0,0L0,6"></path><path transform="translate(260,540)" d="M0,0L0,6"></path><path transform="translate(360,540)" d="M0,0L0,6"></path><path transform="translate(460,540)" d="M0,0L0,6"></path><path transform="translate(560,540)" d="M0,0L0,6"></path><path transform="translate(660,540)" d="M0,0L0,6"></path><path transform="translate(760,540)" d="M0,0L0,6"></path><path transform="translate(860,540)" d="M0,0L0,6"></path></g><g aria-label="x-axis tick label" font-variant="tabular-nums" transform="translate(0,9)"><text y="0.71em" transform="translate(160,540)">5</text><text y="0.71em" transform="translate(260,540)">10</text><text y="0.71em" transform="translate(360,540)">15</text><text y="0.71em" transform="translate(460,540)">20</text><text y="0.71em" transform="translate(560,540)">25</text><text y="0.71em" transform="translate(660,540)">30</text><text y="0.71em" transform="translate(760,540)">35</text><text y="0.71em" transform="translate(860,540)">40</text></g><g aria-label="x-axis label" text-anchor="end" transform="translate(17,57)"><text transform="translate(880,540)">Number of models offered →</text></g><g aria-label="dot" fill-opacity="0.7" stroke="white"><circle cx="880" cy="123.90296438038243" r="7.591318603305729" fill="#ff725c"><title>🏢 openai
+📊 Models: 41
+💰 Avg Price: $7.94/1M tokens
+📏 Avg Context: 221K tokens
+🎯 Strategy: High Volume Player
+🔥 Multimodal: Yes
+🎵 Audio Support: Yes</title></circle><circle cx="760" cy="283.24859508631437" r="7.296897837293364" fill="#a463f2"><title>🏢 mistralai
+📊 Models: 35
+💰 Avg Price: $0.47/1M tokens
+📏 Avg Context: 92K tokens
+🎯 Strategy: High Volume Player
+🔥 Multimodal: Yes
+🎵 Audio Support: No</title></circle><circle cx="740" cy="343.3990717598243" r="7.244209208299256" fill="#a463f2"><title>🏢 qwen
+📊 Models: 34
+💰 Avg Price: $0.16/1M tokens
+📏 Avg Context: 103K tokens
+🎯 Strategy: High Volume Player
+🔥 Multimodal: Yes
+🎵 Audio Support: No</title></circle><circle cx="560" cy="316.0381905740905" r="6.70820393249937" fill="#a463f2"><title>🏢 google
+📊 Models: 25
+💰 Avg Price: $0.26/1M tokens
+📏 Avg Context: 602K tokens
+🎯 Strategy: High Volume Player
+🔥 Multimodal: Yes
+🎵 Audio Support: Yes</title></circle><circle cx="460" cy="357.63854858191803" r="6.344227580643386" fill="#3ca951"><title>🏢 deepseek
+📊 Models: 20
+💰 Avg Price: $0.13/1M tokens
+📏 Avg Context: 126K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="460" cy="317.2462293977875" r="6.344227580643386" fill="#6cc5b0"><title>🏢 meta-llama
+📊 Models: 20
+💰 Avg Price: $0.26/1M tokens
+📏 Avg Context: 184K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: Yes
+🎵 Audio Support: No</title></circle><circle cx="280" cy="143.37298811878358" r="5.4634808605136165" fill="#97bbf5"><title>🏢 anthropic
+📊 Models: 11
+💰 Avg Price: $5.62/1M tokens
+📏 Avg Context: 200K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: Yes
+🎵 Audio Support: No</title></circle><circle cx="240" cy="324.11711362965247" r="5.196152422706633" fill="#3ca951"><title>🏢 microsoft
+📊 Models: 9
+💰 Avg Price: $0.23/1M tokens
+📏 Avg Context: 106K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: Yes
+🎵 Audio Support: No</title></circle><circle cx="240" cy="221.47873960734717" r="5.196152422706633" fill="#6cc5b0"><title>🏢 cohere
+📊 Models: 9
+💰 Avg Price: $1.41/1M tokens
+📏 Avg Context: 104K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="220" cy="193.23111612430597" r="5.045378491522288" fill="#9c6b4e"><title>🏢 x-ai
+📊 Models: 8
+💰 Avg Price: $2.32/1M tokens
+📏 Avg Context: 119K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: Yes
+🎵 Audio Support: No</title></circle><circle cx="180" cy="345.09895426151405" r="4.695253740219862" fill="#ff725c"><title>🏢 cognitivecomputations
+📊 Models: 6
+💰 Avg Price: $0.16/1M tokens
+📏 Avg Context: 30K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="180" cy="318.44944571460474" r="4.695253740219862" fill="#4269d0"><title>🏢 nousresearch
+📊 Models: 6
+💰 Avg Price: $0.25/1M tokens
+📏 Avg Context: 98K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="180" cy="206.64471404298683" r="4.695253740219862" fill="#3ca951"><title>🏢 perplexity
+📊 Models: 6
+💰 Avg Price: $1.83/1M tokens
+📏 Avg Context: 140K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: Yes
+🎵 Audio Support: No</title></circle><circle cx="160" cy="331.7367857260531" r="4.486046343663663" fill="#9498a0"><title>🏢 z-ai
+📊 Models: 5
+💰 Avg Price: $0.20/1M tokens
+📏 Avg Context: 117K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: Yes
+🎵 Audio Support: No</title></circle><circle cx="160" cy="433.4627615261951" r="4.486046343663663" fill="#97bbf5"><title>🏢 moonshotai
+📊 Models: 5
+💰 Avg Price: $0.03/1M tokens
+📏 Avg Context: 98K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: Yes
+🎵 Audio Support: No</title></circle><circle cx="160" cy="308.162088065991" r="4.486046343663663" fill="#3ca951"><title>🏢 thedrummer
+📊 Models: 5
+💰 Avg Price: $0.30/1M tokens
+📏 Avg Context: 49K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="140" cy="324.45851843457535" r="4.242640687119286" fill="#4269d0"><title>🏢 baidu
+📊 Models: 4
+💰 Avg Price: $0.23/1M tokens
+📏 Avg Context: 99K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: Yes
+🎵 Audio Support: No</title></circle><circle cx="140" cy="271.3776297029351" r="4.242640687119286" fill="#9c6b4e"><title>🏢 arcee-ai
+📊 Models: 4
+💰 Avg Price: $0.58/1M tokens
+📏 Avg Context: 106K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: Yes
+🎵 Audio Support: No</title></circle><circle cx="140" cy="328.3094390934595" r="4.242640687119286" fill="#efb118"><title>🏢 nvidia
+📊 Models: 4
+💰 Avg Price: $0.21/1M tokens
+📏 Avg Context: 131K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="140" cy="261.00335536182905" r="4.242640687119286" fill="#9c6b4e"><title>🏢 sao10k
+📊 Models: 4
+💰 Avg Price: $0.70/1M tokens
+📏 Avg Context: 45K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="120" cy="371.8165556596185" r="3.948222038857478" fill="#ff8ab7"><title>🏢 thudm
+📊 Models: 3
+💰 Avg Price: $0.10/1M tokens
+📏 Avg Context: 43K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: Yes
+🎵 Audio Support: No</title></circle><circle cx="120" cy="399.7293647310022" r="3.948222038857478" fill="#a463f2"><title>🏢 tngtech
+📊 Models: 3
+💰 Avg Price: $0.06/1M tokens
+📏 Avg Context: 164K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="120" cy="213.16637327353175" r="3.948222038857478" fill="#ff725c"><title>🏢 aion-labs
+📊 Models: 3
+💰 Avg Price: $1.63/1M tokens
+📏 Avg Context: 98K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="120" cy="309.15486908617" r="3.948222038857478" fill="#ff8ab7"><title>🏢 amazon
+📊 Models: 3
+💰 Avg Price: $0.30/1M tokens
+📏 Avg Context: 243K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: Yes
+🎵 Audio Support: No</title></circle><circle cx="120" cy="211.01855197345992" r="3.948222038857478" fill="#9498a0"><title>🏢 neversleep
+📊 Models: 3
+💰 Avg Price: $1.70/1M tokens
+📏 Avg Context: 15K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="100" cy="235.4850514931132" r="3.5676213450081637" fill="#efb118"><title>🏢 ai21
+📊 Models: 2
+💰 Avg Price: $1.10/1M tokens
+📏 Avg Context: 256K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="100" cy="477.9742368864439" r="3.5676213450081637" fill="#6cc5b0"><title>🏢 tencent
+📊 Models: 2
+💰 Avg Price: $0.01/1M tokens
+📏 Avg Context: 33K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="100" cy="246.81457433657022" r="3.5676213450081637" fill="#9c6b4e"><title>🏢 morph
+📊 Models: 2
+💰 Avg Price: $0.90/1M tokens
+📏 Avg Context: 82K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="100" cy="319.1338994363176" r="3.5676213450081637" fill="#9c6b4e"><title>🏢 inception
+📊 Models: 2
+💰 Avg Price: $0.25/1M tokens
+📏 Avg Context: 128K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="100" cy="319.1338994363176" r="3.5676213450081637" fill="#ff8ab7"><title>🏢 minimax
+📊 Models: 2
+💰 Avg Price: $0.25/1M tokens
+📏 Avg Context: 1000K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: Yes
+🎵 Audio Support: No</title></circle><circle cx="100" cy="500.8890272808759" r="3.5676213450081637" fill="#4269d0"><title>🏢 shisa-ai
+📊 Models: 2
+💰 Avg Price: $0.01/1M tokens
+📏 Avg Context: 33K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="100" cy="540" r="3.5676213450081637" fill="#9498a0"><title>🏢 arliai
+📊 Models: 2
+💰 Avg Price: $0.01/1M tokens
+📏 Avg Context: 33K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="100" cy="517.1081363227614" r="3.5676213450081637" fill="#4269d0"><title>🏢 agentica-org
+📊 Models: 2
+💰 Avg Price: $0.01/1M tokens
+📏 Avg Context: 96K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="100" cy="477.9742368864439" r="3.5676213450081637" fill="#efb118"><title>🏢 liquid
+📊 Models: 2
+💰 Avg Price: $0.02/1M tokens
+📏 Avg Context: 33K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="100" cy="189.13389943631756" r="3.5676213450081637" fill="#a463f2"><title>🏢 anthracite-org
+📊 Models: 2
+💰 Avg Price: $2.50/1M tokens
+📏 Avg Context: 25K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="100" cy="189.13389943631756" r="3.5676213450081637" fill="#4269d0"><title>🏢 inflection
+📊 Models: 2
+💰 Avg Price: $2.50/1M tokens
+📏 Avg Context: 8K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="80" cy="370.8661005636824" r="3.0000000000000004" fill="#efb118"><title>🏢 bytedance
+📊 Models: 1
+💰 Avg Price: $0.10/1M tokens
+📏 Avg Context: 128K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: Yes
+🎵 Audio Support: No</title></circle><circle cx="80" cy="250.04164022082438" r="3.0000000000000004" fill="#ff725c"><title>🏢 switchpoint
+📊 Models: 1
+💰 Avg Price: $0.85/1M tokens
+📏 Avg Context: 131K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="80" cy="331.7322011273649" r="3.0000000000000004" fill="#6cc5b0"><title>🏢 opengvlab
+📊 Models: 1
+💰 Avg Price: $0.20/1M tokens
+📏 Avg Context: 12K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: Yes
+🎵 Audio Support: No</title></circle><circle cx="80" cy="253.46440225472975" r="3.0000000000000004" fill="#ff8ab7"><title>🏢 eleutherai
+📊 Models: 1
+💰 Avg Price: $0.80/1M tokens
+📏 Avg Context: 4K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="80" cy="261.00335536182905" r="3.0000000000000004" fill="#6cc5b0"><title>🏢 alfredpros
+📊 Models: 1
+💰 Avg Price: $0.70/1M tokens
+📏 Avg Context: 8K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="80" cy="248.0833531841605" r="3.0000000000000004" fill="#9498a0"><title>🏢 scb10x
+📊 Models: 1
+💰 Avg Price: $0.88/1M tokens
+📏 Avg Context: 8K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="80" cy="269.7064380138087" r="3.0000000000000004" fill="#9498a0"><title>🏢 infermatic
+📊 Models: 1
+💰 Avg Price: $0.60/1M tokens
+📏 Avg Context: 8K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="80" cy="155.94847377288778" r="3.0000000000000004" fill="#97bbf5"><title>🏢 raifle
+📊 Models: 1
+💰 Avg Price: $4.50/1M tokens
+📏 Avg Context: 16K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="80" cy="253.46440225472975" r="3.0000000000000004" fill="#efb118"><title>🏢 sophosympatheia
+📊 Models: 1
+💰 Avg Price: $0.80/1M tokens
+📏 Avg Context: 4K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="80" cy="162.5983016910473" r="3.0000000000000004" fill="#3ca951"><title>🏢 alpindale
+📊 Models: 1
+💰 Avg Price: $4.00/1M tokens
+📏 Avg Context: 6K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="80" cy="261.00335536182905" r="3.0000000000000004" fill="#ff8ab7"><title>🏢 pygmalionai
+📊 Models: 1
+💰 Avg Price: $0.70/1M tokens
+📏 Avg Context: 4K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="80" cy="234.21627264552285" r="3.0000000000000004" fill="#ff725c"><title>🏢 mancer
+📊 Models: 1
+💰 Avg Price: $1.13/1M tokens
+📏 Avg Context: 8K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="80" cy="285.9484737728877" r="3.0000000000000004" fill="#97bbf5"><title>🏢 undi95
+📊 Models: 1
+💰 Avg Price: $0.45/1M tokens
+📏 Avg Context: 6K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle><circle cx="80" cy="399.7064380138088" r="3.0000000000000004" fill="#97bbf5"><title>🏢 gryphe
+📊 Models: 1
+💰 Avg Price: $0.06/1M tokens
+📏 Avg Context: 4K tokens
+🎯 Strategy: Boutique Provider
+🔥 Multimodal: No
+🎵 Audio Support: No</title></circle></g><g aria-label="text" fill="#666" font-size="14"><text transform="translate(660,110.86610056368244)"><tspan x="0" y="-0.18em">High Volume</tspan><tspan x="0" dy="1em">Low Price</tspan></text></g><g aria-label="text" fill="#666" font-size="14"><text transform="translate(160,20)"><tspan x="0" y="-0.18em">Boutique</tspan><tspan x="0" dy="1em">Premium</tspan></text></g><rect aria-label="frame" fill="none" stroke="currentColor" x="80" y="20" width="800" height="520"></rect></svg></figure>
+    </div>
+
+    <div class="chart-container">
+        <figure class="plot-d6a7b5-figure" style="max-width: initial;"><h2>🔧 Most Common AI Model Features</h2><h3>What capabilities do most models offer?</h3><svg class="plot-d6a7b5" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="900" height="700" viewBox="0 0 900 700"><style>:where(.plot-d6a7b5) {
+  --plot-background: white;
+  display: block;
+  height: auto;
+  height: intrinsic;
+  max-width: 100%;
+}
+:where(.plot-d6a7b5 text),
+:where(.plot-d6a7b5 tspan) {
+  white-space: pre;
+}</style><g aria-label="y-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0,19.5)"><path transform="translate(150,25)" d="M0,0L-6,0"></path><path transform="translate(150,68)" d="M0,0L-6,0"></path><path transform="translate(150,111)" d="M0,0L-6,0"></path><path transform="translate(150,154)" d="M0,0L-6,0"></path><path transform="translate(150,197)" d="M0,0L-6,0"></path><path transform="translate(150,240)" d="M0,0L-6,0"></path><path transform="translate(150,283)" d="M0,0L-6,0"></path><path transform="translate(150,326)" d="M0,0L-6,0"></path><path transform="translate(150,369)" d="M0,0L-6,0"></path><path transform="translate(150,412)" d="M0,0L-6,0"></path><path transform="translate(150,455)" d="M0,0L-6,0"></path><path transform="translate(150,498)" d="M0,0L-6,0"></path><path transform="translate(150,541)" d="M0,0L-6,0"></path><path transform="translate(150,584)" d="M0,0L-6,0"></path><path transform="translate(150,627)" d="M0,0L-6,0"></path></g><g aria-label="y-axis tick label" text-anchor="end" transform="translate(-9,19.5)"><text y="0.32em" transform="translate(150,25)">max_tokens</text><text y="0.32em" transform="translate(150,68)">temperature</text><text y="0.32em" transform="translate(150,111)">top_p</text><text y="0.32em" transform="translate(150,154)">stop</text><text y="0.32em" transform="translate(150,197)">seed</text><text y="0.32em" transform="translate(150,240)">presence_penalty</text><text y="0.32em" transform="translate(150,283)">frequency_penalty</text><text y="0.32em" transform="translate(150,326)">top_k</text><text y="0.32em" transform="translate(150,369)">response_format</text><text y="0.32em" transform="translate(150,412)">logit_bias</text><text y="0.32em" transform="translate(150,455)">repetition_penalty</text><text y="0.32em" transform="translate(150,498)">min_p</text><text y="0.32em" transform="translate(150,541)">tools</text><text y="0.32em" transform="translate(150,584)">tool_choice</text><text y="0.32em" transform="translate(150,627)">structured_outputs</text></g><g aria-label="y-axis label" transform="translate(-147,0)"><text y="0.71em" transform="translate(150,345) rotate(-90)">Feature</text></g><g aria-label="x-axis tick" aria-hidden="true" fill="none" stroke="currentColor"><path transform="translate(170,670)" d="M0,0L0,6"></path><path transform="translate(193,670)" d="M0,0L0,6"></path><path transform="translate(216,670)" d="M0,0L0,6"></path><path transform="translate(239,670)" d="M0,0L0,6"></path><path transform="translate(262,670)" d="M0,0L0,6"></path><path transform="translate(285,670)" d="M0,0L0,6"></path><path transform="translate(308,670)" d="M0,0L0,6"></path><path transform="translate(331,670)" d="M0,0L0,6"></path><path transform="translate(354,670)" d="M0,0L0,6"></path><path transform="translate(377,670)" d="M0,0L0,6"></path><path transform="translate(400,670)" d="M0,0L0,6"></path><path transform="translate(423,670)" d="M0,0L0,6"></path><path transform="translate(446,670)" d="M0,0L0,6"></path><path transform="translate(469,670)" d="M0,0L0,6"></path><path transform="translate(492,670)" d="M0,0L0,6"></path><path transform="translate(515,670)" d="M0,0L0,6"></path><path transform="translate(538,670)" d="M0,0L0,6"></path><path transform="translate(561,670)" d="M0,0L0,6"></path><path transform="translate(584,670)" d="M0,0L0,6"></path><path transform="translate(607,670)" d="M0,0L0,6"></path><path transform="translate(630,670)" d="M0,0L0,6"></path><path transform="translate(653,670)" d="M0,0L0,6"></path><path transform="translate(676,670)" d="M0,0L0,6"></path><path transform="translate(699,670)" d="M0,0L0,6"></path><path transform="translate(722,670)" d="M0,0L0,6"></path><path transform="translate(745,670)" d="M0,0L0,6"></path><path transform="translate(768,670)" d="M0,0L0,6"></path><path transform="translate(791,670)" d="M0,0L0,6"></path><path transform="translate(814,670)" d="M0,0L0,6"></path><path transform="translate(837,670)" d="M0,0L0,6"></path><path transform="translate(860,670)" d="M0,0L0,6"></path></g><g aria-label="x-axis tick label" transform="translate(0,9)"><text y="0.71em" transform="translate(170,670)">0</text><text y="0.71em" transform="translate(193,670)">44.9</text><text y="0.71em" transform="translate(216,670)">44.9</text><text y="0.71em" transform="translate(239,670)">45.9</text><text y="0.71em" transform="translate(262,670)">45.9</text><text y="0.71em" transform="translate(285,670)">48.7</text><text y="0.71em" transform="translate(308,670)">48.7</text><text y="0.71em" transform="translate(331,670)">54.4</text><text y="0.71em" transform="translate(354,670)">54.4</text><text y="0.71em" transform="translate(377,670)">54.7</text><text y="0.71em" transform="translate(400,670)">54.7</text><text y="0.71em" transform="translate(423,670)">57</text><text y="0.71em" transform="translate(446,670)">57.0</text><text y="0.71em" transform="translate(469,670)">58.2</text><text y="0.71em" transform="translate(492,670)">58.2</text><text y="0.71em" transform="translate(515,670)">66.5</text><text y="0.71em" transform="translate(538,670)">66.5</text><text y="0.71em" transform="translate(561,670)">77.5</text><text y="0.71em" transform="translate(584,670)">77.5</text><text y="0.71em" transform="translate(607,670)">79.4</text><text y="0.71em" transform="translate(630,670)">79.4</text><text y="0.71em" transform="translate(653,670)">80.7</text><text y="0.71em" transform="translate(676,670)">80.7</text><text y="0.71em" transform="translate(699,670)">86.4</text><text y="0.71em" transform="translate(722,670)">86.4</text><text y="0.71em" transform="translate(745,670)">92.7</text><text y="0.71em" transform="translate(768,670)">92.7</text><text y="0.71em" transform="translate(791,670)">94.3</text><text y="0.71em" transform="translate(814,670)">94.3</text><text y="0.71em" transform="translate(837,670)">99.7</text><text y="0.71em" transform="translate(860,670)">99.7</text></g><g aria-label="x-axis label" transform="translate(0,27)"><text transform="translate(515,670)">Percentage of models (%)</text></g><g aria-label="bar"><rect x="170" width="667" y="25" height="39" fill="#4CAF50"></rect><rect x="170" width="621" y="68" height="39" fill="#4CAF50"></rect><rect x="170" width="575" y="111" height="39" fill="#4CAF50"></rect><rect x="170" width="529" y="154" height="39" fill="#4CAF50"></rect><rect x="170" width="483" y="197" height="39" fill="#4CAF50"></rect><rect x="170" width="437" y="240" height="39" fill="#4CAF50"></rect><rect x="170" width="391" y="283" height="39" fill="#4CAF50"></rect><rect x="170" width="345" y="326" height="39" fill="#4CAF50"></rect><rect x="170" width="299" y="369" height="39" fill="#4CAF50"></rect><rect x="170" width="253" y="412" height="39" fill="#4CAF50"></rect><rect x="170" width="207" y="455" height="39" fill="#4CAF50"></rect><rect x="170" width="161" y="498" height="39" fill="#4CAF50"></rect><rect x="170" width="115" y="541" height="39" fill="#FF9800"></rect><rect x="170" width="69" y="584" height="39" fill="#FF9800"></rect><rect x="170" width="23" y="627" height="39" fill="#FF9800"></rect></g><g aria-label="text" text-anchor="start" font-size="12" font-weight="bold" transform="translate(8,19.5)"><text y="0.32em" transform="translate(860,25)">99.7%</text><text y="0.32em" transform="translate(814,68)">94.3%</text><text y="0.32em" transform="translate(768,111)">92.7%</text><text y="0.32em" transform="translate(722,154)">86.4%</text><text y="0.32em" transform="translate(676,197)">80.7%</text><text y="0.32em" transform="translate(630,240)">79.4%</text><text y="0.32em" transform="translate(584,283)">77.5%</text><text y="0.32em" transform="translate(538,326)">66.5%</text><text y="0.32em" transform="translate(492,369)">58.2%</text><text y="0.32em" transform="translate(446,412)">57.0%</text><text y="0.32em" transform="translate(400,455)">54.7%</text><text y="0.32em" transform="translate(354,498)">54.4%</text><text y="0.32em" transform="translate(308,541)">48.7%</text><text y="0.32em" transform="translate(262,584)">45.9%</text><text y="0.32em" transform="translate(216,627)">44.9%</text></g><g aria-label="rule" stroke="currentColor"><line x1="170" x2="170" y1="20" y2="670"></line></g><text x="900" y="20" dy="-1em" text-anchor="end" font-family="initial">⚠️<title>1 warning. Please check the console.</title></text></svg></figure>
+    </div>
+
+    <div class="chart-container">
+        <figure class="plot-d6a7b5-figure" style="max-width: initial;"><h2>Models by Context Length</h2><svg class="plot-d6a7b5" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="700" height="400" viewBox="0 0 700 400"><style>:where(.plot-d6a7b5) {
+  --plot-background: white;
+  display: block;
+  height: auto;
+  height: intrinsic;
+  max-width: 100%;
+}
+:where(.plot-d6a7b5 text),
+:where(.plot-d6a7b5 tspan) {
+  white-space: pre;
+}</style><g aria-label="y-axis tick" aria-hidden="true" fill="none" stroke="currentColor"><path transform="translate(40,370)" d="M0,0L-6,0"></path><path transform="translate(40,323.94736842105266)" d="M0,0L-6,0"></path><path transform="translate(40,277.89473684210526)" d="M0,0L-6,0"></path><path transform="translate(40,231.8421052631579)" d="M0,0L-6,0"></path><path transform="translate(40,185.78947368421052)" d="M0,0L-6,0"></path><path transform="translate(40,139.73684210526315)" d="M0,0L-6,0"></path><path transform="translate(40,93.68421052631578)" d="M0,0L-6,0"></path><path transform="translate(40,47.631578947368425)" d="M0,0L-6,0"></path></g><g aria-label="y-axis tick label" text-anchor="end" font-variant="tabular-nums" transform="translate(-9,0)"><text y="0.32em" transform="translate(40,370)">0</text><text y="0.32em" transform="translate(40,323.94736842105266)">20</text><text y="0.32em" transform="translate(40,277.89473684210526)">40</text><text y="0.32em" transform="translate(40,231.8421052631579)">60</text><text y="0.32em" transform="translate(40,185.78947368421052)">80</text><text y="0.32em" transform="translate(40,139.73684210526315)">100</text><text y="0.32em" transform="translate(40,93.68421052631578)">120</text><text y="0.32em" transform="translate(40,47.631578947368425)">140</text></g><g aria-label="y-axis label" text-anchor="start" transform="translate(-37,-17)"><text y="0.71em" transform="translate(40,20)">↑ Number of models</text></g><g aria-label="x-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(56.5,0)"><path transform="translate(54,370)" d="M0,0L0,6"></path><path transform="translate(179,370)" d="M0,0L0,6"></path><path transform="translate(304,370)" d="M0,0L0,6"></path><path transform="translate(429,370)" d="M0,0L0,6"></path><path transform="translate(554,370)" d="M0,0L0,6"></path></g><g aria-label="x-axis tick label" transform="translate(56.5,9)"><text y="0.71em" transform="translate(54,370)">Short (&lt;8K)</text><text y="0.71em" transform="translate(179,370)">Medium (8K-32K)</text><text y="0.71em" transform="translate(304,370)">Long (32K-128K)</text><text y="0.71em" transform="translate(429,370)">Very Long (128K-512K)</text><text y="0.71em" transform="translate(554,370)">Ultra Long (512K+)</text></g><g aria-label="x-axis label" transform="translate(0,27)"><text transform="translate(360,370)">Context Length Category</text></g><g aria-label="bar"><rect x="554" width="113" y="319.34210526315786" height="50.65789473684214" fill="#96ceb4"></rect><rect x="429" width="113" y="20" height="350" fill="#feca57"></rect><rect x="304" width="113" y="148.94736842105263" height="221.05263157894737" fill="#ff6b6b"></rect><rect x="179" width="113" y="294.0131578947369" height="75.98684210526312" fill="#4ecdc4"></rect><rect x="54" width="113" y="340.0657894736842" height="29.93421052631578" fill="#45b7d1"></rect></g><g aria-label="rule" stroke="currentColor"><line x1="40" x2="680" y1="370" y2="370"></line></g></svg></figure>
+    </div>
+
+    <p style="text-align: center; margin-top: 40px; color: #666;">
+        Generated on 8/21/2025, 2:20:20 PM | 
+        <strong>Serve with:</strong> <code>npx http-server analysis/</code>
+    </p>
+</body>
+</html>

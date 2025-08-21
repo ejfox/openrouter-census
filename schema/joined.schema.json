@@ -1,0 +1,185 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://openrouter-census.com/schema/joined.schema.json", 
+  "title": "OpenRouter Joined Schema",
+  "description": "Schema for denormalized model × endpoint data with namespaced fields",
+  "type": "object",
+  "properties": {
+    "model": {
+      "type": "object",
+      "description": "Model-level data with 'model.' namespace",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Model identifier"
+        },
+        "name": {
+          "type": "string", 
+          "description": "Model name"
+        },
+        "canonical_slug": {
+          "type": "string",
+          "description": "Model canonical slug"
+        },
+        "created": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Model creation date"
+        },
+        "description": {
+          "type": "string",
+          "description": "Model description"
+        },
+        "input_modalities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Model input modalities"
+        },
+        "output_modalities": {
+          "type": "array", 
+          "items": {
+            "type": "string"
+          },
+          "description": "Model output modalities"
+        },
+        "tokenizer": {
+          "type": "string",
+          "description": "Model tokenizer"
+        },
+        "instruct_type": {
+          "type": "string",
+          "description": "Model instruction type"
+        },
+        "context_length": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Model-level context length"
+        },
+        "supported_parameters": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Union of supported parameters across providers"
+        }
+      },
+      "required": ["id", "name"],
+      "additionalProperties": true
+    },
+    "endpoint": {
+      "type": "object",
+      "description": "Endpoint-level data with 'endpoint.' namespace",
+      "properties": {
+        "provider_name": {
+          "type": "string",
+          "description": "Provider name"
+        },
+        "name": {
+          "type": "string",
+          "description": "Endpoint name"
+        },
+        "status": {
+          "type": "string",
+          "description": "Endpoint status"
+        },
+        "uptime_last_30m": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "30-minute uptime percentage"
+        },
+        "quantization": {
+          "type": "string",
+          "description": "Model quantization at this endpoint"
+        },
+        "supported_parameters": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Parameters supported by this endpoint"
+        }
+      },
+      "required": ["provider_name", "name"],
+      "additionalProperties": true
+    },
+    "limits": {
+      "type": "object",
+      "description": "Token and context limits with 'limits.' namespace",
+      "properties": {
+        "context_length": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Effective context length for this endpoint"
+        },
+        "max_prompt_tokens": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Maximum prompt tokens"
+        },
+        "max_completion_tokens": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Maximum completion tokens"
+        }
+      },
+      "additionalProperties": false
+    },
+    "price": {
+      "type": "object",
+      "description": "Pricing data with 'price.' namespace",
+      "properties": {
+        "prompt": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Effective prompt token price"
+        },
+        "completion": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Effective completion token price"
+        },
+        "request": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Effective per-request price"
+        },
+        "image": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Effective image processing price"
+        },
+        "web_search": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Effective web search price"
+        },
+        "internal_reasoning": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Effective internal reasoning price"
+        },
+        "input_cache_read": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Effective input cache read price"
+        },
+        "input_cache_write": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Effective input cache write price"
+        },
+        "source": {
+          "type": "string",
+          "enum": ["model", "endpoint", "computed"],
+          "description": "Source of pricing data (model-level, endpoint override, or computed)"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": ["model", "endpoint"],
+  "additionalProperties": true
+}

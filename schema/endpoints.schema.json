@@ -1,0 +1,90 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://openrouter-census.com/schema/endpoints.schema.json",
+  "title": "OpenRouter Endpoint Schema",
+  "description": "Schema for provider endpoint rows keyed by (model_id, provider_name, endpoint_name)",
+  "type": "object",
+  "properties": {
+    "model_id": {
+      "type": "string",
+      "description": "Associated model identifier"
+    },
+    "provider_name": {
+      "type": "string",
+      "description": "Name of the provider hosting this endpoint"
+    },
+    "name": {
+      "type": "string",
+      "description": "Endpoint name"
+    },
+    "status": {
+      "type": "string",
+      "description": "Current endpoint status"
+    },
+    "uptime_last_30m": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Uptime percentage in last 30 minutes"
+    },
+    "context_length": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Context length for this specific endpoint"
+    },
+    "max_prompt_tokens": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Maximum prompt tokens allowed"
+    },
+    "max_completion_tokens": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Maximum completion tokens allowed"
+    },
+    "quantization": {
+      "type": "string",
+      "description": "Model quantization level for this endpoint"
+    },
+    "supported_parameters": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Parameters supported by this specific endpoint"
+    },
+    "pricing": {
+      "type": "object",
+      "properties": {
+        "prompt": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Endpoint-specific prompt token pricing"
+        },
+        "completion": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Endpoint-specific completion token pricing"
+        },
+        "request": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Endpoint-specific per-request pricing"
+        },
+        "image": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Endpoint-specific image processing pricing"
+        }
+      },
+      "additionalProperties": false
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Additional endpoint-specific metadata",
+      "additionalProperties": true
+    }
+  },
+  "required": ["model_id", "provider_name", "name"],
+  "additionalProperties": true
+}

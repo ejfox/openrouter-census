@@ -1,0 +1,119 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://openrouter-census.com/schema/telemetry.schema.json",
+  "title": "OpenRouter Telemetry Schema",
+  "description": "Schema for generation/usage telemetry data from /api/v1/generation or inline usage accounting",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Generation ID"
+    },
+    "model": {
+      "type": "string",
+      "description": "Model used for generation"
+    },
+    "provider_name": {
+      "type": "string",
+      "description": "Provider that handled the generation"
+    },
+    "origin": {
+      "type": "string",
+      "description": "Request origin"
+    },
+    "upstream_id": {
+      "type": "string",
+      "description": "Upstream provider's generation ID"
+    },
+    "native_tokens_prompt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Prompt tokens counted by native tokenizer"
+    },
+    "native_tokens_completion": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Completion tokens counted by native tokenizer"
+    },
+    "native_tokens_reasoning": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Reasoning tokens counted by native tokenizer"
+    },
+    "tokens_prompt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Prompt tokens counted by OpenRouter gateway"
+    },
+    "tokens_completion": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Completion tokens counted by OpenRouter gateway"
+    },
+    "total_cost": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Total cost for this generation"
+    },
+    "cache_discount": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Discount applied for cache usage"
+    },
+    "upstream_inference_cost": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Cost charged by upstream provider"
+    },
+    "latency": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Total request latency in milliseconds"
+    },
+    "generation_time": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Time spent on generation in milliseconds"
+    },
+    "moderation_latency": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Time spent on moderation in milliseconds"
+    },
+    "finish_reason": {
+      "type": "string",
+      "description": "Reason generation finished (OpenRouter)"
+    },
+    "native_finish_reason": {
+      "type": "string",
+      "description": "Reason generation finished (native provider)"
+    },
+    "media_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of media items processed"
+    },
+    "search_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of web searches performed"
+    },
+    "cached_tokens_read": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of tokens read from cache"
+    },
+    "cached_tokens_write": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of tokens written to cache"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When this generation occurred"
+    }
+  },
+  "required": ["id", "model"],
+  "additionalProperties": true
+}

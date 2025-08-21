@@ -1,0 +1,149 @@
+[
+  {
+    "feature": "max_tokens",
+    "model_count": 315,
+    "percentage": "99.7",
+    "providers": 53,
+    "avg_price": 0.000001658031555549208
+  },
+  {
+    "feature": "temperature",
+    "model_count": 298,
+    "percentage": "94.3",
+    "providers": 53,
+    "avg_price": 0.0000010796306711342284
+  },
+  {
+    "feature": "top_p",
+    "model_count": 293,
+    "percentage": "92.7",
+    "providers": 52,
+    "avg_price": 0.000001030477610914676
+  },
+  {
+    "feature": "stop",
+    "model_count": 273,
+    "percentage": "86.4",
+    "providers": 51,
+    "avg_price": 0.000001097692087904762
+  },
+  {
+    "feature": "seed",
+    "model_count": 255,
+    "percentage": "80.7",
+    "providers": 42,
+    "avg_price": 0.0000016620585882274525
+  },
+  {
+    "feature": "presence_penalty",
+    "model_count": 251,
+    "percentage": "79.4",
+    "providers": 45,
+    "avg_price": 9.335057370438248e-7
+  },
+  {
+    "feature": "frequency_penalty",
+    "model_count": 245,
+    "percentage": "77.5",
+    "providers": 45,
+    "avg_price": 9.430609795836736e-7
+  },
+  {
+    "feature": "top_k",
+    "model_count": 210,
+    "percentage": "66.5",
+    "providers": 47,
+    "avg_price": 5.732973333238097e-7
+  },
+  {
+    "feature": "response_format",
+    "model_count": 184,
+    "percentage": "58.2",
+    "providers": 23,
+    "avg_price": 0.0000021720104621086974
+  },
+  {
+    "feature": "logit_bias",
+    "model_count": 180,
+    "percentage": "57.0",
+    "providers": 36,
+    "avg_price": 9.382218888777778e-7
+  },
+  {
+    "feature": "repetition_penalty",
+    "model_count": 173,
+    "percentage": "54.7",
+    "providers": 42,
+    "avg_price": 2.998840462312139e-7
+  },
+  {
+    "feature": "min_p",
+    "model_count": 172,
+    "percentage": "54.4",
+    "providers": 42,
+    "avg_price": 2.9639499998837214e-7
+  },
+  {
+    "feature": "tools",
+    "model_count": 154,
+    "percentage": "48.7",
+    "providers": 20,
+    "avg_price": 0.0000018272438743376629
+  },
+  {
+    "feature": "tool_choice",
+    "model_count": 145,
+    "percentage": "45.9",
+    "providers": 18,
+    "avg_price": 0.0000018679348734344831
+  },
+  {
+    "feature": "structured_outputs",
+    "model_count": 142,
+    "percentage": "44.9",
+    "providers": 20,
+    "avg_price": 0.0000026569927478591576
+  },
+  {
+    "feature": "logprobs",
+    "model_count": 137,
+    "percentage": "43.4",
+    "providers": 23,
+    "avg_price": 0.000001127123649620438
+  },
+  {
+    "feature": "top_logprobs",
+    "model_count": 135,
+    "percentage": "42.7",
+    "providers": 23,
+    "avg_price": 0.0000011395847407259259
+  },
+  {
+    "feature": "include_reasoning",
+    "model_count": 92,
+    "percentage": "29.1",
+    "providers": 24,
+    "avg_price": 0.000002687437405586956
+  },
+  {
+    "feature": "reasoning",
+    "model_count": 92,
+    "percentage": "29.1",
+    "providers": 24,
+    "avg_price": 0.000002687437405586956
+  },
+  {
+    "feature": "web_search_options",
+    "model_count": 16,
+    "percentage": "5.1",
+    "providers": 2,
+    "avg_price": 0.0000020531250000000004
+  },
+  {
+    "feature": "top_a",
+    "model_count": 7,
+    "percentage": "2.2",
+    "providers": 6,
+    "avg_price": 0.0000012464285714285714
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "name": "openrouter-census",
+  "version": "1.0.0",
+  "description": "A reproducible, academically-citable census of every model and endpoint on OpenRouter",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "openrouter-census": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "tui": "node src/cli.js tui",
+    "run": "node src/cli.js run",
+    "dev": "node --watch src/cli.js tui",
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "clean": "rm -rf dist",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint src --ext .js,.ts",
+    "test": "echo \"Tests coming soon\" && exit 0",
+    "analyze": "node analysis/data-processor.js",
+    "charts": "node analysis/chart-generator.js",
+    "dashboard": "node simple-dashboard.js",
+    "serve": "npx http-server analysis/ -p 8080 -o",
+    "full-pipeline": "node scrape.js && npm run dashboard && npm run serve"
+  },
+  "keywords": [
+    "openrouter",
+    "ai",
+    "models",
+    "census",
+    "tui",
+    "terminal",
+    "api"
+  ],
+  "author": "OpenRouter Census Team",
+  "license": "MIT",
+  "dependencies": {
+    "blessed": "^0.1.81",
+    "blessed-contrib": "^4.11.0",
+    "bottleneck": "^2.19.5",
+    "commander": "^11.1.0",
+    "node-fetch": "^3.3.2",
+    "parquetjs": "^0.11.2",
+    "chalk": "^5.3.0",
+    "ora": "^7.0.1",
+    "inquirer": "^9.2.12",
+    "@observablehq/plot": "^0.6.16",
+    "jsdom": "^25.0.1",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "@types/blessed": "^0.1.21",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.2.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

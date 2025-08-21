@@ -1,0 +1,14 @@
+[
+  {
+    "modality": "text->text",
+    "count": 223,
+    "percentage": "70.6",
+    "avg_price": -0.004483407889067373
+  },
+  {
+    "modality": "text+image->text",
+    "count": 93,
+    "percentage": "29.4",
+    "avg_price": 0.000003464937656150538
+  }
+]

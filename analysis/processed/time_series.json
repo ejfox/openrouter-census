@@ -1,0 +1,2214 @@
+[
+  {
+    "name": "OpenAI: GPT-3.5 Turbo",
+    "provider": "openai",
+    "created_date": "2023-05-28",
+    "context_length": 16385,
+    "prompt_price": 5e-7
+  },
+  {
+    "name": "OpenAI: GPT-4",
+    "provider": "openai",
+    "created_date": "2023-05-28",
+    "context_length": 8191,
+    "prompt_price": 0.00003
+  },
+  {
+    "name": "OpenAI: GPT-4 (older v0314)",
+    "provider": "openai",
+    "created_date": "2023-05-28",
+    "context_length": 8191,
+    "prompt_price": 0.00003
+  },
+  {
+    "name": "MythoMax 13B",
+    "provider": "gryphe",
+    "created_date": "2023-07-02",
+    "context_length": 4096,
+    "prompt_price": 6e-8
+  },
+  {
+    "name": "ReMM SLERP 13B",
+    "provider": "undi95",
+    "created_date": "2023-07-22",
+    "context_length": 6144,
+    "prompt_price": 4.5e-7
+  },
+  {
+    "name": "Mancer: Weaver (alpha)",
+    "provider": "mancer",
+    "created_date": "2023-08-02",
+    "context_length": 8000,
+    "prompt_price": 0.000001125
+  },
+  {
+    "name": "OpenAI: GPT-3.5 Turbo 16k",
+    "provider": "openai",
+    "created_date": "2023-08-28",
+    "context_length": 16385,
+    "prompt_price": 0.000003
+  },
+  {
+    "name": "Pygmalion: Mythalion 13B",
+    "provider": "pygmalionai",
+    "created_date": "2023-09-02",
+    "context_length": 4096,
+    "prompt_price": 7e-7
+  },
+  {
+    "name": "OpenAI: GPT-3.5 Turbo Instruct",
+    "provider": "openai",
+    "created_date": "2023-09-28",
+    "context_length": 4095,
+    "prompt_price": 0.0000015
+  },
+  {
+    "name": "Mistral: Mistral 7B Instruct v0.1",
+    "provider": "mistralai",
+    "created_date": "2023-09-28",
+    "context_length": 2824,
+    "prompt_price": 1.1e-7
+  },
+  {
+    "name": "OpenAI: GPT-4 Turbo (older v1106)",
+    "provider": "openai",
+    "created_date": "2023-11-06",
+    "context_length": 128000,
+    "prompt_price": 0.00001
+  },
+  {
+    "name": "Auto Router",
+    "provider": "openrouter",
+    "created_date": "2023-11-08",
+    "context_length": 2000000,
+    "prompt_price": -1
+  },
+  {
+    "name": "Goliath 120B",
+    "provider": "alpindale",
+    "created_date": "2023-11-10",
+    "context_length": 6144,
+    "prompt_price": 0.000004
+  },
+  {
+    "name": "Noromaid 20B",
+    "provider": "neversleep",
+    "created_date": "2023-11-26",
+    "context_length": 4096,
+    "prompt_price": 0.000001
+  },
+  {
+    "name": "Mistral: Mixtral 8x7B Instruct",
+    "provider": "mistralai",
+    "created_date": "2023-12-10",
+    "context_length": 32768,
+    "prompt_price": 8e-8
+  },
+  {
+    "name": "Mistral Small",
+    "provider": "mistralai",
+    "created_date": "2024-01-10",
+    "context_length": 32768,
+    "prompt_price": 2e-7
+  },
+  {
+    "name": "Mistral Tiny",
+    "provider": "mistralai",
+    "created_date": "2024-01-10",
+    "context_length": 32768,
+    "prompt_price": 2.5e-7
+  },
+  {
+    "name": "Nous: Hermes 2 Mixtral 8x7B DPO",
+    "provider": "nousresearch",
+    "created_date": "2024-01-16",
+    "context_length": 32768,
+    "prompt_price": 6e-7
+  },
+  {
+    "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
+    "provider": "openai",
+    "created_date": "2024-01-25",
+    "context_length": 4095,
+    "prompt_price": 0.000001
+  },
+  {
+    "name": "OpenAI: GPT-4 Turbo Preview",
+    "provider": "openai",
+    "created_date": "2024-01-25",
+    "context_length": 128000,
+    "prompt_price": 0.00001
+  },
+  {
+    "name": "Mistral Large",
+    "provider": "mistralai",
+    "created_date": "2024-02-26",
+    "context_length": 128000,
+    "prompt_price": 0.000002
+  },
+  {
+    "name": "Cohere: Command R (03-2024)",
+    "provider": "cohere",
+    "created_date": "2024-03-02",
+    "context_length": 128000,
+    "prompt_price": 5e-7
+  },
+  {
+    "name": "Anthropic: Claude 3 Opus",
+    "provider": "anthropic",
+    "created_date": "2024-03-05",
+    "context_length": 200000,
+    "prompt_price": 0.000015
+  },
+  {
+    "name": "Anthropic: Claude 3 Haiku",
+    "provider": "anthropic",
+    "created_date": "2024-03-13",
+    "context_length": 200000,
+    "prompt_price": 2.5e-7
+  },
+  {
+    "name": "Cohere: Command",
+    "provider": "cohere",
+    "created_date": "2024-03-14",
+    "context_length": 4096,
+    "prompt_price": 0.000001
+  },
+  {
+    "name": "Cohere: Command R",
+    "provider": "cohere",
+    "created_date": "2024-03-14",
+    "context_length": 128000,
+    "prompt_price": 5e-7
+  },
+  {
+    "name": "Midnight Rose 70B",
+    "provider": "sophosympatheia",
+    "created_date": "2024-03-22",
+    "context_length": 4096,
+    "prompt_price": 8e-7
+  },
+  {
+    "name": "Cohere: Command R+ (04-2024)",
+    "provider": "cohere",
+    "created_date": "2024-04-02",
+    "context_length": 128000,
+    "prompt_price": 0.000003
+  },
+  {
+    "name": "Cohere: Command R+",
+    "provider": "cohere",
+    "created_date": "2024-04-04",
+    "context_length": 128000,
+    "prompt_price": 0.000003
+  },
+  {
+    "name": "Google: Gemini 1.5 Pro",
+    "provider": "google",
+    "created_date": "2024-04-09",
+    "context_length": 2000000,
+    "prompt_price": 0.00000125
+  },
+  {
+    "name": "OpenAI: GPT-4 Turbo",
+    "provider": "openai",
+    "created_date": "2024-04-09",
+    "context_length": 128000,
+    "prompt_price": 0.00001
+  },
+  {
+    "name": "WizardLM-2 8x22B",
+    "provider": "microsoft",
+    "created_date": "2024-04-16",
+    "context_length": 65536,
+    "prompt_price": 4.8e-7
+  },
+  {
+    "name": "Mistral: Mixtral 8x22B Instruct",
+    "provider": "mistralai",
+    "created_date": "2024-04-17",
+    "context_length": 65536,
+    "prompt_price": 9e-7
+  },
+  {
+    "name": "Meta: Llama 3 8B Instruct",
+    "provider": "meta-llama",
+    "created_date": "2024-04-18",
+    "context_length": 8192,
+    "prompt_price": 3e-8
+  },
+  {
+    "name": "Meta: Llama 3 70B Instruct",
+    "provider": "meta-llama",
+    "created_date": "2024-04-18",
+    "context_length": 8192,
+    "prompt_price": 3e-7
+  },
+  {
+    "name": "OpenAI: GPT-4o",
+    "provider": "openai",
+    "created_date": "2024-05-13",
+    "context_length": 128000,
+    "prompt_price": 0.0000025
+  },
+  {
+    "name": "OpenAI: GPT-4o (extended)",
+    "provider": "openai",
+    "created_date": "2024-05-13",
+    "context_length": 128000,
+    "prompt_price": 0.000006
+  },
+  {
+    "name": "Meta: LlamaGuard 2 8B",
+    "provider": "meta-llama",
+    "created_date": "2024-05-13",
+    "context_length": 8192,
+    "prompt_price": 2e-7
+  },
+  {
+    "name": "OpenAI: GPT-4o (2024-05-13)",
+    "provider": "openai",
+    "created_date": "2024-05-13",
+    "context_length": 128000,
+    "prompt_price": 0.000005
+  },
+  {
+    "name": "Google: Gemini 1.5 Flash ",
+    "provider": "google",
+    "created_date": "2024-05-14",
+    "context_length": 1000000,
+    "prompt_price": 7.5e-8
+  },
+  {
+    "name": "NeverSleep: Llama 3 Lumimaid 70B",
+    "provider": "neversleep",
+    "created_date": "2024-05-16",
+    "context_length": 8192,
+    "prompt_price": 0.000004
+  },
+  {
+    "name": "Microsoft: Phi-3 Medium 128K Instruct",
+    "provider": "microsoft",
+    "created_date": "2024-05-24",
+    "context_length": 128000,
+    "prompt_price": 0.000001
+  },
+  {
+    "name": "Microsoft: Phi-3 Mini 128K Instruct",
+    "provider": "microsoft",
+    "created_date": "2024-05-26",
+    "context_length": 128000,
+    "prompt_price": 1e-7
+  },
+  {
+    "name": "Mistral: Mistral 7B Instruct (free)",
+    "provider": "mistralai",
+    "created_date": "2024-05-27",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "Mistral: Mistral 7B Instruct",
+    "provider": "mistralai",
+    "created_date": "2024-05-27",
+    "context_length": 32768,
+    "prompt_price": 2.8e-8
+  },
+  {
+    "name": "NousResearch: Hermes 2 Pro - Llama-3 8B",
+    "provider": "nousresearch",
+    "created_date": "2024-05-27",
+    "context_length": 131072,
+    "prompt_price": 2.5e-8
+  },
+  {
+    "name": "Mistral: Mistral 7B Instruct v0.3",
+    "provider": "mistralai",
+    "created_date": "2024-05-27",
+    "context_length": 32768,
+    "prompt_price": 2.8e-8
+  },
+  {
+    "name": "Qwen 2 72B Instruct",
+    "provider": "qwen",
+    "created_date": "2024-06-07",
+    "context_length": 32768,
+    "prompt_price": 9e-7
+  },
+  {
+    "name": "Dolphin 2.9.2 Mixtral 8x22B 🐬",
+    "provider": "cognitivecomputations",
+    "created_date": "2024-06-08",
+    "context_length": 16000,
+    "prompt_price": 9e-7
+  },
+  {
+    "name": "Sao10k: Llama 3 Euryale 70B v2.1",
+    "provider": "sao10k",
+    "created_date": "2024-06-18",
+    "context_length": 8192,
+    "prompt_price": 0.00000148
+  },
+  {
+    "name": "Anthropic: Claude 3.5 Sonnet (2024-06-20)",
+    "provider": "anthropic",
+    "created_date": "2024-06-20",
+    "context_length": 200000,
+    "prompt_price": 0.000003
+  },
+  {
+    "name": "Google: Gemma 2 9B (free)",
+    "provider": "google",
+    "created_date": "2024-06-28",
+    "context_length": 8192,
+    "prompt_price": 0
+  },
+  {
+    "name": "Google: Gemma 2 9B",
+    "provider": "google",
+    "created_date": "2024-06-28",
+    "context_length": 8192,
+    "prompt_price": 1e-8
+  },
+  {
+    "name": "Google: Gemma 2 27B",
+    "provider": "google",
+    "created_date": "2024-07-13",
+    "context_length": 8192,
+    "prompt_price": 6.5e-7
+  },
+  {
+    "name": "OpenAI: GPT-4o-mini",
+    "provider": "openai",
+    "created_date": "2024-07-18",
+    "context_length": 128000,
+    "prompt_price": 1.5e-7
+  },
+  {
+    "name": "OpenAI: GPT-4o-mini (2024-07-18)",
+    "provider": "openai",
+    "created_date": "2024-07-18",
+    "context_length": 128000,
+    "prompt_price": 1.5e-7
+  },
+  {
+    "name": "Mistral: Mistral Nemo (free)",
+    "provider": "mistralai",
+    "created_date": "2024-07-19",
+    "context_length": 131072,
+    "prompt_price": 0
+  },
+  {
+    "name": "Mistral: Mistral Nemo",
+    "provider": "mistralai",
+    "created_date": "2024-07-19",
+    "context_length": 32000,
+    "prompt_price": 7.5e-9
+  },
+  {
+    "name": "Meta: Llama 3.1 8B Instruct",
+    "provider": "meta-llama",
+    "created_date": "2024-07-23",
+    "context_length": 131072,
+    "prompt_price": 1.5e-8
+  },
+  {
+    "name": "Meta: Llama 3.1 405B Instruct (free)",
+    "provider": "meta-llama",
+    "created_date": "2024-07-23",
+    "context_length": 65536,
+    "prompt_price": 0
+  },
+  {
+    "name": "Meta: Llama 3.1 405B Instruct",
+    "provider": "meta-llama",
+    "created_date": "2024-07-23",
+    "context_length": 32768,
+    "prompt_price": 8e-7
+  },
+  {
+    "name": "Meta: Llama 3.1 70B Instruct",
+    "provider": "meta-llama",
+    "created_date": "2024-07-23",
+    "context_length": 131072,
+    "prompt_price": 1e-7
+  },
+  {
+    "name": "Meta: Llama 3.1 405B (base)",
+    "provider": "meta-llama",
+    "created_date": "2024-08-02",
+    "context_length": 32768,
+    "prompt_price": 0.000002
+  },
+  {
+    "name": "OpenAI: GPT-4o (2024-08-06)",
+    "provider": "openai",
+    "created_date": "2024-08-06",
+    "context_length": 128000,
+    "prompt_price": 0.0000025
+  },
+  {
+    "name": "Sao10K: Llama 3 8B Lunaris",
+    "provider": "sao10k",
+    "created_date": "2024-08-13",
+    "context_length": 8192,
+    "prompt_price": 2e-8
+  },
+  {
+    "name": "OpenAI: ChatGPT-4o",
+    "provider": "openai",
+    "created_date": "2024-08-14",
+    "context_length": 128000,
+    "prompt_price": 0.000005
+  },
+  {
+    "name": "Nous: Hermes 3 405B Instruct",
+    "provider": "nousresearch",
+    "created_date": "2024-08-16",
+    "context_length": 131072,
+    "prompt_price": 7e-7
+  },
+  {
+    "name": "Nous: Hermes 3 70B Instruct",
+    "provider": "nousresearch",
+    "created_date": "2024-08-18",
+    "context_length": 131072,
+    "prompt_price": 1e-7
+  },
+  {
+    "name": "Microsoft: Phi-3.5 Mini 128K Instruct",
+    "provider": "microsoft",
+    "created_date": "2024-08-21",
+    "context_length": 128000,
+    "prompt_price": 1e-7
+  },
+  {
+    "name": "Qwen: Qwen2.5-VL 7B Instruct",
+    "provider": "qwen",
+    "created_date": "2024-08-28",
+    "context_length": 32768,
+    "prompt_price": 2e-7
+  },
+  {
+    "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
+    "provider": "sao10k",
+    "created_date": "2024-08-28",
+    "context_length": 32768,
+    "prompt_price": 6.5e-7
+  },
+  {
+    "name": "Cohere: Command R+ (08-2024)",
+    "provider": "cohere",
+    "created_date": "2024-08-30",
+    "context_length": 128000,
+    "prompt_price": 0.0000025
+  },
+  {
+    "name": "Cohere: Command R (08-2024)",
+    "provider": "cohere",
+    "created_date": "2024-08-30",
+    "context_length": 128000,
+    "prompt_price": 1.5e-7
+  },
+  {
+    "name": "Mistral: Pixtral 12B",
+    "provider": "mistralai",
+    "created_date": "2024-09-10",
+    "context_length": 32768,
+    "prompt_price": 1e-7
+  },
+  {
+    "name": "OpenAI: o1-mini",
+    "provider": "openai",
+    "created_date": "2024-09-12",
+    "context_length": 128000,
+    "prompt_price": 0.0000011
+  },
+  {
+    "name": "OpenAI: o1-mini (2024-09-12)",
+    "provider": "openai",
+    "created_date": "2024-09-12",
+    "context_length": 128000,
+    "prompt_price": 0.0000011
+  },
+  {
+    "name": "NeverSleep: Lumimaid v0.2 8B",
+    "provider": "neversleep",
+    "created_date": "2024-09-15",
+    "context_length": 32768,
+    "prompt_price": 9e-8
+  },
+  {
+    "name": "Qwen2.5 72B Instruct (free)",
+    "provider": "qwen",
+    "created_date": "2024-09-19",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "Qwen2.5 72B Instruct",
+    "provider": "qwen",
+    "created_date": "2024-09-19",
+    "context_length": 32768,
+    "prompt_price": 6.66396e-8
+  },
+  {
+    "name": "Meta: Llama 3.2 3B Instruct (free)",
+    "provider": "meta-llama",
+    "created_date": "2024-09-25",
+    "context_length": 131072,
+    "prompt_price": 0
+  },
+  {
+    "name": "Meta: Llama 3.2 3B Instruct",
+    "provider": "meta-llama",
+    "created_date": "2024-09-25",
+    "context_length": 20000,
+    "prompt_price": 3e-9
+  },
+  {
+    "name": "Meta: Llama 3.2 1B Instruct",
+    "provider": "meta-llama",
+    "created_date": "2024-09-25",
+    "context_length": 131072,
+    "prompt_price": 5e-9
+  },
+  {
+    "name": "Meta: Llama 3.2 90B Vision Instruct",
+    "provider": "meta-llama",
+    "created_date": "2024-09-25",
+    "context_length": 131072,
+    "prompt_price": 0.0000012
+  },
+  {
+    "name": "Meta: Llama 3.2 11B Vision Instruct (free)",
+    "provider": "meta-llama",
+    "created_date": "2024-09-25",
+    "context_length": 131072,
+    "prompt_price": 0
+  },
+  {
+    "name": "Meta: Llama 3.2 11B Vision Instruct",
+    "provider": "meta-llama",
+    "created_date": "2024-09-25",
+    "context_length": 131072,
+    "prompt_price": 4.9e-8
+  },
+  {
+    "name": "TheDrummer: Rocinante 12B",
+    "provider": "thedrummer",
+    "created_date": "2024-09-30",
+    "context_length": 32768,
+    "prompt_price": 1.7e-7
+  },
+  {
+    "name": "Magnum v2 72B",
+    "provider": "anthracite-org",
+    "created_date": "2024-09-30",
+    "context_length": 32768,
+    "prompt_price": 0.000003
+  },
+  {
+    "name": "Google: Gemini 1.5 Flash 8B",
+    "provider": "google",
+    "created_date": "2024-10-03",
+    "context_length": 1000000,
+    "prompt_price": 3.75e-8
+  },
+  {
+    "name": "Inflection: Inflection 3 Productivity",
+    "provider": "inflection",
+    "created_date": "2024-10-11",
+    "context_length": 8000,
+    "prompt_price": 0.0000025
+  },
+  {
+    "name": "Inflection: Inflection 3 Pi",
+    "provider": "inflection",
+    "created_date": "2024-10-11",
+    "context_length": 8000,
+    "prompt_price": 0.0000025
+  },
+  {
+    "name": "NVIDIA: Llama 3.1 Nemotron 70B Instruct",
+    "provider": "nvidia",
+    "created_date": "2024-10-15",
+    "context_length": 131072,
+    "prompt_price": 1.2e-7
+  },
+  {
+    "name": "Qwen2.5 7B Instruct",
+    "provider": "qwen",
+    "created_date": "2024-10-16",
+    "context_length": 65536,
+    "prompt_price": 4e-8
+  },
+  {
+    "name": "Mistral: Ministral 8B",
+    "provider": "mistralai",
+    "created_date": "2024-10-17",
+    "context_length": 128000,
+    "prompt_price": 1e-7
+  },
+  {
+    "name": "Mistral: Ministral 3B",
+    "provider": "mistralai",
+    "created_date": "2024-10-17",
+    "context_length": 32768,
+    "prompt_price": 4e-8
+  },
+  {
+    "name": "Magnum v4 72B",
+    "provider": "anthracite-org",
+    "created_date": "2024-10-22",
+    "context_length": 16384,
+    "prompt_price": 0.000002
+  },
+  {
+    "name": "Anthropic: Claude 3.5 Sonnet",
+    "provider": "anthropic",
+    "created_date": "2024-10-22",
+    "context_length": 200000,
+    "prompt_price": 0.000003
+  },
+  {
+    "name": "Anthropic: Claude 3.5 Haiku",
+    "provider": "anthropic",
+    "created_date": "2024-11-04",
+    "context_length": 200000,
+    "prompt_price": 8e-7
+  },
+  {
+    "name": "Anthropic: Claude 3.5 Haiku (2024-10-22)",
+    "provider": "anthropic",
+    "created_date": "2024-11-04",
+    "context_length": 200000,
+    "prompt_price": 8e-7
+  },
+  {
+    "name": "SorcererLM 8x22B",
+    "provider": "raifle",
+    "created_date": "2024-11-08",
+    "context_length": 16000,
+    "prompt_price": 0.0000045
+  },
+  {
+    "name": "TheDrummer: UnslopNemo 12B",
+    "provider": "thedrummer",
+    "created_date": "2024-11-08",
+    "context_length": 32768,
+    "prompt_price": 4e-7
+  },
+  {
+    "name": "Qwen2.5 Coder 32B Instruct (free)",
+    "provider": "qwen",
+    "created_date": "2024-11-11",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "Qwen2.5 Coder 32B Instruct",
+    "provider": "qwen",
+    "created_date": "2024-11-11",
+    "context_length": 32768,
+    "prompt_price": 4.99797e-8
+  },
+  {
+    "name": "Infermatic: Mistral Nemo Inferor 12B",
+    "provider": "infermatic",
+    "created_date": "2024-11-13",
+    "context_length": 8192,
+    "prompt_price": 6e-7
+  },
+  {
+    "name": "Mistral Large 2411",
+    "provider": "mistralai",
+    "created_date": "2024-11-19",
+    "context_length": 131072,
+    "prompt_price": 0.000002
+  },
+  {
+    "name": "Mistral Large 2407",
+    "provider": "mistralai",
+    "created_date": "2024-11-19",
+    "context_length": 131072,
+    "prompt_price": 0.000002
+  },
+  {
+    "name": "Mistral: Pixtral Large 2411",
+    "provider": "mistralai",
+    "created_date": "2024-11-19",
+    "context_length": 131072,
+    "prompt_price": 0.000002
+  },
+  {
+    "name": "xAI: Grok Vision Beta",
+    "provider": "x-ai",
+    "created_date": "2024-11-19",
+    "context_length": 8192,
+    "prompt_price": 0.000005
+  },
+  {
+    "name": "OpenAI: GPT-4o (2024-11-20)",
+    "provider": "openai",
+    "created_date": "2024-11-20",
+    "context_length": 128000,
+    "prompt_price": 0.0000025
+  },
+  {
+    "name": "Qwen: QwQ 32B Preview",
+    "provider": "qwen",
+    "created_date": "2024-11-28",
+    "context_length": 32768,
+    "prompt_price": 2e-7
+  },
+  {
+    "name": "Amazon: Nova Lite 1.0",
+    "provider": "amazon",
+    "created_date": "2024-12-05",
+    "context_length": 300000,
+    "prompt_price": 6e-8
+  },
+  {
+    "name": "Amazon: Nova Micro 1.0",
+    "provider": "amazon",
+    "created_date": "2024-12-05",
+    "context_length": 128000,
+    "prompt_price": 3.5e-8
+  },
+  {
+    "name": "Amazon: Nova Pro 1.0",
+    "provider": "amazon",
+    "created_date": "2024-12-05",
+    "context_length": 300000,
+    "prompt_price": 8e-7
+  },
+  {
+    "name": "Meta: Llama 3.3 70B Instruct (free)",
+    "provider": "meta-llama",
+    "created_date": "2024-12-06",
+    "context_length": 65536,
+    "prompt_price": 0
+  },
+  {
+    "name": "Meta: Llama 3.3 70B Instruct",
+    "provider": "meta-llama",
+    "created_date": "2024-12-06",
+    "context_length": 131072,
+    "prompt_price": 3.8e-8
+  },
+  {
+    "name": "Google: Gemini 2.0 Flash Experimental (free)",
+    "provider": "google",
+    "created_date": "2024-12-11",
+    "context_length": 1048576,
+    "prompt_price": 0
+  },
+  {
+    "name": "Cohere: Command R7B (12-2024)",
+    "provider": "cohere",
+    "created_date": "2024-12-14",
+    "context_length": 128000,
+    "prompt_price": 3.75e-8
+  },
+  {
+    "name": "xAI: Grok 2 Vision 1212",
+    "provider": "x-ai",
+    "created_date": "2024-12-15",
+    "context_length": 32768,
+    "prompt_price": 0.000002
+  },
+  {
+    "name": "xAI: Grok 2 1212",
+    "provider": "x-ai",
+    "created_date": "2024-12-15",
+    "context_length": 131072,
+    "prompt_price": 0.000002
+  },
+  {
+    "name": "OpenAI: o1",
+    "provider": "openai",
+    "created_date": "2024-12-17",
+    "context_length": 200000,
+    "prompt_price": 0.000015
+  },
+  {
+    "name": "Sao10K: Llama 3.3 Euryale 70B",
+    "provider": "sao10k",
+    "created_date": "2024-12-18",
+    "context_length": 131072,
+    "prompt_price": 6.5e-7
+  },
+  {
+    "name": "DeepSeek: DeepSeek V3",
+    "provider": "deepseek",
+    "created_date": "2024-12-26",
+    "context_length": 163840,
+    "prompt_price": 1.7992692e-7
+  },
+  {
+    "name": "Microsoft: Phi 4",
+    "provider": "microsoft",
+    "created_date": "2025-01-10",
+    "context_length": 16384,
+    "prompt_price": 6e-8
+  },
+  {
+    "name": "Mistral: Codestral 2501",
+    "provider": "mistralai",
+    "created_date": "2025-01-14",
+    "context_length": 262144,
+    "prompt_price": 3e-7
+  },
+  {
+    "name": "MiniMax: MiniMax-01",
+    "provider": "minimax",
+    "created_date": "2025-01-15",
+    "context_length": 1000192,
+    "prompt_price": 2e-7
+  },
+  {
+    "name": "DeepSeek: R1 (free)",
+    "provider": "deepseek",
+    "created_date": "2025-01-20",
+    "context_length": 163840,
+    "prompt_price": 0
+  },
+  {
+    "name": "DeepSeek: R1",
+    "provider": "deepseek",
+    "created_date": "2025-01-20",
+    "context_length": 163840,
+    "prompt_price": 4e-7
+  },
+  {
+    "name": "DeepSeek: R1 Distill Llama 70B (free)",
+    "provider": "deepseek",
+    "created_date": "2025-01-23",
+    "context_length": 8192,
+    "prompt_price": 0
+  },
+  {
+    "name": "DeepSeek: R1 Distill Llama 70B",
+    "provider": "deepseek",
+    "created_date": "2025-01-23",
+    "context_length": 131072,
+    "prompt_price": 3.33198e-8
+  },
+  {
+    "name": "Liquid: LFM 7B",
+    "provider": "liquid",
+    "created_date": "2025-01-25",
+    "context_length": 32768,
+    "prompt_price": 1e-8
+  },
+  {
+    "name": "Liquid: LFM 3B",
+    "provider": "liquid",
+    "created_date": "2025-01-25",
+    "context_length": 32768,
+    "prompt_price": 2e-8
+  },
+  {
+    "name": "Perplexity: Sonar",
+    "provider": "perplexity",
+    "created_date": "2025-01-27",
+    "context_length": 127072,
+    "prompt_price": 0.000001
+  },
+  {
+    "name": "DeepSeek: R1 Distill Qwen 32B",
+    "provider": "deepseek",
+    "created_date": "2025-01-29",
+    "context_length": 131072,
+    "prompt_price": 7.5e-8
+  },
+  {
+    "name": "DeepSeek: R1 Distill Qwen 14B (free)",
+    "provider": "deepseek",
+    "created_date": "2025-01-29",
+    "context_length": 64000,
+    "prompt_price": 0
+  },
+  {
+    "name": "DeepSeek: R1 Distill Qwen 14B",
+    "provider": "deepseek",
+    "created_date": "2025-01-29",
+    "context_length": 64000,
+    "prompt_price": 1.5e-7
+  },
+  {
+    "name": "Perplexity: Sonar Reasoning",
+    "provider": "perplexity",
+    "created_date": "2025-01-29",
+    "context_length": 127000,
+    "prompt_price": 0.000001
+  },
+  {
+    "name": "Mistral: Mistral Small 3 (free)",
+    "provider": "mistralai",
+    "created_date": "2025-01-30",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "Mistral: Mistral Small 3",
+    "provider": "mistralai",
+    "created_date": "2025-01-30",
+    "context_length": 32768,
+    "prompt_price": 1.999188e-8
+  },
+  {
+    "name": "OpenAI: o3 Mini",
+    "provider": "openai",
+    "created_date": "2025-01-31",
+    "context_length": 200000,
+    "prompt_price": 0.0000011
+  },
+  {
+    "name": "DeepSeek: R1 Distill Qwen 1.5B",
+    "provider": "deepseek",
+    "created_date": "2025-01-31",
+    "context_length": 131072,
+    "prompt_price": 1.8e-7
+  },
+  {
+    "name": "Qwen: Qwen VL Max",
+    "provider": "qwen",
+    "created_date": "2025-02-01",
+    "context_length": 7500,
+    "prompt_price": 8e-7
+  },
+  {
+    "name": "Qwen: Qwen-Turbo",
+    "provider": "qwen",
+    "created_date": "2025-02-01",
+    "context_length": 1000000,
+    "prompt_price": 5e-8
+  },
+  {
+    "name": "Qwen: Qwen2.5 VL 72B Instruct (free)",
+    "provider": "qwen",
+    "created_date": "2025-02-01",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "Qwen: Qwen2.5 VL 72B Instruct",
+    "provider": "qwen",
+    "created_date": "2025-02-01",
+    "context_length": 32768,
+    "prompt_price": 9.99594e-8
+  },
+  {
+    "name": "Qwen: Qwen-Plus",
+    "provider": "qwen",
+    "created_date": "2025-02-01",
+    "context_length": 131072,
+    "prompt_price": 4e-7
+  },
+  {
+    "name": "Qwen: Qwen-Max ",
+    "provider": "qwen",
+    "created_date": "2025-02-01",
+    "context_length": 32768,
+    "prompt_price": 0.0000016
+  },
+  {
+    "name": "AionLabs: Aion-1.0",
+    "provider": "aion-labs",
+    "created_date": "2025-02-04",
+    "context_length": 131072,
+    "prompt_price": 0.000004
+  },
+  {
+    "name": "AionLabs: Aion-1.0-Mini",
+    "provider": "aion-labs",
+    "created_date": "2025-02-04",
+    "context_length": 131072,
+    "prompt_price": 7e-7
+  },
+  {
+    "name": "AionLabs: Aion-RP 1.0 (8B)",
+    "provider": "aion-labs",
+    "created_date": "2025-02-04",
+    "context_length": 32768,
+    "prompt_price": 2e-7
+  },
+  {
+    "name": "Google: Gemini 2.0 Flash",
+    "provider": "google",
+    "created_date": "2025-02-05",
+    "context_length": 1048576,
+    "prompt_price": 1e-7
+  },
+  {
+    "name": "Qwen: Qwen VL Plus",
+    "provider": "qwen",
+    "created_date": "2025-02-05",
+    "context_length": 7500,
+    "prompt_price": 2.1e-7
+  },
+  {
+    "name": "DeepSeek: R1 Distill Llama 8B",
+    "provider": "deepseek",
+    "created_date": "2025-02-07",
+    "context_length": 32000,
+    "prompt_price": 4e-8
+  },
+  {
+    "name": "Llama Guard 3 8B",
+    "provider": "meta-llama",
+    "created_date": "2025-02-12",
+    "context_length": 131072,
+    "prompt_price": 2e-8
+  },
+  {
+    "name": "OpenAI: o3 Mini High",
+    "provider": "openai",
+    "created_date": "2025-02-12",
+    "context_length": 200000,
+    "prompt_price": 0.0000011
+  },
+  {
+    "name": "Dolphin3.0 R1 Mistral 24B (free)",
+    "provider": "cognitivecomputations",
+    "created_date": "2025-02-13",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "Dolphin3.0 R1 Mistral 24B",
+    "provider": "cognitivecomputations",
+    "created_date": "2025-02-13",
+    "context_length": 32768,
+    "prompt_price": 1e-8
+  },
+  {
+    "name": "Dolphin3.0 Mistral 24B (free)",
+    "provider": "cognitivecomputations",
+    "created_date": "2025-02-13",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "Dolphin3.0 Mistral 24B",
+    "provider": "cognitivecomputations",
+    "created_date": "2025-02-13",
+    "context_length": 32768,
+    "prompt_price": 3.7022e-8
+  },
+  {
+    "name": "Mistral: Saba",
+    "provider": "mistralai",
+    "created_date": "2025-02-17",
+    "context_length": 32768,
+    "prompt_price": 2e-7
+  },
+  {
+    "name": "Perplexity: R1 1776",
+    "provider": "perplexity",
+    "created_date": "2025-02-19",
+    "context_length": 128000,
+    "prompt_price": 0.000002
+  },
+  {
+    "name": "Anthropic: Claude 3.7 Sonnet",
+    "provider": "anthropic",
+    "created_date": "2025-02-24",
+    "context_length": 200000,
+    "prompt_price": 0.000003
+  },
+  {
+    "name": "Anthropic: Claude 3.7 Sonnet (thinking)",
+    "provider": "anthropic",
+    "created_date": "2025-02-24",
+    "context_length": 200000,
+    "prompt_price": 0.000003
+  },
+  {
+    "name": "Google: Gemini 2.0 Flash Lite",
+    "provider": "google",
+    "created_date": "2025-02-25",
+    "context_length": 1048576,
+    "prompt_price": 7.5e-8
+  },
+  {
+    "name": "Nous: DeepHermes 3 Llama 3 8B Preview (free)",
+    "provider": "nousresearch",
+    "created_date": "2025-02-28",
+    "context_length": 131072,
+    "prompt_price": 0
+  },
+  {
+    "name": "Qwen: QwQ 32B (free)",
+    "provider": "qwen",
+    "created_date": "2025-03-05",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "Qwen: QwQ 32B",
+    "provider": "qwen",
+    "created_date": "2025-03-05",
+    "context_length": 131072,
+    "prompt_price": 7.5e-8
+  },
+  {
+    "name": "Perplexity: Sonar Reasoning Pro",
+    "provider": "perplexity",
+    "created_date": "2025-03-07",
+    "context_length": 128000,
+    "prompt_price": 0.000002
+  },
+  {
+    "name": "Perplexity: Sonar Pro",
+    "provider": "perplexity",
+    "created_date": "2025-03-07",
+    "context_length": 200000,
+    "prompt_price": 0.000003
+  },
+  {
+    "name": "Perplexity: Sonar Deep Research",
+    "provider": "perplexity",
+    "created_date": "2025-03-07",
+    "context_length": 128000,
+    "prompt_price": 0.000002
+  },
+  {
+    "name": "Microsoft: Phi 4 Multimodal Instruct",
+    "provider": "microsoft",
+    "created_date": "2025-03-08",
+    "context_length": 131072,
+    "prompt_price": 5e-8
+  },
+  {
+    "name": "TheDrummer: Anubis Pro 105B V1",
+    "provider": "thedrummer",
+    "created_date": "2025-03-10",
+    "context_length": 131072,
+    "prompt_price": 5e-7
+  },
+  {
+    "name": "TheDrummer: Skyfall 36B V2",
+    "provider": "thedrummer",
+    "created_date": "2025-03-10",
+    "context_length": 32768,
+    "prompt_price": 4.81286e-8
+  },
+  {
+    "name": "OpenAI: GPT-4o-mini Search Preview",
+    "provider": "openai",
+    "created_date": "2025-03-12",
+    "context_length": 128000,
+    "prompt_price": 1.5e-7
+  },
+  {
+    "name": "OpenAI: GPT-4o Search Preview",
+    "provider": "openai",
+    "created_date": "2025-03-12",
+    "context_length": 128000,
+    "prompt_price": 0.0000025
+  },
+  {
+    "name": "Reka: Flash 3 (free)",
+    "provider": "rekaai",
+    "created_date": "2025-03-12",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "Google: Gemma 3 27B (free)",
+    "provider": "google",
+    "created_date": "2025-03-12",
+    "context_length": 96000,
+    "prompt_price": 0
+  },
+  {
+    "name": "Google: Gemma 3 27B",
+    "provider": "google",
+    "created_date": "2025-03-12",
+    "context_length": 96000,
+    "prompt_price": 6.66396e-8
+  },
+  {
+    "name": "Google: Gemma 3 4B (free)",
+    "provider": "google",
+    "created_date": "2025-03-13",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "Google: Gemma 3 4B",
+    "provider": "google",
+    "created_date": "2025-03-13",
+    "context_length": 131072,
+    "prompt_price": 2e-8
+  },
+  {
+    "name": "Google: Gemma 3 12B (free)",
+    "provider": "google",
+    "created_date": "2025-03-13",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "Google: Gemma 3 12B",
+    "provider": "google",
+    "created_date": "2025-03-13",
+    "context_length": 96000,
+    "prompt_price": 4.81286e-8
+  },
+  {
+    "name": "Cohere: Command A",
+    "provider": "cohere",
+    "created_date": "2025-03-13",
+    "context_length": 32768,
+    "prompt_price": 0.000002
+  },
+  {
+    "name": "Mistral: Mistral Small 3.1 24B (free)",
+    "provider": "mistralai",
+    "created_date": "2025-03-17",
+    "context_length": 128000,
+    "prompt_price": 0
+  },
+  {
+    "name": "Mistral: Mistral Small 3.1 24B",
+    "provider": "mistralai",
+    "created_date": "2025-03-17",
+    "context_length": 131072,
+    "prompt_price": 1.7992692e-8
+  },
+  {
+    "name": "OpenAI: o1-pro",
+    "provider": "openai",
+    "created_date": "2025-03-19",
+    "context_length": 200000,
+    "prompt_price": 0.00015
+  },
+  {
+    "name": "Qrwkv 72B (free)",
+    "provider": "featherless",
+    "created_date": "2025-03-20",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "Qwen: Qwen2.5 VL 32B Instruct (free)",
+    "provider": "qwen",
+    "created_date": "2025-03-24",
+    "context_length": 8192,
+    "prompt_price": 0
+  },
+  {
+    "name": "Qwen: Qwen2.5 VL 32B Instruct",
+    "provider": "qwen",
+    "created_date": "2025-03-24",
+    "context_length": 16384,
+    "prompt_price": 1.999188e-8
+  },
+  {
+    "name": "DeepSeek: DeepSeek V3 0324 (free)",
+    "provider": "deepseek",
+    "created_date": "2025-03-24",
+    "context_length": 163840,
+    "prompt_price": 0
+  },
+  {
+    "name": "DeepSeek: DeepSeek V3 0324",
+    "provider": "deepseek",
+    "created_date": "2025-03-24",
+    "context_length": 163840,
+    "prompt_price": 1.7992692e-7
+  },
+  {
+    "name": "Google: Gemini 2.5 Pro Experimental",
+    "provider": "google",
+    "created_date": "2025-03-25",
+    "context_length": 1048576,
+    "prompt_price": 0
+  },
+  {
+    "name": "Typhoon2 70B Instruct",
+    "provider": "scb10x",
+    "created_date": "2025-03-28",
+    "context_length": 8192,
+    "prompt_price": 8.8e-7
+  },
+  {
+    "name": "DeepSeek: DeepSeek V3 Base",
+    "provider": "deepseek",
+    "created_date": "2025-03-29",
+    "context_length": 163840,
+    "prompt_price": 1.999188e-7
+  },
+  {
+    "name": "Meta: Llama 4 Maverick",
+    "provider": "meta-llama",
+    "created_date": "2025-04-05",
+    "context_length": 1048576,
+    "prompt_price": 1.5e-7
+  },
+  {
+    "name": "Meta: Llama 4 Scout",
+    "provider": "meta-llama",
+    "created_date": "2025-04-05",
+    "context_length": 1048576,
+    "prompt_price": 8e-8
+  },
+  {
+    "name": "NVIDIA: Llama 3.3 Nemotron Super 49B v1",
+    "provider": "nvidia",
+    "created_date": "2025-04-08",
+    "context_length": 131072,
+    "prompt_price": 1.3e-7
+  },
+  {
+    "name": "NVIDIA: Llama 3.1 Nemotron Ultra 253B v1 (free)",
+    "provider": "nvidia",
+    "created_date": "2025-04-08",
+    "context_length": 131072,
+    "prompt_price": 0
+  },
+  {
+    "name": "NVIDIA: Llama 3.1 Nemotron Ultra 253B v1",
+    "provider": "nvidia",
+    "created_date": "2025-04-08",
+    "context_length": 131072,
+    "prompt_price": 6e-7
+  },
+  {
+    "name": "xAI: Grok 3 Mini Beta",
+    "provider": "x-ai",
+    "created_date": "2025-04-09",
+    "context_length": 131072,
+    "prompt_price": 3e-7
+  },
+  {
+    "name": "xAI: Grok 3 Beta",
+    "provider": "x-ai",
+    "created_date": "2025-04-09",
+    "context_length": 131072,
+    "prompt_price": 0.000003
+  },
+  {
+    "name": "MoonshotAI: Kimi VL A3B Thinking (free)",
+    "provider": "moonshotai",
+    "created_date": "2025-04-10",
+    "context_length": 131072,
+    "prompt_price": 0
+  },
+  {
+    "name": "MoonshotAI: Kimi VL A3B Thinking",
+    "provider": "moonshotai",
+    "created_date": "2025-04-10",
+    "context_length": 131072,
+    "prompt_price": 2.498985e-8
+  },
+  {
+    "name": "ArliAI: QwQ 32B RpR v1 (free)",
+    "provider": "arliai",
+    "created_date": "2025-04-13",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "ArliAI: QwQ 32B RpR v1",
+    "provider": "arliai",
+    "created_date": "2025-04-13",
+    "context_length": 32768,
+    "prompt_price": 1e-8
+  },
+  {
+    "name": "Agentica: Deepcoder 14B Preview (free)",
+    "provider": "agentica-org",
+    "created_date": "2025-04-13",
+    "context_length": 96000,
+    "prompt_price": 0
+  },
+  {
+    "name": "Agentica: Deepcoder 14B Preview",
+    "provider": "agentica-org",
+    "created_date": "2025-04-13",
+    "context_length": 96000,
+    "prompt_price": 1.5e-8
+  },
+  {
+    "name": "OpenAI: GPT-4.1",
+    "provider": "openai",
+    "created_date": "2025-04-14",
+    "context_length": 1047576,
+    "prompt_price": 0.000002
+  },
+  {
+    "name": "OpenAI: GPT-4.1 Mini",
+    "provider": "openai",
+    "created_date": "2025-04-14",
+    "context_length": 1047576,
+    "prompt_price": 4e-7
+  },
+  {
+    "name": "OpenAI: GPT-4.1 Nano",
+    "provider": "openai",
+    "created_date": "2025-04-14",
+    "context_length": 1047576,
+    "prompt_price": 1e-7
+  },
+  {
+    "name": "EleutherAI: Llemma 7b",
+    "provider": "eleutherai",
+    "created_date": "2025-04-14",
+    "context_length": 4096,
+    "prompt_price": 8e-7
+  },
+  {
+    "name": "AlfredPros: CodeLLaMa 7B Instruct Solidity",
+    "provider": "alfredpros",
+    "created_date": "2025-04-14",
+    "context_length": 8192,
+    "prompt_price": 7e-7
+  },
+  {
+    "name": "Shisa AI: Shisa V2 Llama 3.3 70B  (free)",
+    "provider": "shisa-ai",
+    "created_date": "2025-04-15",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "Shisa AI: Shisa V2 Llama 3.3 70B ",
+    "provider": "shisa-ai",
+    "created_date": "2025-04-15",
+    "context_length": 32768,
+    "prompt_price": 1.999188e-8
+  },
+  {
+    "name": "OpenAI: o4 Mini High",
+    "provider": "openai",
+    "created_date": "2025-04-16",
+    "context_length": 200000,
+    "prompt_price": 0.0000011
+  },
+  {
+    "name": "OpenAI: o3",
+    "provider": "openai",
+    "created_date": "2025-04-16",
+    "context_length": 200000,
+    "prompt_price": 0.000002
+  },
+  {
+    "name": "OpenAI: o4 Mini",
+    "provider": "openai",
+    "created_date": "2025-04-16",
+    "context_length": 200000,
+    "prompt_price": 0.0000011
+  },
+  {
+    "name": "THUDM: GLM Z1 32B",
+    "provider": "thudm",
+    "created_date": "2025-04-17",
+    "context_length": 32768,
+    "prompt_price": 1.999188e-8
+  },
+  {
+    "name": "THUDM: GLM 4 32B",
+    "provider": "thudm",
+    "created_date": "2025-04-17",
+    "context_length": 32000,
+    "prompt_price": 2.4e-7
+  },
+  {
+    "name": "Microsoft: MAI DS R1 (free)",
+    "provider": "microsoft",
+    "created_date": "2025-04-21",
+    "context_length": 163840,
+    "prompt_price": 0
+  },
+  {
+    "name": "Microsoft: MAI DS R1",
+    "provider": "microsoft",
+    "created_date": "2025-04-21",
+    "context_length": 163840,
+    "prompt_price": 1.999188e-7
+  },
+  {
+    "name": "TNG: DeepSeek R1T Chimera (free)",
+    "provider": "tngtech",
+    "created_date": "2025-04-27",
+    "context_length": 163840,
+    "prompt_price": 0
+  },
+  {
+    "name": "TNG: DeepSeek R1T Chimera",
+    "provider": "tngtech",
+    "created_date": "2025-04-27",
+    "context_length": 163840,
+    "prompt_price": 1.7992692e-7
+  },
+  {
+    "name": "Qwen: Qwen3 30B A3B (free)",
+    "provider": "qwen",
+    "created_date": "2025-04-28",
+    "context_length": 40960,
+    "prompt_price": 0
+  },
+  {
+    "name": "Qwen: Qwen3 30B A3B",
+    "provider": "qwen",
+    "created_date": "2025-04-28",
+    "context_length": 40960,
+    "prompt_price": 1.999188e-8
+  },
+  {
+    "name": "Qwen: Qwen3 8B (free)",
+    "provider": "qwen",
+    "created_date": "2025-04-28",
+    "context_length": 40960,
+    "prompt_price": 0
+  },
+  {
+    "name": "Qwen: Qwen3 8B",
+    "provider": "qwen",
+    "created_date": "2025-04-28",
+    "context_length": 128000,
+    "prompt_price": 3.5e-8
+  },
+  {
+    "name": "Qwen: Qwen3 14B (free)",
+    "provider": "qwen",
+    "created_date": "2025-04-28",
+    "context_length": 40960,
+    "prompt_price": 0
+  },
+  {
+    "name": "Qwen: Qwen3 14B",
+    "provider": "qwen",
+    "created_date": "2025-04-28",
+    "context_length": 40960,
+    "prompt_price": 6e-8
+  },
+  {
+    "name": "Qwen: Qwen3 32B",
+    "provider": "qwen",
+    "created_date": "2025-04-28",
+    "context_length": 40960,
+    "prompt_price": 1.7992692e-8
+  },
+  {
+    "name": "Qwen: Qwen3 235B A22B (free)",
+    "provider": "qwen",
+    "created_date": "2025-04-28",
+    "context_length": 131072,
+    "prompt_price": 0
+  },
+  {
+    "name": "Qwen: Qwen3 235B A22B",
+    "provider": "qwen",
+    "created_date": "2025-04-28",
+    "context_length": 40960,
+    "prompt_price": 1.3e-7
+  },
+  {
+    "name": "Inception: Mercury Coder",
+    "provider": "inception",
+    "created_date": "2025-04-30",
+    "context_length": 128000,
+    "prompt_price": 2.5e-7
+  },
+  {
+    "name": "Qwen: Qwen3 4B (free)",
+    "provider": "qwen",
+    "created_date": "2025-04-30",
+    "context_length": 40960,
+    "prompt_price": 0
+  },
+  {
+    "name": "OpenGVLab: InternVL3 14B",
+    "provider": "opengvlab",
+    "created_date": "2025-04-30",
+    "context_length": 12288,
+    "prompt_price": 2e-7
+  },
+  {
+    "name": "DeepSeek: DeepSeek Prover V2",
+    "provider": "deepseek",
+    "created_date": "2025-04-30",
+    "context_length": 163840,
+    "prompt_price": 5e-7
+  },
+  {
+    "name": "Meta: Llama Guard 4 12B",
+    "provider": "meta-llama",
+    "created_date": "2025-04-30",
+    "context_length": 163840,
+    "prompt_price": 1.8e-7
+  },
+  {
+    "name": "Microsoft: Phi 4 Reasoning Plus",
+    "provider": "microsoft",
+    "created_date": "2025-05-01",
+    "context_length": 32768,
+    "prompt_price": 7e-8
+  },
+  {
+    "name": "Arcee AI: Spotlight",
+    "provider": "arcee-ai",
+    "created_date": "2025-05-05",
+    "context_length": 131072,
+    "prompt_price": 1.8e-7
+  },
+  {
+    "name": "Arcee AI: Maestro Reasoning",
+    "provider": "arcee-ai",
+    "created_date": "2025-05-05",
+    "context_length": 131072,
+    "prompt_price": 9e-7
+  },
+  {
+    "name": "Arcee AI: Virtuoso Large",
+    "provider": "arcee-ai",
+    "created_date": "2025-05-05",
+    "context_length": 131072,
+    "prompt_price": 7.5e-7
+  },
+  {
+    "name": "Arcee AI: Coder Large",
+    "provider": "arcee-ai",
+    "created_date": "2025-05-05",
+    "context_length": 32768,
+    "prompt_price": 5e-7
+  },
+  {
+    "name": "Mistral: Mistral Medium 3",
+    "provider": "mistralai",
+    "created_date": "2025-05-07",
+    "context_length": 131072,
+    "prompt_price": 4e-7
+  },
+  {
+    "name": "Google: Gemini 2.5 Pro Preview 05-06",
+    "provider": "google",
+    "created_date": "2025-05-07",
+    "context_length": 1048576,
+    "prompt_price": 0.00000125
+  },
+  {
+    "name": "Nous: DeepHermes 3 Mistral 24B Preview",
+    "provider": "nousresearch",
+    "created_date": "2025-05-09",
+    "context_length": 32768,
+    "prompt_price": 9.329544e-8
+  },
+  {
+    "name": "OpenAI: Codex Mini",
+    "provider": "openai",
+    "created_date": "2025-05-16",
+    "context_length": 200000,
+    "prompt_price": 0.0000015
+  },
+  {
+    "name": "Google: Gemma 3n 4B (free)",
+    "provider": "google",
+    "created_date": "2025-05-20",
+    "context_length": 8192,
+    "prompt_price": 0
+  },
+  {
+    "name": "Google: Gemma 3n 4B",
+    "provider": "google",
+    "created_date": "2025-05-20",
+    "context_length": 32768,
+    "prompt_price": 2e-8
+  },
+  {
+    "name": "Mistral: Devstral Small 2505 (free)",
+    "provider": "mistralai",
+    "created_date": "2025-05-21",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "Mistral: Devstral Small 2505",
+    "provider": "mistralai",
+    "created_date": "2025-05-21",
+    "context_length": 131072,
+    "prompt_price": 1.999188e-8
+  },
+  {
+    "name": "Anthropic: Claude Opus 4",
+    "provider": "anthropic",
+    "created_date": "2025-05-22",
+    "context_length": 200000,
+    "prompt_price": 0.000015
+  },
+  {
+    "name": "Anthropic: Claude Sonnet 4",
+    "provider": "anthropic",
+    "created_date": "2025-05-22",
+    "context_length": 200000,
+    "prompt_price": 0.000003
+  },
+  {
+    "name": "Sarvam AI: Sarvam-M (free)",
+    "provider": "sarvamai",
+    "created_date": "2025-05-25",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "DeepSeek: R1 0528 (free)",
+    "provider": "deepseek",
+    "created_date": "2025-05-28",
+    "context_length": 163840,
+    "prompt_price": 0
+  },
+  {
+    "name": "DeepSeek: R1 0528",
+    "provider": "deepseek",
+    "created_date": "2025-05-28",
+    "context_length": 163840,
+    "prompt_price": 1.7992692e-7
+  },
+  {
+    "name": "DeepSeek: Deepseek R1 0528 Qwen3 8B (free)",
+    "provider": "deepseek",
+    "created_date": "2025-05-29",
+    "context_length": 131072,
+    "prompt_price": 0
+  },
+  {
+    "name": "DeepSeek: Deepseek R1 0528 Qwen3 8B",
+    "provider": "deepseek",
+    "created_date": "2025-05-29",
+    "context_length": 32000,
+    "prompt_price": 1e-8
+  },
+  {
+    "name": "Google: Gemini 2.5 Pro Preview 06-05",
+    "provider": "google",
+    "created_date": "2025-06-05",
+    "context_length": 1048576,
+    "prompt_price": 0.00000125
+  },
+  {
+    "name": "Mistral: Magistral Medium 2506",
+    "provider": "mistralai",
+    "created_date": "2025-06-08",
+    "context_length": 40960,
+    "prompt_price": 0.000002
+  },
+  {
+    "name": "Mistral: Magistral Medium 2506 (thinking)",
+    "provider": "mistralai",
+    "created_date": "2025-06-08",
+    "context_length": 40960,
+    "prompt_price": 0.000002
+  },
+  {
+    "name": "OpenAI: o3 Pro",
+    "provider": "openai",
+    "created_date": "2025-06-10",
+    "context_length": 200000,
+    "prompt_price": 0.00002
+  },
+  {
+    "name": "xAI: Grok 3 Mini",
+    "provider": "x-ai",
+    "created_date": "2025-06-10",
+    "context_length": 131072,
+    "prompt_price": 3e-7
+  },
+  {
+    "name": "xAI: Grok 3",
+    "provider": "x-ai",
+    "created_date": "2025-06-10",
+    "context_length": 131072,
+    "prompt_price": 0.000003
+  },
+  {
+    "name": "Mistral: Magistral Small 2506",
+    "provider": "mistralai",
+    "created_date": "2025-06-10",
+    "context_length": 40000,
+    "prompt_price": 5e-7
+  },
+  {
+    "name": "MoonshotAI: Kimi Dev 72B (free)",
+    "provider": "moonshotai",
+    "created_date": "2025-06-16",
+    "context_length": 131072,
+    "prompt_price": 0
+  },
+  {
+    "name": "MiniMax: MiniMax M1",
+    "provider": "minimax",
+    "created_date": "2025-06-17",
+    "context_length": 1000000,
+    "prompt_price": 3e-7
+  },
+  {
+    "name": "Google: Gemini 2.5 Flash Lite Preview 06-17",
+    "provider": "google",
+    "created_date": "2025-06-17",
+    "context_length": 1048576,
+    "prompt_price": 1e-7
+  },
+  {
+    "name": "Google: Gemini 2.5 Flash",
+    "provider": "google",
+    "created_date": "2025-06-17",
+    "context_length": 1048576,
+    "prompt_price": 3e-7
+  },
+  {
+    "name": "Google: Gemini 2.5 Pro",
+    "provider": "google",
+    "created_date": "2025-06-17",
+    "context_length": 1048576,
+    "prompt_price": 0.00000125
+  },
+  {
+    "name": "Mistral: Mistral Small 3.2 24B (free)",
+    "provider": "mistralai",
+    "created_date": "2025-06-20",
+    "context_length": 131072,
+    "prompt_price": 0
+  },
+  {
+    "name": "Mistral: Mistral Small 3.2 24B",
+    "provider": "mistralai",
+    "created_date": "2025-06-20",
+    "context_length": 128000,
+    "prompt_price": 5e-8
+  },
+  {
+    "name": "Inception: Mercury",
+    "provider": "inception",
+    "created_date": "2025-06-26",
+    "context_length": 128000,
+    "prompt_price": 2.5e-7
+  },
+  {
+    "name": "TheDrummer: Anubis 70B V1.1",
+    "provider": "thedrummer",
+    "created_date": "2025-06-29",
+    "context_length": 16384,
+    "prompt_price": 4e-7
+  },
+  {
+    "name": "Baidu: ERNIE 4.5 VL 424B A47B ",
+    "provider": "baidu",
+    "created_date": "2025-06-30",
+    "context_length": 123000,
+    "prompt_price": 4.2e-7
+  },
+  {
+    "name": "Baidu: ERNIE 4.5 300B A47B ",
+    "provider": "baidu",
+    "created_date": "2025-06-30",
+    "context_length": 123000,
+    "prompt_price": 2.8e-7
+  },
+  {
+    "name": "Morph: Morph V3 Large",
+    "provider": "morph",
+    "created_date": "2025-07-07",
+    "context_length": 81920,
+    "prompt_price": 9e-7
+  },
+  {
+    "name": "Morph: Morph V3 Fast",
+    "provider": "morph",
+    "created_date": "2025-07-07",
+    "context_length": 81920,
+    "prompt_price": 9e-7
+  },
+  {
+    "name": "Tencent: Hunyuan A13B Instruct (free)",
+    "provider": "tencent",
+    "created_date": "2025-07-08",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "Tencent: Hunyuan A13B Instruct",
+    "provider": "tencent",
+    "created_date": "2025-07-08",
+    "context_length": 32768,
+    "prompt_price": 3e-8
+  },
+  {
+    "name": "TNG: DeepSeek R1T2 Chimera (free)",
+    "provider": "tngtech",
+    "created_date": "2025-07-08",
+    "context_length": 163840,
+    "prompt_price": 0
+  },
+  {
+    "name": "Venice: Uncensored (free)",
+    "provider": "cognitivecomputations",
+    "created_date": "2025-07-09",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "xAI: Grok 4",
+    "provider": "x-ai",
+    "created_date": "2025-07-09",
+    "context_length": 256000,
+    "prompt_price": 0.000003
+  },
+  {
+    "name": "Google: Gemma 3n 2B (free)",
+    "provider": "google",
+    "created_date": "2025-07-09",
+    "context_length": 8192,
+    "prompt_price": 0
+  },
+  {
+    "name": "Mistral: Devstral Medium",
+    "provider": "mistralai",
+    "created_date": "2025-07-10",
+    "context_length": 131072,
+    "prompt_price": 4e-7
+  },
+  {
+    "name": "Mistral: Devstral Small 1.1",
+    "provider": "mistralai",
+    "created_date": "2025-07-10",
+    "context_length": 128000,
+    "prompt_price": 7e-8
+  },
+  {
+    "name": "Switchpoint Router",
+    "provider": "switchpoint",
+    "created_date": "2025-07-11",
+    "context_length": 131072,
+    "prompt_price": 8.5e-7
+  },
+  {
+    "name": "MoonshotAI: Kimi K2 (free)",
+    "provider": "moonshotai",
+    "created_date": "2025-07-11",
+    "context_length": 32768,
+    "prompt_price": 0
+  },
+  {
+    "name": "MoonshotAI: Kimi K2",
+    "provider": "moonshotai",
+    "created_date": "2025-07-11",
+    "context_length": 63000,
+    "prompt_price": 1.4e-7
+  },
+  {
+    "name": "THUDM: GLM 4.1V 9B Thinking",
+    "provider": "thudm",
+    "created_date": "2025-07-11",
+    "context_length": 65536,
+    "prompt_price": 3.5e-8
+  },
+  {
+    "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+    "provider": "qwen",
+    "created_date": "2025-07-21",
+    "context_length": 262144,
+    "prompt_price": 7.7968332e-8
+  },
+  {
+    "name": "Bytedance: UI-TARS 7B ",
+    "provider": "bytedance",
+    "created_date": "2025-07-22",
+    "context_length": 128000,
+    "prompt_price": 1e-7
+  },
+  {
+    "name": "Google: Gemini 2.5 Flash Lite",
+    "provider": "google",
+    "created_date": "2025-07-22",
+    "context_length": 1048576,
+    "prompt_price": 1e-7
+  },
+  {
+    "name": "Qwen: Qwen3 Coder  (free)",
+    "provider": "qwen",
+    "created_date": "2025-07-23",
+    "context_length": 262144,
+    "prompt_price": 0
+  },
+  {
+    "name": "Qwen: Qwen3 Coder ",
+    "provider": "qwen",
+    "created_date": "2025-07-23",
+    "context_length": 262144,
+    "prompt_price": 2e-7
+  },
+  {
+    "name": "Z.AI: GLM 4 32B ",
+    "provider": "z-ai",
+    "created_date": "2025-07-24",
+    "context_length": 128000,
+    "prompt_price": 1e-7
+  },
+  {
+    "name": "Z.AI: GLM 4.5",
+    "provider": "z-ai",
+    "created_date": "2025-07-25",
+    "context_length": 131072,
+    "prompt_price": 1.999188e-7
+  },
+  {
+    "name": "Z.AI: GLM 4.5 Air (free)",
+    "provider": "z-ai",
+    "created_date": "2025-07-25",
+    "context_length": 131072,
+    "prompt_price": 0
+  },
+  {
+    "name": "Z.AI: GLM 4.5 Air",
+    "provider": "z-ai",
+    "created_date": "2025-07-25",
+    "context_length": 131072,
+    "prompt_price": 2e-7
+  },
+  {
+    "name": "Qwen: Qwen3 235B A22B Thinking 2507",
+    "provider": "qwen",
+    "created_date": "2025-07-25",
+    "context_length": 262144,
+    "prompt_price": 7.7968332e-8
+  },
+  {
+    "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+    "provider": "qwen",
+    "created_date": "2025-07-29",
+    "context_length": 131072,
+    "prompt_price": 2e-7
+  },
+  {
+    "name": "Mistral: Codestral 2508",
+    "provider": "mistralai",
+    "created_date": "2025-08-01",
+    "context_length": 256000,
+    "prompt_price": 3e-7
+  },
+  {
+    "name": "OpenAI: gpt-oss-120b",
+    "provider": "openai",
+    "created_date": "2025-08-05",
+    "context_length": 131000,
+    "prompt_price": 7.2e-8
+  },
+  {
+    "name": "OpenAI: gpt-oss-20b (free)",
+    "provider": "openai",
+    "created_date": "2025-08-05",
+    "context_length": 131072,
+    "prompt_price": 0
+  },
+  {
+    "name": "OpenAI: gpt-oss-20b",
+    "provider": "openai",
+    "created_date": "2025-08-05",
+    "context_length": 131000,
+    "prompt_price": 4e-8
+  },
+  {
+    "name": "Anthropic: Claude Opus 4.1",
+    "provider": "anthropic",
+    "created_date": "2025-08-05",
+    "context_length": 200000,
+    "prompt_price": 0.000015
+  },
+  {
+    "name": "OpenAI: GPT-5 Chat",
+    "provider": "openai",
+    "created_date": "2025-08-07",
+    "context_length": 400000,
+    "prompt_price": 0.00000125
+  },
+  {
+    "name": "OpenAI: GPT-5",
+    "provider": "openai",
+    "created_date": "2025-08-07",
+    "context_length": 400000,
+    "prompt_price": 0.00000125
+  },
+  {
+    "name": "OpenAI: GPT-5 Mini",
+    "provider": "openai",
+    "created_date": "2025-08-07",
+    "context_length": 400000,
+    "prompt_price": 2.5e-7
+  },
+  {
+    "name": "OpenAI: GPT-5 Nano",
+    "provider": "openai",
+    "created_date": "2025-08-07",
+    "context_length": 400000,
+    "prompt_price": 5e-8
+  },
+  {
+    "name": "AI21: Jamba Mini 1.7",
+    "provider": "ai21",
+    "created_date": "2025-08-08",
+    "context_length": 256000,
+    "prompt_price": 2e-7
+  },
+  {
+    "name": "AI21: Jamba Large 1.7",
+    "provider": "ai21",
+    "created_date": "2025-08-08",
+    "context_length": 256000,
+    "prompt_price": 0.000002
+  },
+  {
+    "name": "Z.AI: GLM 4.5V",
+    "provider": "z-ai",
+    "created_date": "2025-08-11",
+    "context_length": 65536,
+    "prompt_price": 5e-7
+  },
+  {
+    "name": "Baidu: ERNIE 4.5 21B A3B",
+    "provider": "baidu",
+    "created_date": "2025-08-12",
+    "context_length": 120000,
+    "prompt_price": 7e-8
+  },
+  {
+    "name": "Baidu: ERNIE 4.5 VL 28B A3B",
+    "provider": "baidu",
+    "created_date": "2025-08-12",
+    "context_length": 30000,
+    "prompt_price": 1.4e-7
+  },
+  {
+    "name": "Mistral: Mistral Medium 3.1",
+    "provider": "mistralai",
+    "created_date": "2025-08-13",
+    "context_length": 262144,
+    "prompt_price": 4e-7
+  },
+  {
+    "name": "OpenAI: GPT-4o Audio",
+    "provider": "openai",
+    "created_date": "2025-08-15",
+    "context_length": 128000,
+    "prompt_price": 0.0000025
+  },
+  {
+    "name": "DeepSeek: DeepSeek V3.1 Base",
+    "provider": "deepseek",
+    "created_date": "2025-08-20",
+    "context_length": 163840,
+    "prompt_price": 2e-7
+  },
+  {
+    "name": "DeepSeek: DeepSeek V3.1",
+    "provider": "deepseek",
+    "created_date": "2025-08-21",
+    "context_length": 163840,
+    "prompt_price": 2e-7
+  }
+]

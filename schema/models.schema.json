@@ -1,0 +1,129 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://openrouter-census.com/schema/models.schema.json",
+  "title": "OpenRouter Model Schema",
+  "description": "Schema for raw model objects from OpenRouter /api/v1/models endpoint",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique model identifier"
+    },
+    "name": {
+      "type": "string",
+      "description": "Human-readable model name"
+    },
+    "canonical_slug": {
+      "type": "string",
+      "description": "Canonical slug for the model"
+    },
+    "created": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Model creation timestamp"
+    },
+    "description": {
+      "type": "string",
+      "description": "Model description"
+    },
+    "input_modalities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Supported input modalities (text, image, etc.)"
+    },
+    "output_modalities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Supported output modalities"
+    },
+    "tokenizer": {
+      "type": "string",
+      "description": "Tokenizer used by the model"
+    },
+    "instruct_type": {
+      "type": "string",
+      "description": "Instruction format type"
+    },
+    "context_length": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Maximum context length"
+    },
+    "supported_parameters": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Union of supported parameters across all providers"
+    },
+    "pricing": {
+      "type": "object",
+      "properties": {
+        "prompt": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Prompt token pricing"
+        },
+        "completion": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Completion token pricing"
+        },
+        "request": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Per-request pricing"
+        },
+        "image": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Image processing pricing"
+        },
+        "web_search": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Web search pricing"
+        },
+        "internal_reasoning": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Internal reasoning pricing"
+        },
+        "input_cache_read": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Input cache read pricing"
+        },
+        "input_cache_write": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Input cache write pricing"
+        }
+      },
+      "additionalProperties": false
+    },
+    "top_provider": {
+      "type": "object",
+      "properties": {
+        "context_length": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_completion_tokens": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "is_moderated": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": ["id", "name"],
+  "additionalProperties": true
+}

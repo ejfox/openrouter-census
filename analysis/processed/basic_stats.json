@@ -1,0 +1,29 @@
+{
+  "total_models": 316,
+  "unique_providers": 54,
+  "avg_context_length": 171169.94303797468,
+  "median_context_length": 128000,
+  "avg_prompt_price": 0.0000020087689999923097,
+  "avg_completion_price": 0.000007160288916307695,
+  "modalities": {
+    "text->text": 223,
+    "text+image->text": 93
+  },
+  "tokenizers": {
+    "DeepSeek": 17,
+    "GPT": 37,
+    "Mistral": 41,
+    "Other": 81,
+    "Claude": 11,
+    "Qwen3": 15,
+    "Gemini": 22,
+    "Grok": 8,
+    "Llama3": 36,
+    "Qwen": 27,
+    "Llama4": 2,
+    "Cohere": 8,
+    "Nova": 3,
+    "Llama2": 7,
+    "Router": 1
+  }
+}
